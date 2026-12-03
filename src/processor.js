@@ -846,7 +846,6 @@ export async function fetchTranscriptContent(url, config, toolPaths) {
     console.log('  Whisper produced no output');
     return null;
   } finally {
-    // Clean up temp directory
     try {
       fs.rmSync(tmpDir, { recursive: true, force: true });
     } catch {}
