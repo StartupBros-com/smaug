@@ -1,4 +1,1234 @@
+# Monday, December 7, 2026
+
+## @DanielLockyer - GitHub Actions Native Parallel Steps Within a Job
+> in case you missed it, GitHub Actions shipped a couple of new keywords back in June
+>
+> they add natively support for parallel steps in jobs, allowing you to do multiple things at once on the same machine
+>
+> be aware of steps which already have increased concurrency, but nice feature! https://twitter.com/DanielLockyer/status/2129998098357469391
+
+- **Tweet:** https://x.com/DanielLockyer/status/2129998098357469391
+- **What:** THIN: Daniel Lockyer flags GitHub Actions' June addition of keywords for natively running steps in parallel within one job on the same machine, cautioning about steps that already use concurrency; the specific keyword names are in an image not visible here.
+
+## @mernit - Beam Cloud Launch: Spot H200s from $1/hr, GPU Memory Snapshots, Fast Actions Runners
+> I can't believe we shipped this last week.
+>
+> &gt; spot H200s from $1/hour
+> &gt; VM memory snapshots for GPUs
+> &gt; run coding agents on spot, performance, or shared instances
+> &gt; GitHub action runners are ludicrously fast now
+>
+> all starting at $0.007/h, available today ↓ https://twitter.com/mernit/status/2129988664650531202
+
+- **Tweet:** https://x.com/mernit/status/2129988664650531202
+- **What:** Eli Mernit announces a compute platform release with spot H200 GPUs from $1/hour, VM memory snapshots that work for GPUs, spot/performance/shared instance tiers for running coding agents, and much faster GitHub Actions runners, with pricing starting at $0.007/hour; the attached media is not visible.
+
+## @Vtrivedy10 - Telling a Research Agent to Write Like Distill.pub Articles
+> tell Neon to write its research reports like https://distill.pub/ articles
+>
+> i'm just here to show models what good looks like
+
+- **Tweet:** https://x.com/Vtrivedy10/status/2129983123387535398
+- **Link:** https://distill.pub/
+- **What:** Viv suggests instructing the Neon research agent to write its reports in the style of Distill.pub, the interactive, visual-first machine learning journal, on the view that showing models a concrete exemplar of excellent explanation beats describing quality abstractly.
+
+## @marccampbell - Paul Graham's "Write Simply" as an Agent Skill Idea
+> This should be a skill:
+>
+> https://paulgraham.com/simply.html
+>
+> My agents invent vocabulary and try to act smart with larger words.
+
+- **Tweet:** https://x.com/marccampbell/status/2129981921681920434
+- **Link:** https://paulgraham.com/simply.html
+- **Filed:** [paul-graham-write-simply.md](./knowledge/articles/paul-graham-write-simply.md)
+- **What:** Marc proposes packaging Paul Graham's "Write Simply" essay (use ordinary words, simple sentences, cut fancy vocabulary) as an agent skill, because his agents invent vocabulary and use larger words to seem smart, which is exactly what the essay says hides a lack of ideas.
+
+## @leostera - semguard: Fast Datalog-Based Semantic Guardrails for Coding Agents
+> huh i think i figured out how to turn my agent guidelines  into actual fast checks
+>
+> https://semguard.leostera.dev/
+>
+> it worked great paired with @poteto's ablation prompt!
+>
+> *Quoting @leostera:* how to make the fastest semantic guardrail for agents in the world:
+>
+> 1. get the fastest approximate parsers out there (tree-sitter tyvm)
+> 2. build a graph of facts over all the asts
+> 3. run guardrails over a streaming parallel datalog query engine
+> 4. profit
+>
+> i think i cracked something, more news tomorrow
+
+- **Tweet:** https://x.com/leostera/status/2129959114742661446
+- **Link:** https://semguard.leostera.dev/
+- **Quoted:** https://x.com/leostera/status/2128314456127991869
+- **Filed:** [semguard-guardrails-for-coding-agents.md](./knowledge/articles/semguard-guardrails-for-coding-agents.md)
+- **What:** Launch of semguard, which turns prose agent guidelines into deterministic checks by parsing code with tree-sitter, building a fact graph over the ASTs, and running rules in a streaming parallel Datalog engine fast enough for every agent turn; the quoted earlier tweet teased this architecture, and Leo pairs it with poteto's ablation prompt to prune rules.
+
+## @polytutor - polymarket-avellaneda-stoikov-market-maker (BTC binary market maker)
+> Open-source pointer: our Polymarket BTC binary market maker prices each contract with a Black-Scholes cash-or-nothing formula, skews quotes on inventory Avellaneda-Stoikov style, and can hedge with a Hyperliquid perp. Live orders are off by default.
+
+- **Tweet:** https://x.com/polytutor/status/2129939195456315624
+- **Link:** https://github.com/Polytutor-AI-Labs/polymarket-avellaneda-stoikov-market-maker
+- **Filed:** [polymarket-avellaneda-stoikov-market-maker.md](./knowledge/tools/polymarket-avellaneda-stoikov-market-maker.md)
+- **What:** Open-source Python market maker for Polymarket BTC binaries using Black-Scholes fair value, Avellaneda-Stoikov inventory skew, optional Hyperliquid perp delta hedging, and a PPO RL quoting baseline for comparison; live trading is disabled by default.
+
+## @chenchengpro - Ambitious dead-code deletion prompt (15% cut, reachability analysis, behavior proof)
+> This is a more ambitious version.
+>
+> ---
+>
+> Find and delete everything in this codebase that has no live path from a real entry point. That covers dead code, unused dependencies, flags that never change, duplicate helpers, and unused config, assets and strings. Aim for a big cut, at least 15% of the code. Find what's dead with whole-program reachability analysis, the way a linker drops unused code. Prove that behavior didn't change by recording the test and output results before you start and checking they still match after each deletion. Finish with a before/after table of lines, files, dependencies and build size, and a list of anything that looks dead but has to stay, with the reason for each. If you can't reach 15%, say why and give the number you actually reached.
+>
+> *Quoting @pontusab:* Prompt of the day: Delete everything in this codebase that isn't pulling its weight (dead code, unused dependencies, finished feature flags, duplicate helpers) without changing behavior, then show me the before/after.
+
+- **Tweet:** https://x.com/chenchengpro/status/2129906800980041948
+- **Quoted:** https://x.com/pontusab/status/2129602086052761849
+- **What:** Chencheng upgrades Pontus's short dead-code cleanup prompt into a rigorous agent prompt: linker-style whole-program reachability, a 15% minimum cut target, recorded test/output baselines checked after each deletion, a before/after table, and a justified keep-list.
+
+## @pontusab - First engineering post on making CI 3x faster (link in thread)
+> My first engineering post out of many, how we made our CI x3 times faster.
+>
+> Link 🧵 ⬇️
+
+- **Tweet:** https://x.com/pontusab/status/2129904559871189134
+- **What:** THIN: @pontusab announcing his first engineering blog post on making their CI 3x faster; the actual article link sits in a reply thread and was not captured, so no technique details are available.
+
+## @DaveShapi - Four strategies for avoiding AI cognitive overload (offload, gate, blind sub-agents, custom metrics)
+> 1) Cognitive offload as much as possible. More on this later.
+>
+> 2) Take breaks between every project/prompt. Never watch them work.
+>
+> Now, on cognitive offloading: A) Really good prompts, spending 5-10 minutes on a foolproof prompt to "fire and forget"; B) Gated and staged project work, asking only for the top N things needing your attention; C) Blinded sub agents to remove bias, e.g. cold agents critiquing Gemini-made animation assets without knowing their intent; D) Custom objective metrics for writing and voice quality. All of these save mental bandwidth.
+>
+> *Quoting @ai_for_success:* How do you guys deal with cognitive overload and mental fatigue from working extensively with AI tools? ... I started working around 5:30 AM today, and by 9 AM, I already feel mentally drained.
+
+- **Tweet:** https://x.com/DaveShapi/status/2129890683141910800
+- **Quoted:** https://x.com/ai_for_success/status/2129782202246513031
+- **What:** Answering a question about mental fatigue from heavy AI use, Shapiro lays out a workflow: invest in thorough fire-and-forget prompts, stage work with top-N attention gates, use blinded cold sub-agents for unbiased feedback, and build custom quality metrics, plus take breaks and never watch agents work.
+
+## @teropa - LLM UI Smells and How to Avoid Them (HN gist on spotting AI-generated slop UI)
+> my god yes
+>
+> *Quoting @newsycombinator:* LLM UI Smells and How to Avoid Them
+
+- **Tweet:** https://x.com/teropa/status/2129880057279599018
+- **Quoted:** https://x.com/newsycombinator/status/2129609420149809417
+- **Link:** https://news.ycombinator.com/item?id=50783703
+- **Filed:** [llm-ui-smells-and-how-to-avoid-them.md](./knowledge/articles/llm-ui-smells-and-how-to-avoid-them.md)
+- **What:** Teropa enthusiastically endorses a Hacker News-trending gist cataloguing the visual tells of LLM-generated UIs, written as a reference to point an agent at after it produces slop; the HN thread (1000+ points) praises it for naming details people sensed but could not articulate.
+
+## @MohakBajaj5 - Daily AI Prompt #7: Find N+1 Queries and Missing Indexes with Query Plans
+> prompt #7:
+>
+> "find every database query this app runs in a loop or on a hot path. flag n+1 queries, full table scans, and columns we filter or sort on with no index. for each one, show the query plan before and after, add the index or batch the query, and don't change what the endpoint returns."
+>
+> your orm hides the query. the query plan doesn't.
+>
+> new prompt every day.
+
+- **Tweet:** https://x.com/MohakBajaj5/status/2129862905990619158
+- **What:** A reusable coding-agent prompt that hunts N+1 queries, full table scans and unindexed filter or sort columns. It requires before/after query plans as proof and forbids changing endpoint output, which keeps the fix verifiable. Part of a daily prompt series.
+
+---
+
+# Sunday, December 6, 2026
+
+## @joshcons0 - The Case for AI Deployment Companies as a Huge Economic Opportunity
+> The case for why AI deploy co's are among the greatest economical opportunities of all time: https://t.co/oRkQk3tIy4
+>
+> *Quoting @levie:* Such a huge opportunity in the implementation layer of AI right now. Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows [...] Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI.
+
+- **Tweet:** https://x.com/joshcons0/status/2129787148438266006
+- **Quoted:** https://x.com/levie/status/2129770794431746428
+- **What:** THIN: Josh promotes a linked piece (likely an X article, not expanded) arguing AI deployment companies are a historic opportunity. He frames Levie's point that enterprises need FDEs and firms to implement and continually re-implement AI agents as evidence for his thesis.
+
+## @muratcan - Replacing Hooks and Guardrails with Small Tunable Decision Models (Nemotron)
+> People are not talking enough about the implications of decision models.
+>
+> I've been replacing hooks, guardrails, and hard-coded rules and checks with decision models. Instead of maintaining rigid logic, we now have small pieces of intelligence that we can independently tune, update, and improve.
+>
+> When you start doing this, you actually turn your product into a more scalable and almost swarm-like organization.
+>
+> Software as we know it is going to change even more drastically from here.
+>
+> *Quoting @NVIDIAAI:* More open models to build with. A first look at Nemotron Decision Models from #NVIDIAGTC D.C. Coming later this month.
+
+- **Tweet:** https://x.com/muratcan/status/2129774847274230093
+- **Quoted:** https://x.com/NVIDIAAI/status/2129634598934151597
+- **What:** Muratcan says he swaps hard-coded hooks, guardrails and rule checks for small decision models that can be tuned and updated independently, making a product more swarm-like. He is reacting to NVIDIA's teaser of open Nemotron Decision Models, due later in the month.
+
+## @levie - AI Implementation Layer Is a Huge Opportunity for FDEs and Services Firms
+> Such a huge opportunity in the implementation layer of AI right now.
+>
+> Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. [...] Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it's not a one time thing. [...]
+>
+> *Quoting @jordan:* want to meet more entrepreneurs who are working on AI implementation for SMEs. there is a tremendous opportunity here for a generation of lean, cash flowing businesses, that become hybrid consulting-private equity
+
+- **Tweet:** https://x.com/levie/status/2129770794431746428
+- **Quoted:** https://x.com/jordan/status/2129196433735884996
+- **What:** Levie argues enterprises still treat AI as a chat tool rather than a workflow-automation system, so they need forward-deployed engineers to re-architect processes and to keep re-testing as models improve. This extends @jordan's thesis about lean AI-implementation businesses serving SMEs as consulting/PE hybrids.
+
+## @_khrus - Codebase Maintenance Prompt: Find and Slim or Delete Slow Tests
+> Yet another codebase maintenance prompt I like:
+>
+> "Identify the slowest, heaviest tests in my suite, why they're slow, and their purpose. If low signal, delete. Otherwise, make them lighter and faster without sacrificing correctness and enforcement."
+>
+> *Quoting @_khrus:* Another codebase maintenance prompt I like: "Review all the packages/libs used in my app and identify opportunities to remove, consolidate, replace, or roll our own. The goal is to get lighter and faster with no tradeoffs." Should help with api sprawl, bundle size, and perf
+
+- **Tweet:** https://x.com/_khrus/status/2129770638068072758
+- **Quoted:** https://x.com/_khrus/status/2127657073265819851
+- **What:** A reusable agent prompt that audits the slowest tests for purpose and signal, then deletes low-value ones or speeds up the rest without weakening correctness. It is the second in a series, following a dependency-audit prompt that targets package sprawl, bundle size and performance.
+
+## @RyanM_Anderson - Deployco startups look like white-collar consulting
+> some of the smartest founders I know are starting deploycos.
+>
+> Literally 3 have told me within past 10 days.
+>
+> Nothing wrong with this ofc. Its great actually. But sure seems like white collar consulting work to me.
+
+- **Tweet:** https://x.com/RyanM_Anderson/status/2129767887770620009
+- **What:** Observation that several strong founders are launching "deployco" businesses (firms deploying AI into companies for clients), which the author sees as essentially white-collar consulting rather than product work.
+
+## @lexifinadotcom - Lexifina formalises all US federal law in Lean to find logical errors
+> We formalised US federal law in Lean.
+>
+> 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it.
+>
+> We also demonstrated how a bill could be linted before Congress, to catch similar errors before they become law. Full writeup below.
+>
+> *Quoting @JTLonsdale:* This ties to a topic I've been thinking about a lot; tech & logic can help make the USA's foundational "source code" - the laws and regulations that sit on top of our Constitution - more consistent, and more true to the original principles.
+>
+> Well-applied SI is an aid to liberty.
+
+- **Tweet:** https://x.com/lexifinadotcom/status/2129733723381706938
+- **Quoted:** https://x.com/JTLonsdale/status/2125625249777455419
+- **What:** Lexifina encoded 302,443 sections of the Constitution, US Code, and CFR in Lean, using 1.2M cross-references and 2.2M rules to trace logical errors to originating laws and showing bills could be linted; Joe Lonsdale's quoted note frames logic tooling as a way to make law more consistent.
+
+## @ankurnagpal - EveryTaxBreak.com: searchable list of all 386 federal tax breaks for 2026
+> Every single way of saving money on your taxes:
+>
+> https://t.co/wcZsstHyG2
+>
+> Bookmark this or send it to your agent with a copy of your tax return
+
+- **Tweet:** https://x.com/ankurnagpal/status/2129732592224333825
+- **Link:** https://everytaxbreak.com/
+- **Filed:** [every-tax-break-2026-all-386.md](./knowledge/articles/every-tax-break-2026-all-386.md)
+- **What:** A reference site cataloguing all 386 federal tax breaks for 2026 with savings, deadlines, and legal basis (64 expire Dec 31), filterable by job or state, with a markdown version suited to feeding an AI agent alongside your return.
+
+## @pontusab - [Media] Pontus Abrahamsson teaser about CI improvements
+> your CI will thank you https://t.co/J2WgSKrgSf
+
+- **Tweet:** https://x.com/pontusab/status/2129704784974524611
+- **What:** THIN: @pontusab says a change will make CI runs happier, but the tweet only links back to itself (likely an image or video) and gives no text detail on what the tool or improvement is.
+
+## @mikehostetler - WorkTutor skills: `$work` omni-skill for knowledge work and agentic engineering
+> Finally releasing my omni-skill called `$work`
+>
+> It's poteto-mode for everything - capturing my best practices for knowledge work and agentic software engineering
+>
+> npx skills add worktutor/skills
+>
+> LMK if you try it, use it with: `$work <goal>`
+
+- **Tweet:** https://x.com/mikehostetler/status/2129683293234938330
+- **Link:** https://github.com/worktutor/skills
+- **Filed:** [worktutor-skills.md](./knowledge/tools/worktutor-skills.md)
+- **What:** Mike Hostetler's open-source WorkTutor skill pack: `$work` carries out a goal with limits and a check and shows evidence, while `$tutor` teaches users to direct and verify AI work; installs via `npx skills add` or as a Claude Code/Codex plugin.
+
+## @jamesonhodge - Satirical Jargon Prompt Promising 100x Faster Code
+> use this prompt to eliminate bugs from your code and make it run 100x faster, thank me later:
+>
+> "identity and eliminate any implicit isomorphic monads. audit every mechanically enforceable task field with replicated linear field operators. grade domain-specific representations of linted blind evals."
+
+- **Tweet:** https://x.com/jamesonhodge/status/2129672445762183326
+- **What:** Tongue-in-cheek post mocking cargo-cult prompt engineering: a string of impressive-sounding but meaningless jargon (isomorphic monads, linear field operators, blind evals) presented as a miracle prompt that removes bugs and speeds code up 100x.
+
+## @can1357 - Cut Code-Signing Cost by Moving Keys to Google Cloud HSM
+> life hack: no one will tell you this, but if you do code-signing as a part of CI/CD, instead of paying the CA $1/sig you can pay $49 once to move it to your own Google Cloud HSM where it will instead cost $0.000015/sig
+>
+> on a related note, both omp & tern are now digitally signed so folks should have less friction w/ IT 🙏
+
+- **Tweet:** https://x.com/can1357/status/2129638821159415923
+- **What:** Practical tip that CI/CD code-signing can drop from about $1 per signature at a CA to roughly $0.000015 per signature by paying a one-time $49 to hold the key in your own Google Cloud HSM. The author signed omp and tern this way.
+
+## @HotAisle - Profitable GPU Cloud Built on Many Customers, Not Big Contracts
+> it cracks me up that we're still looking for a lead investor.
+>
+> we've built a profitable gpu cloud with this kind of reach without betting the business on a handful of customers signing multi-year contracts.
+>
+> that's how a lot of gpu neoclouds operate. we went the other way: serve more customers, let them buy compute when they need it, and don't let any one contract make or break the business.
+>
+> i'd argue that's a better bet for whoever backs us. wouldn't you?
+
+- **Tweet:** https://x.com/HotAisle/status/2129463013321388077
+- **What:** Hot Aisle argues its profitable GPU cloud, built on many on-demand customers rather than a few multi-year contracts, is a safer investment than typical neoclouds, while it still seeks a lead investor. Useful as a business-model contrast in GPU cloud economics.
+
+---
+
+# Saturday, December 5, 2026
+
+## @inferencetoken - Giving an AI Assistant Read-Only Access to iMessage History
+> im pretty shocked by what i've been able to do just by sending my dot @steipete's tweet
+>
+> 1. it turns out your dot doesnt need these repos to actually do this, it can just query the message database in read-only mode (custom instructions for how to handle this stuff safely in-thread)
+>
+> 2. the first thing that came to mind for me once it had this access was to take a look at texts from a friend of mine who passed away 10 years ago and remind me of some of the good times we shared
+>
+> i now have my dot learning a little more about my life based on my message history
+>
+> *Quoting @steipete:* Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use. Combine with "check my messages every 10 minutes and help me be a better friend" if you like me and sometimes forget to reply.
+
+- **Tweet:** https://x.com/inferencetoken/status/2129399609323823345
+- **Link:** https://github.com/openclaw/imsgcrawl
+- **Link:** https://github.com/openclaw/wacrawl
+- **Quoted:** https://x.com/steipete/status/2129329840520339954
+- **Filed:** [imsgcrawl.md](./knowledge/tools/imsgcrawl.md), [wacrawl.md](./knowledge/tools/wacrawl.md)
+- **What:** Steipete suggests having a personal AI assistant install imsgcrawl or wacrawl (local iMessage/WhatsApp archivers) to read messages without computer use. @inferencetoken found the assistant can simply query the Messages database read-only, and used it to resurface memories of a late friend.
+
+## @mernit - Beam: Pick Your Cost/Latency Tradeoff for Inference Jobs
+> this is already possible on https://t.co/lXdOW2IeZU
+>
+> you hand us a job and set the constraints
+>
+> can it wait until tomorrow morning? run it async at a discount
+>
+> running low-latency on the fastest hardware? drop in a priority queue on blackwells
+>
+> most platforms only give you one option for everything
+>
+> we let you pick the tradeoff between cost and performance
+>
+> *Quoting @geoffwoo:* inference product i'd like: i set the deadline, you quote the price. if the agent's research can wait until morning, give me a discount for letting you choose when to run it.
+
+- **Tweet:** https://x.com/mernit/status/2129392827885031435
+- **Link:** https://www.beam.cloud/
+- **Quoted:** https://x.com/geoffwoo/status/2129055863218270243
+- **What:** Beam's founder answers @geoffwoo's wish for deadline-priced inference by saying Beam already offers it, with async jobs at a discount or priority queues on Blackwell GPUs. Beam positions itself as compute (sandboxes, VMs, GPUs) for agents that bills only while code runs.
+
+## @dr_cintas - quantum-safe: agent skill for post-quantum crypto migration
+> give it to your AI agent, thank me later
+>
+> https://t.co/OFqGQdJl4Q
+>
+> *Quoting @dr_cintas:* Introducing quantum-safe. An open-source agent skill that migrates any codebase to post-quantum cryptography. Inventory weak crypto with a bundled scanner, prioritize by secrecy lifetime, migrate to hybrid ML-KEM (X25519MLKEM768) and ML-DSA / SLH-DSA, verify with tests and TLS handshakes, then write QUANTUM_SAFE.md. A migration assistant, not an audit; MIT.
+
+- **Tweet:** https://x.com/dr_cintas/status/2129362955443622151
+- **Link:** https://github.com/DrCintas/quantum-safe
+- **Quoted:** https://x.com/dr_cintas/status/2129340656904491275
+- **Filed:** [quantum-safe.md](./knowledge/tools/quantum-safe.md)
+- **What:** Recommends the quantum-safe agent skill, which scans a codebase for RSA/ECDH/ECDSA and weak TLS, then migrates to hybrid ML-KEM and ML-DSA/SLH-DSA with tests and a QUANTUM_SAFE.md report; installable in Claude Code via the plugin marketplace.
+
+## @atbeme - xagent: cross-model subagent delegation CLI and MCP server
+> alright so this popped off and the number one question im getting is
+>
+> "what setup are you using to do this"
+>
+> so i decided to open source xagent, a 100% neon+astra coded implementation of my setup thats batteries-included and ready to use
+>
+> ENJOY! https://t.co/dbF3AZAhS3
+>
+> *Quoting @atbeme:* some alpha I'm hearing from brilliant folks getting crazy results for AI-driven AI work is: gemini 4 neon driving gpt-6.2 astra. astra seems to be a genius that can build really good solutions, but pretty autistic to talk to and gemini 4 neon is just so much more ambitious
+
+- **Tweet:** https://x.com/atbeme/status/2129349146654163051
+- **Link:** https://github.com/atbe/xagent
+- **Quoted:** https://x.com/atbeme/status/2128917229035196735
+- **Filed:** [xagent.md](./knowledge/tools/xagent.md)
+- **What:** Open-sources xagent, a Go CLI/MCP server that lets Claude Code, Codex, or Antigravity delegate to other model families on existing subscriptions; it packages the earlier viral setup of an ambitious Gemini orchestrator driving a strong-but-terse GPT builder, plus cross-model adversarial review.
+
+## @steipete - imsgcrawl and wacrawl: local iMessage/WhatsApp archives for agents
+> Ask your dot to install https://t.co/6OcOxzo6N9 or https://t.co/XxoTxVFRkn to access your iMessage/WhatsApp messages without having to use computer use.
+>
+> Combine with “check my messages every 10 minutes and help me be a better friend” if you like me and sometimes forget to reply.
+
+- **Tweet:** https://x.com/steipete/status/2129329840520339954
+- **Link:** https://github.com/openclaw/imsgcrawl
+- **Link:** https://github.com/openclaw/wacrawl
+- **Filed:** [imsgcrawl.md](./knowledge/tools/imsgcrawl.md), [wacrawl.md](./knowledge/tools/wacrawl.md)
+- **What:** Two openclaw Go CLIs that snapshot the macOS iMessage and WhatsApp Desktop databases read-only into local searchable SQLite archives, letting an agent read and search messages without computer use; Steipete suggests a periodic check-in loop to help reply to friends.
+
+## @daradoescode - [Media] Model guide sheet for orchestrators
+> Here's my model guide sheet, really good info to pass to an orchestrator https://t.co/cXg4U7CrIP
+
+- **Tweet:** https://x.com/daradoescode/status/2129320877598609828
+- **What:** THIN: @daradoescode shares a personal model guide sheet (image only, contents not visible) pitched as a reference to hand to an orchestrator agent so it can pick the right model per task.
+
+## @backnotprop - Plannotator Spaces: team workspace for humans and agents (teaser)
+> We’re close 
+>
+> https://t.co/VmPNlMXRE0
+>
+> *Quoting @leerob:* Every human decision, steer, and comment needs to be training data to improve your software engineering flywheel. Your agents should never make the same error twice. Fixes need to be turned into code, skills, CI, and scripts to categorically prevent the same issue in the future.
+
+- **Tweet:** https://x.com/backnotprop/status/2129311869827506463
+- **Link:** https://plannotator.ai/workspaces
+- **Quoted:** https://x.com/leerob/status/2129232421195555192
+- **Filed:** [plannotator-spaces.md](./knowledge/articles/plannotator-spaces.md)
+- **What:** The Plannotator maintainer teases the near-launch of Plannotator Spaces, a team workspace for people and agents to decide and verify together, in reply to Lee Robinson's point that every human steer should be turned into code, skills, CI, and scripts so agents never repeat an error.
+
+## @vaibcode - BAML's code-quality metrics for agents, and the case for pruning low-value tests before merge
+> agents sould kill "low value" tests BEFORE they merge
+>
+> what we need is a way to measure the "quality" of tests. testquality is coming soon! but code quality already helps agents write more maintainable code!
+>
+> https://t.co/HFwKJd8lx5
+>
+> *Quoting @theo:* I did it again :) https://t.co/Hc1BmEwawM
+
+- **Tweet:** https://x.com/vaibcode/status/2129304635399938130
+- **Quoted:** https://x.com/theo/status/2129150545424495003
+- **Link:** https://boundaryml.com/blog/teaching-agents-to-write-maintainable-code
+- **Filed:** [boundary-teaching-agents-maintainable-code.md](./knowledge/articles/boundary-teaching-agents-maintainable-code.md)
+- **What:** Vaibhav Gupta (Boundary) argues agents should delete low-value tests before merge and previews an upcoming test-quality metric, linking Boundary's post on code-quality tooling for BAML; quoted Theo tweet ("I did it again :)") has no recoverable substance beyond a media link.
+
+## @badlogicgames - Microsoft Freehand: minimal shell-plus-memory agent harness beats heavier scaffolding
+> recommended reading. MS learns pi's lessons, creates an even simpler harness, and gers a bit of improvement. lots of caveats.
+>
+> https://t.co/SBjndHQTNm
+
+- **Tweet:** https://x.com/badlogicgames/status/2129298900251263188
+- **Link:** https://microsoft.github.io/FreeHand/
+- **Filed:** [freehand-bitter-lesson-agent-harnesses.md](./knowledge/articles/freehand-bitter-lesson-agent-harnesses.md)
+- **What:** Mario Zechner endorses Microsoft's Freehand paper, which applies the bitter lesson to agent harnesses by giving the model just a shell, its own memory and a cost meter, reporting modest gains over complex scaffolds across five benchmarks and three frontier models, with caveats he flags.
+
+## @diegocabezas01 - ChatGPT "Dot" prompt for a nightly autonomous work-while-you-sleep routine
+> Send this to your ChatGPT Dot:
+>
+> "Every night at 11:30, pick one thing I care about or keep putting off. Use my chats, to-dos, and Codex tasks for context. Research it, draft it, or build a private prototype. At 7 a.m., show me what you got done. Ask before sending or publishing."
+
+- **Tweet:** https://x.com/diegocabezas01/status/2129275359040303501
+- **What:** A copy-paste scheduled-task prompt for ChatGPT's Dot assistant that picks one neglected priority each night from chats, to-dos and Codex tasks, researches, drafts or prototypes it privately, and reports at 7 a.m. while requiring approval before sending or publishing anything.
+
+## @51bodila - Directory of 720 free Jane Street talks, podcasts, puzzles and repos with copy-paste AI study prompts
+> will Jane Street sue me for this?
+>
+> https://t.co/lFb38wDlht
+
+- **Tweet:** https://x.com/51bodila/status/2129274809229959268
+- **Link:** https://fck-janestreet.fullist.dev/
+- **Filed:** [jane-street-resource-index.md](./knowledge/articles/jane-street-resource-index.md)
+- **What:** Independent site cataloguing 720 public Jane Street resources (87 talks, 54 videos, 43 podcasts, 226 blog posts, 80 repos, 164 puzzles) where you pick items and copy one prompt so an AI builds a study plan; includes the firm's open agent_skills repo and a mock trading interview.
+
+## @novaspivack - EOS: Git-native agentic coding OS for multi-agent coordination (SwarmCNS)
+> AI coding agents don't fail at code anymore. They fail at coordination. Especially on large projects!
+>
+> I have open-sourced EOS: a Git-native agentic coding OS that works with Antigravity, Claude Code, Codex & Cursor (Grok Build) - and enables them all to share one repo with zero amnesia or collisions. [...] Five walls: context rot, status drift, phantom "done" claims, multi-agent collisions, SaaS lock-in. EOS turns plain Git-versioned Markdown & YAML into a self-verifying nervous system. Zero database. Zero SaaS. Pure Python 3.10+ stdlib + PyYAML. Core EOS never calls an LLM and costs $0 to run.
+
+- **Tweet:** https://x.com/novaspivack/status/2129264332483776961
+- **Link:** https://github.com/swarmcns/swarmcns
+- **Filed:** [swarmcns.md](./knowledge/tools/swarmcns.md)
+- **What:** Open-source Git-native coordination layer (EOS, repo named SwarmCNS) that keeps tasks, decisions and evidence as Markdown/YAML so Claude Code, Codex, Antigravity and Cursor can share one repo; uses atomic card claims, file-scope locks, hash-bound evidence and a local dashboard to fix context rot, status drift and stale "done" claims.
+
+## @clairevo - How to rebuild code review when you're drowning in PRs (Claire Vo and Zach Davis at CXO)
+> Are you in PR hell?
+> Well, save yourself.
+>
+> @zachdavis and I wrote up how to rebuild code review at @cxodev: https://t.co/yHh3DG1ZhA
+
+- **Tweet:** https://x.com/clairevo/status/2129261413617074667
+- **What:** THIN: Claire Vo announces a write-up with Zach Davis on rebuilding code review at CXO to escape "PR hell" from AI-era PR volume; the link only resolves to her own tweet, so the actual article content and method are not available.
+
+## @every - Five setups for getting AI to write like you (Every, by Laura Entis)
+> 5 setups for getting AI to write like you, from @lauraentis.
+>
+> Featuring @jerhadf, @nateliason, @danshipper, Arielle Shipper, and @ajambrosino.
+>
+> Read the full piece: https://t.co/AprQqY0E1r
+
+- **Tweet:** https://x.com/every/status/2129259296043217193
+- **Link:** https://every.to/p/five-setups-for-getting-ai-to-write-like-you
+- **What:** Every's article by Laura Entis rounds up five real-world setups for making AI output sound like the writer, drawn from builders and writers at Anthropic, OpenAI and Every (including @jerhadf, @nateliason, @danshipper, Arielle Shipper and @ajambrosino); article body was not captured, so details come from the title and tweet.
+
+## @cheese_cakee_9 - partner-skill: flow-preserving parallel agent mode with a deterministic pre-inbox gate
+> since this post is doing so well, I will plug in a skill of mine which I made in an attempt to bring back the feeling of flow state while working with many agents
+>
+> *Quoting @cheese_cakee_9:* gemini 4 neon(high) + socratic-tutor skill from Janestreet is the simplest way to get addicted to learning
+
+- **Tweet:** https://x.com/cheese_cakee_9/status/2129255731451027701
+- **Link:** https://github.com/cheese-cakee/partner-skill
+- **Quoted:** https://x.com/cheese_cakee_9/status/2129193063793021201
+- **Filed:** [partner-skill.md](./knowledge/tools/partner-skill.md)
+- **What:** The author plugs their own partner-skill (a SKILL.md plus partner.py gate that queues worker results from parallel git worktrees so only P0 issues interrupt you), riding on their earlier viral post praising Jane Street's socratic-tutor agent skill paired with a Gemini model for learning.
+
+## @coreyganim - Playbook for finding local clients and running an AI Concierge consulting model
+> Can confirm #10.
+>
+> Here's exactly how I find local clients and run AI Concierge:
+>
+> 1. I host a monthly AI For Business meetup in Charlotte for non-technical business owners.
+> 2. I get invited to run mini workshops, like showing realtors at a brokerage sales meeting how to build Claude skills.
+> 3. I start every engagement with an AI Opportunity Assessment, about 60 minutes interviewing the owner.
+> 4. The most effective discovery question: "If you could wave a magic wand, what one thing in your business would you fix?"
+> 5. I sort every pain into 3 buckets: make money, save time, improve quality.
+> 6. I match each bottleneck to a fix (existing tool, Claude Cowork with their context, or a custom Claude skill).
+> 7. We meet on 2 Zoom calls a month where they share their screen and we turn manual processes into Claude skills.
+> 8. I run our AOA framework: Audit the manual process, Optimize out steps that shouldn't exist, Automate what's left.
+> 9. Between calls I use Voxer for async communication, promising a reply within 12 business hours.
+>
+> The client gets the outcome AND the training. If you're good with Claude (or ChatGPT), this is one of the best ways to make money as an AI consultant right now. Very low supply, very high demand.
+>
+> *Quoting @milesdeutscher:* AI is the biggest wealth creation event in human history. Sadly, 99% have no idea how to capitalise on it. If I lost everything and had to get rich with AI, this is how I'd do it. Top 10 AI biz models of 2027 (FULL GUIDE).
+
+- **Tweet:** https://x.com/coreyganim/status/2129251150218055690
+- **Quoted:** https://x.com/milesdeutscher/status/2128871449008214221
+- **What:** Corey Ganim confirms item #10 (local AI consulting) from Miles Deutscher's "Top 10 AI business models" thread and lays out his concrete 9-step AI Concierge process: meetups and workshops for leads, a 60-minute opportunity assessment, a make-money/save-time/improve-quality triage, and AOA (Audit, Optimize, Automate) skill builds on biweekly Zoom calls.
+
+## @joelhooks - Rat Stack prompt audit finds no weak tests (fuzzing, property, model, mutation)
+> ran this prompt on our apps and turns out we don’t suffer from shitty tests
+>
+> fuzzing, property-based, model-based, and mutation tests
+>
+> (https://t.co/AtLA56HAfh btw)
+>
+> *Quoting @theo:* I did it again :)
+
+- **Tweet:** https://x.com/joelhooks/status/2129246883180839120
+- **Link:** https://ratstack.sh/
+- **Quoted:** https://x.com/theo/status/2129150545424495003
+- **What:** Joel Hooks ran a test-quality audit prompt (covering fuzzing, property-based, model-based and mutation testing) against his team's apps and found their suites were already solid; the prompt is tied to Rat Stack (ratstack.sh, "an app and its cloud as one typed program"), quoting Theo's terse "I did it again" post whose content was not captured.
+
+## @gabriel1 - Neon as agent manager: COO-style orchestration of coding agents
+> managing my agents with neon was like taking in a fortune 500 COO into the business
+>
+> this mf will zoom and figure out direction and ruthlessly act on it
+>
+> *Quoting @artuskg:* @minhnguyen Let Neon be the manager and ideator. Let Sol implement. Let Astra and Carbon review. Do not let Neon code (usually too bad) and neither let Carbon do the work (too slow, too expensive).
+
+- **Tweet:** https://x.com/gabriel1/status/2129235289772003459
+- **Quoted:** https://x.com/artuskg/status/2129156322608476514
+- **What:** Gabriel praises the Neon model as an agent manager that sets direction and acts decisively. The quoted @artuskg advice gives a role split: Neon manages and ideates, Sol implements, Astra and Carbon review, and Neon and Carbon should not do the coding work.
+
+## @waldekm - Don't write evals for your skills: start from user tasks, not the skill
+> Don't write evals for your skills. You've built a skill for AI coding agents and tested it on a few examples. Writing evals to prove that it works seems like the logical next step. But when you start with your skill, you start with your solution instead of your user's problem. An eval built around your skill shows how well the agent follows its instructions. It can't show whether your users are better off for having installed it.
+
+- **Tweet:** https://x.com/waldekm/status/2129220153611022828
+- **Link:** https://blog.mastykarz.nl/dont-write-evals-skills/
+- **Filed:** [dont-write-evals-for-skills.md](./knowledge/articles/dont-write-evals-for-skills.md)
+- **What:** Blog post arguing agent-skill evals should be built from realistic user tasks and a skill-independent definition of good, then compared with and without the skill on success rate and cost, including tasks outside the skill's scope.
+
+## @jayypatel18 - [Media] Claude artifact shared for overthinkers
+> overthinkers thank me later
+>
+> https://t.co/uL29rdm0on
+
+- **Tweet:** https://x.com/jayypatel18/status/2129214961465401665
+- **Link:** https://claude.ai/artifact/2V76LpBDUFRMceheXYzBNF
+- **What:** THIN: @jayypatel18 shares a public Claude artifact aimed at overthinkers, but the fetched page was only the artifact loader shell, so the artifact's actual content and purpose cannot be determined.
+
+## @jordan - AI implementation for SMEs as hybrid consulting-private equity businesses
+> want to meet more entrepreneurs who are working on AI implementation for SMEs
+>
+> there is a tremendous opportunity here for a generation of lean, cash flowing businesses, that become hybrid consulting-private equity
+
+- **Tweet:** https://x.com/jordan/status/2129196433735884996
+- **What:** Thesis that helping small and mid-sized businesses implement AI could produce lean, cash-flowing firms that blend consulting services with private-equity-style ownership of the businesses they transform. Signals a business-model idea worth tracking, with no specific tool or link.
+
+## @Ibelick - extract-taste skill recreates Evangelion's visual language in code
+> "extract-taste" really does work with anything.
+>
+> I gave it some evangelion footage and it recreated its visual language on a canvas, all in code
+>
+> *Quoting @Ibelick:* new skill: extract-taste. it takes a visual reference and recreates its design language on a canvas: typography, components, layouts, motion, etc. here I tried it with the iphone duo and spacexsi sites and the life of pablo album cover. it works with anything visual. it's a nice way to study how things you like are designed, or just let your agent study them
+
+- **Tweet:** https://x.com/Ibelick/status/2129174397495747053
+- **Quoted:** https://x.com/Ibelick/status/2128766346716500384
+- **What:** Follow-up demo of Ibelick's extract-taste agent skill, which turns any visual reference (sites, album art, now Evangelion footage) into a coded canvas reproducing its typography, layout, components and motion. Useful as a way to study design taste or give an agent a design reference.
+
+## @Vvsotnikov - Nebius Spot B200/B300 GPU Prices Unusually Low
+> WTF is going on with Nebius spot GPU prices? I don't remember ever seeing B200/B300 so cheap, that's crazy
+>
+> time to run some pet projects over the weekend I guess
+
+- **Tweet:** https://x.com/Vvsotnikov/status/2129173490997899495
+- **What:** Vladimir Sotnikov flags that Nebius spot prices for Blackwell B200 and B300 GPUs have dropped to levels he has never seen, planning weekend pet projects on them; the price screenshot is not available in the text, so exact figures are unknown.
+
+## @KingBootoshi - Gemini 4 Neon Shows How to Gate Staging/Prod Pushes with TLA+ TLC
+> ok i thought my TLA+ checks are just CI theatre but gemini 4 neon figured out how to actually lock down staging/prod pushes with TLC
+>
+> DUDE IT IS GOATED
+>
+> I CANNOT EXPRESS HOW GOATED THIS MODEL IS
+>
+> reason 2. and 3. are ESPECIALLY goated
+
+- **Tweet:** https://x.com/KingBootoshi/status/2129164210362012043
+- **What:** Bootoshi had suspected his TLA+ specs in CI were just theatre, but says Gemini 4 Neon worked out how to use the TLC model checker to genuinely gate staging and production pushes, praising the model's numbered reasoning (the screenshot with those reasons is not captured in the text).
+
+## @gdb - OpenAI Dot Proactively Finds a Better Constant-Weight Code (A(32,12,15) >= 633)
+> when your dot proactively makes a fundamental discovery because it knows you're interested in a topic:
+>
+> https://t.co/nFq19khFSw
+
+- **Tweet:** https://x.com/gdb/status/2129079697212629083
+- **Link:** https://echo.ls/dots-cwc/
+- **Filed:** [openai-dot-discovers-constant-weight-code.md](./knowledge/articles/openai-dot-discovers-constant-weight-code.md)
+- **What:** Brockman shares a write-up where a user's always-on OpenAI Dot, unprompted, built on a two-day-old 630-word code and found a verified 633-word constant-weight code for A(32,12,15) in seconds of hosted CPU compute, a small but striking example of proactive agent initiative.
+
+---
+
+# Friday, December 4, 2026
+
+## @ziwenxu_ - Game Dev Vocabulary Glossary to Prompt AI With (Game Feel to Netcode)
+> As Poteto said we can only prompt what we know. So here's the game dev vocabulary to feed your AI to help you to build the game.
+>
+> (Long categorized glossary: Game feel, Fun and motivation, Responsiveness, Interface, Multiplayer/netcode and systems correctness, Performance, Light, Shadows, Materials, Reflections, Sky/air/water, Camera, Geometry, Nature, Audio, Production and quality)
+>
+> *Quoting @poteto:* learn new words. you can only ask for what you can imagine • coyote time • hitstop • impact frame • perceived latency • optimistic UI • graceful degradation • progressive disclosure • information scent • liveness • deadlock freedom • linearizability • vacuously true
+
+- **Tweet:** https://x.com/ziwenxu_/status/2129076297951322265
+- **Quoted:** https://x.com/poteto/status/2128224903812006072
+- **What:** Building on @poteto's point that you can only ask AI for what you can name, Ziwen expands a short word list into a huge categorized glossary (coyote time, hitstop, rollback netcode, ReSTIR, frame pacing, linearizability) to use as prompt vocabulary when directing AI to build games.
+
+## @_danilo - PostHog Coherence: Cheap Structural Checks for Agent-Written Code
+> Coherence is ready to help you unfuck agent development
+>
+> - detect duplicated implementations and lists across files
+> - enforce component boundaries, stop cyclic dependency tangles
+> - enforce chokepoints for secure resources
+> - make handoffs cheap and fast
+>
+> https://t.co/Kj5kYWWS5r
+
+- **Tweet:** https://x.com/_danilo/status/2129061685423903015
+- **Link:** https://github.com/PostHog/coherence
+- **Filed:** [posthog-coherence.md](./knowledge/tools/posthog-coherence.md)
+- **What:** PostHog's open-source Coherence hooks into Claude Code, Codex and similar agents to catch duplicated definitions, layer and cycle violations, and security-chokepoint bypasses with deterministic checks instead of extra inference, keeping agent-built codebases from rotting.
+
+## @jalalash - Prompt to Give Agents Slack Pings with Done/Ask/Fail Milestones and Timed Defaults
+> want your agents to ping you like this? paste this to your agent:
+>
+> "walk me through a slack workflow with a webhook trigger that DMs me the text it receives. then write a script: notify done|ask|fail "<one line>". it posts to the webhook and adds a link to resume this session. keep the webhook url in a secret file. rule: one ping per milestone, when you are done, blocked or need a decision. a decision comes with a default and a time."
+>
+> *Quoting @jalalash:* i regularly run 20+ agents day and night. i do not watch them. they do report to me... every ping has the same shape: what is done, what is blocked, what needs me, a link that reopens that agent's session. if a decision is mine, it comes with a default and a time. no answer by 09:00? the agent takes the default.
+
+- **Tweet:** https://x.com/jalalash/status/2129028060347511050
+- **Quoted:** https://x.com/jalalash/status/2128964935158001803
+- **What:** A copy-paste prompt that has an agent build a Slack webhook notifier (notify done|ask|fail) with a session-resume link and a secret-file webhook URL. It follows the author's rule from the quoted post: one ping per milestone, and every decision comes with a default and a deadline, so 20+ agents can run unwatched.
+
+## @mathieu_brglt - OpenAI mcpfs: Mount MCP Servers as a Filesystem for Agents
+> OpenAI just open-sourced mcpfs, and the idea is surprisingly simple: turn MCP servers into filesystems.
+>
+> Instead of exposing every tool definition to an agent upfront, mount an MCP server like a regular directory.
+>
+> → Tools become executable commands. → Resources become files. → Skills become directories.
+>
+> Agents can discover capabilities with ls, read documentation with cat, execute tools and compose their outputs using Unix pipes. ... Still experimental, but a very interesting direction for agent harnesses.
+
+- **Tweet:** https://x.com/mathieu_brglt/status/2128986533965525300
+- **Link:** https://github.com/openai/mcpfs
+- **Filed:** [mcpfs.md](./knowledge/tools/mcpfs.md)
+- **What:** openai/mcpfs is a Rust FUSE and virtio-fs layer that exposes MCP servers as a read-only filesystem, so agents find tools with ls, read resources with cat, and pipe tool output with shell commands. This avoids loading all tool definitions into context. The README says it is a demo, not production ready.
+
+## @arasakik - $0 to $80M Run Rate in 7 Months with 3 People and a Fleet of AI Agents
+> $0 to $80M run rate in 7 months, profitable, with 3 people and a fleet of AI agents
+>
+> My AI entertainment startup launched 7 months ago. We just crossed an $80M run rate and we're profitable. ... three of us started building heyyyy, a narrative game in the AI consumer entertainment space, and anything we'd normally hire for, we built an agent for instead. There are no contractors. ... Now we have a fleet of agent departments: marketing, ad creative, customer support, SEO, QA, product analysis, engineering, and so on. Each has its own Slack channel and its own memory... One agent's only job is building other agents.
+
+- **Tweet:** https://x.com/arasakik/status/2128980687449702489
+- **What:** A founder (previously A Thinking Ape) claims his 3-person startup heyyyy, a narrative AI game, hit an $80M run rate and profitability in 7 months by replacing every hire with an agent department. Each has its own Slack channel and memory, and one agent builds other agents. He ties it to Situational Awareness's "virtual department" idea; the numbers are self-reported.
+
+## @NickADobos - Launch Video Built via a Pixel-Perfect HTML App Twin and a Custom 3D Studio (almonk's Rex launch)
+> How to make a launch video in 2026:
+>
+> - first build an entire 3d video editing app
+> - convert your entire app UI into a different programming language ensuring it's pixel perfect
+> - edit the video
+>
+> Incredible. 2 years ago this would have taken so long you couldn't do it even with an infinite budget. I'm taking notes.
+>
+> *Quoting @almonk:* A lot of people asked about how I made this video... For the site, I had an agent spend all night building a UI clone of our macOS app in html/css... continually checking pixel difference between the native app and the twin... I take a still of every 2d frame and project it into 3d space... For the launch video I created a little 3d studio app UI in the style of Blender...
+
+- **Tweet:** https://x.com/NickADobos/status/2128947386903048223
+- **Quoted:** https://x.com/almonk/status/2128782424326738428
+- **What:** Nick Dobos marvels at almonk's Rex launch video workflow: an agent cloned the native macOS app as an HTML/CSS twin by iterating on pixel diffs, frames were projected into 3D for depth of field, and a custom Blender-style studio app assembled the video in about an hour. His point is that cheap agent-built bespoke tooling makes this approach newly practical.
+
+## @ThePrimeagen - Against Software Factories: Build Tools That Sharpen Human Decisions (responding to Yegge)
+> You should not make software factories
+>
+> You should make tools that increase human creativity and preciseness and ability to specify exactly what you want
+>
+> Every tool that makes it easier for you to make specific and defined decisions into what you are building is better than yielding decisions/observation into making decisions to the AI.  This typically results in a mid product at best
+>
+> *Quoting @Steve_Yegge:* I've been working with software factories every day since I launched Gas Town on January 1st... I'm on my sixth factory now, having burned down the previous five... As frontier models get smarter, the mechanical parts of software factories disappear from view... when all other constraints disappear, the only constraint remaining is human attention.
+
+- **Tweet:** https://x.com/ThePrimeagen/status/2128938921732309390
+- **Quoted:** https://x.com/Steve_Yegge/status/2127977854944288923
+- **What:** Primeagen pushes back on Yegge's long post, which argues software factories are temporary scaffolding for weak models and that human attention becomes the last bottleneck. His counter is to build tools that sharpen human specification and decision-making, since delegating decisions to the AI yields mid products.
+
+## @danshipper - DSPy Ultimate Guide: Auto-Writing Prompts from Examples and a Scoring Metric
+> if you're rewriting your prompts by hand every time a new model comes out, try DSPy
+>
+> you give it examples and a way to score the results and it writes the prompts for you
+>
+> @hammer_mt who runs evals at @every wrote the ultimate guide:
+> https://every.to/guides/dspy-the-ultimate-guide
+
+- **Tweet:** https://x.com/danshipper/status/2128932460205388143
+- **Link:** https://every.to/guides/dspy-the-ultimate-guide
+- **What:** Dan Shipper recommends DSPy so prompts are generated automatically from examples plus a scoring function instead of being hand-rewritten for each new model, pointing to Every's eval lead Michael Taylor's comprehensive guide to using it.
+
+## @Chintan2z - Vibe-Coded GPU Pricing Pipeline Aggregating Public Sources
+> I vibe coded a pipeline which gets gpu pricing data from a bunch of public open sources. This is what the pricing looks like.
+>
+> Useful to track pricing of all sources because of underlying quality differences.
+>
+> Let me know if this useful and you want something specific.
+
+- **Tweet:** https://x.com/Chintan2z/status/2128915732469604654
+- **What:** THIN: Chintan shares a self-built pipeline that aggregates GPU rental pricing from public sources, to compare providers given quality differences; the pricing chart is an image not visible in the tweet text, so specific prices and providers are unknown.
+
+## @doodlestein - The Agent Flywheel: Jeffrey Emanuel's 29-Sheet Presentation on Agent-Swarm Software Development
+> I took some transcripts of talks and interviews I've given about my approach to software development and distilled the key ideas and principles into a presentation:
+
+- **Tweet:** https://x.com/doodlestein/status/2128910608716444088
+- **Link:** https://agent-flywheel.com/presentation
+- **Filed:** [agent-flywheel-presentation-29-sheets.md](./knowledge/articles/agent-flywheel-presentation-29-sheets.md)
+- **What:** Interactive 29-slide deck distilling Emanuel's talks on running a software factory with agent swarms, built around six things that stay scarce when labor is cheap and one loop at every scale, backed by stats like 70,000 commits and 1.5 trillion tokens in November 2026.
+
+## @GaoShanZkk - Google AI Studio Guide: Cua Driver Computer Use for Antigravity via MCP
+> 卧槽！Antigravity 用户全体起立！！再也不用羡慕隔壁 Codex 了😭 Google AI Studio 公开了 Cua Driver 的集成指南，直接为 Antigravity 解锁 Computer Use 能力。1、后台干活，不抢鼠标 2、三大操作系统全部支持（macOS、Windows、Linux） 3、告别截图猜坐标，读取系统原生无障碍树识别 UI 控件 4、Antigravity 零代码接入，将 Cua Driver 配置为本地 MCP 服务器；进阶玩家可用 Python 或 TypeScript SDK 搭建自动化工作流。把官方文档丢给 Antigravity 让它自己完成安装配置。
+
+- **Tweet:** https://x.com/GaoShanZkk/status/2128909838319297001
+- **Link:** https://aistudio.google.com/learn/partner-cua-computer-use-gemini
+- **What:** Chinese-language announcement that Google AI Studio published an official guide for wiring Cua Driver into Antigravity as a local MCP server, giving it background desktop computer use across macOS, Windows, and Linux via the accessibility tree rather than screenshot-coordinate guessing, matching Codex's capability.
+
+## @ayalstern - SubQ Savant: 4M-Token Context LLM from Miami Lab Subquadratic
+> AI Frontier Lab built in Miami 👇
+>
+> *Quoting @alex_whedon:* Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs. It's 20x cheaper than Sonnet and has a 4M-token context window. It sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length. $.10 in / $.50 out, no long context premium; 386 tokens per second output; time to first token <45s at 4M tokens; 92.6% on RULER at 4M tokens; 66.4% on DeepSWE. First 10K people to sign up get $15 in free tokens.
+
+- **Tweet:** https://x.com/ayalstern/status/2128901830847394036
+- **Quoted:** https://x.com/alex_whedon/status/2128158992551587996
+- **Link:** https://subq.ai/
+- **Filed:** [subq-savant-4m-token-context-model.md](./knowledge/articles/subq-savant-4m-token-context-model.md)
+- **What:** Ayal Stern boosts Subquadratic as a Miami-built frontier AI lab; the quoted launch post describes SubQ Savant, a 4M-token-context reasoning model priced at $0.10/$0.50 per million tokens (about 20x cheaper than Sonnet) with 92.6% on RULER at 4M and 66.4% on DeepSWE, pitched as a Transformer alternative.
+
+## @pggalaviz - Anthropic's guide to running Claude Code in large codebases
+> Today I found Anthropic's guide on running Claude Code in large codebases going around again.
+>
+> I think I've read it before, but anyways it's worth reading even if your codebase is small. Some of the points that stood with me:
+>
+> - Keep your root CLAUDE.md file short, just pointers and gotchas, and everything else lives next to the code.
+> - You can start the session in the folder you're changing, that's less noise in context and fewer wrong guesses.
+> - A read-only subagent can map the code first, then the editing goes in a second step.
+> - Yo should revisit your configs when the new model ships, rules written for an older model can hold the new one back.
+>
+> Some of my "the model got worse" days turned out to be inconsistent config been shared to all the repos instead of each keeping it's own.
+>
+> Bookmark it for your next refactor:
+> https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start
+
+- **Tweet:** https://x.com/pggalaviz/status/2128895100797485137
+- **Link:** https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start
+- **Filed:** [claude-code-large-codebases-best-practices.md](./knowledge/articles/claude-code-large-codebases-best-practices.md)
+- **What:** Anthropic's "Claude Code at scale" guide on large-codebase practice, summarized by @pggalaviz: keep root CLAUDE.md to pointers and gotchas, start sessions in the target folder, map code with a read-only subagent before editing, and revisit configs on each new model release.
+
+## @gabriel1 - Prompting as high-bitrate information transfer, with a "step back and question everything" prompt
+> "read every prompt i every wrote about this problem across threads, take 10 steps back, and in an unbiased way think deeply about what my real intentions are and question everything we've done
+>
+> then send out an astra, fable, and neon agent to discover problems given this"
+>
+> *Quoting @gabriel1:* being good at prompting is the ability to dump super high bitrate information from your head into an ai, not "structuring text with clever wording"
+
+- **Tweet:** https://x.com/gabriel1/status/2128869258134274319
+- **Quoted:** https://x.com/gabriel1/status/2128847897173148139
+- **What:** Gabriel argues good prompting means dumping dense context from your head into the AI rather than clever wording, and gives a concrete example: have the agent reread all your past prompts on a problem, reassess your real intent, then dispatch astra, fable and neon agents to find problems.
+
+## @vineerpasam - Collecting prompt words that stop AI from producing ugly UIs
+> I have been collecting the words that stop AI from building ugly UIs https://t.co/3xgLjkyvJh
+>
+> *Quoting @vineerpasam:* I have been collecting the words that turn AI slop into production code https://t.co/QPORggfLqG
+
+- **Tweet:** https://x.com/vineerpasam/status/2128862314304823655
+- **Quoted:** https://x.com/vineerpasam/status/2128536866387636702
+- **What:** THIN: @vineerpasam shares a self-quote of a vocabulary list of prompt words meant to steer AI away from ugly UI output, following an earlier list for turning AI slop into production code. The actual words are in media not captured, so the content cannot be verified.
+
+## @mariofilhoml - Two-step "kaggle loop" prompt for Neon: build the best ML solution, then cut complexity 100x
+> Neon can do the "kaggle loop" for you:
+>
+> 1. Ask it to create the best ML solution ever to your task/dataset, no matter how complex, ensembled, feature engineered etc
+>
+> 2. Ask it to reduce the complexity and time to run by 100x (s/o @poteto)
+>
+> Final solution is strong and feasible
+
+- **Tweet:** https://x.com/mariofilhoml/status/2128844126951272501
+- **What:** A two-prompt workflow for the Neon coding agent on ML tasks: first have it build an unconstrained, heavily ensembled and feature-engineered best-possible solution, then have it simplify and speed it up by 100x (credited to @poteto). The claimed result is a model that stays strong but is practical to run.
+
+## @marcos_placona - Cutting AGENTS.md from 27.8 KB to 192 bytes, validated by a blinded eval
+> My AGENTS.md was 27.8 KB, about 7k tokens on every turn. Today it's 192 bytes, and a blinded eval says the other 27 KB wasn't earning its place.
+>
+> I ran @poteto's audit prompt on the repo my agent setup works from. Anything a machine can check became code: a linter (10 rules), a pre-tool-use hook and 27 tests. Prose is left only for what no check can catch.
+>
+> Then the eval, rules registered up front: two real tasks, 3 fresh sandboxed runs per condition, scored by probes against mock servers plus a judge from a different model that only saw anonymised diffs.
+>
+> Scores out of 20: Full doc: 19.0, Domain rules only: 18.5, Three sentences: 10.0
+>
+> The domain version's whole lead came from two behaviours: don't hand-edit the job config, and back up an untracked file before editing it. Both became hook code. Rerun, three sentences scored 17.5 against 18.5, inside my margin, so the long text went.
+>
+> Agents given the 27.8 KB doc never ran the checks, because it never mentioned them. One of the three sentences is "run make check before calling it done", and those agents ran it every time.
+>
+> 53 agent runs, $7.76 in total.
+>
+> *Quoting @poteto:* increasingly feel like most if not all of the unstructured text you have in your codebase is a liability. if you're being disciplined about it you should run evals. you may be surprised to see that it can hurt model performance. much better to make it obvious in code so no text is needed
+
+- **Tweet:** https://x.com/marcos_placona/status/2128823884699062446
+- **Quoted:** https://x.com/poteto/status/2128593148456898836
+- **What:** Marcos empirically tests poteto's claim that prose in a repo is a liability: shrinking AGENTS.md from 27.8 KB to 192 bytes, moving checkable rules into a linter, hook and tests, scored about the same (17.5 vs 18.5 of 20) in a blinded 53-run eval costing $7.76. Notably, a short "run make check" line beat the long doc at getting agents to run the checks.
+
+## @sahilypatel - startupcredits.fyi directory of free startup credits
+> startup founders thank me later
+>
+> https://t.co/nVIY9D6mTP
+
+- **Tweet:** https://x.com/sahilypatel/status/2128765361420198357
+- **Link:** https://startupcredits.fyi/
+- **Filed:** [startupcredits-fyi-free-startup-credits-directory.md](./knowledge/articles/startupcredits-fyi-free-startup-credits-directory.md)
+- **What:** Points founders to startupcredits.fyi, a directory of about 270 programs offering roughly $5.3M in free credits (AWS, OpenAI, Google Cloud, Stripe, Notion and more), with an agent prompt that checks eligibility and fills in applications; around $2.5M needs no investor.
+
+## @VadimStrizheus - Prompt phrases to push AI models harder
+> this feels illegal to know…
+>
+> but there's something about telling your ai models to:
+>
+> - make it 100x faster
+> - open its third eye
+> - act like you have unlimited time + usage
+> - to use as much subagents as needed
+> - remove 50% of the code while improving production
+>
+> the models just start to work in ways that you never imagined.
+>
+> highly recommend to try this out.
+
+- **Tweet:** https://x.com/VadimStrizheus/status/2128754956672831701
+- **What:** Shares a set of anecdotal prompt tricks (demand 100x speed, claim unlimited time and usage, allow unlimited subagents, cut 50% of the code while improving production quality) that reportedly make AI coding models behave more ambitiously, though with no evidence beyond personal experience.
+
+## @levelsio - "Everyone creates but nobody consumes"
+> Everyone creates but nobody consumes https://t.co/yV7DnpVvuC
+
+- **Tweet:** https://x.com/levelsio/status/2128739070125965727
+- **What:** THIN: @levelsio posting a short observation that everyone creates content or products while nobody consumes them; the tweet only links back to itself (likely an attached image or video), so the specific context is not available.
+
+## @Zuckjet - AI didn't kill unit tests, it killed box-checking tests
+> One PR. 800K+ lines of unit tests, deleted.
+>
+> Sherwood from Sazabi posted that screenshot in October and the timeline argued about it for weeks. Kun Chen's DeepSWE experiment banned the agent from writing tests: success rate went slightly up and token spend went down. Momentic hand-reviewed 1,000 AI-written unit tests and kept 96. The author argues two claims are being blended: "bad unit tests are useless" (old consensus; Google's "change-detector tests", DHH's test-induced design damage) and "all unit tests are useless". What changed: the same model writes questions and answers, code got cheap so coupled tests churn, and humans can't review it all. EvalPlus (80x more HumanEval tests dropped GPT-4 from 88.4% to 76.2%) shows unit tests still catch edge cases. Delete reverse-engineered/heavy-mock tests (check with mutation testing); keep human-specified tests for pure logic, money, permissions, state machines; make tests the agent's objective function and don't let it edit them. Deleting unit tests moves verification up to integration/E2E.
+>
+> *Quoting @shcallaway:* We deleted 800k lines of unit tests from the @sazabi monorepo earlier this week. Three hypotheses: 1- Unit tests "lock-in" slop code by making it hard to change or remove 2- Unit tests slow down dev cycles by making your agent do more work locally and by increasing CI times 3- Unit tests waste money by making your agent generate more tokens and by adding useless CI runs. Will report back soon with the results!
+
+- **Tweet:** https://x.com/Zuckjet/status/2128734086173011982
+- **Quoted:** https://x.com/shcallaway/status/2106142042405453879
+- **What:** Responds to Sazabi's deletion of 800k lines of unit tests by arguing the real target is low-value AI-generated tests (mock-heavy, reverse-engineered from the implementation), not unit testing itself, and gives a keep/delete rubric: human-set expectations for critical logic, mutation testing to prune, and tests as an agent-untouchable answer key.
+
+---
+
+# Thursday, December 3, 2026
+
+## @chenchengpro - 57 product-quality vocabulary words for building better products
+> COMPILED 57 WORDS THAT CAN MAKE YOUR PRODUCT BETTER.
+>
+> Responsiveness and perceived speed: perceived latency, response time limits, Doherty threshold, optimistic UI, skeleton screen, stale-while-revalidate, prefetch on intent, animate the result not the wait. Motion: frequency-gated motion, ease-out vs ease-in, interruptible animation, rubber-banding, reduced motion, hitstop / juice. Information and navigation: progressive disclosure, information scent, affordance / signifier, Hick's/Fitts's/Jakob's law, empty state, command palette. Error tolerance: undo over confirm, poka-yoke, idempotency, autosave, local-first. Visual consistency: CLS, design tokens, concentric radius, tabular numerals. Copy: microcopy, verb-first labels, front-loading. Product judgment: job to be done, time to value, pit of success, escape hatch, paper cuts, friction log, Kano model, peak-end rule, dogfooding. Bonus system words: race condition, debounce / throttle, p99 tail latency, cold start, backpressure, eventual consistency.
+>
+> *Quoting @poteto:* learn new words. you can only ask for what you can imagine • coyote time • hitstop • impact frame • perceived latency • optimistic UI • graceful degradation • progressive disclosure • information scent • liveness • deadlock freedom • linearizability • vacuously true
+
+- **Tweet:** https://x.com/chenchengpro/status/2128692083011789077
+- **Quoted:** https://x.com/poteto/status/2128224903812006072
+- **What:** Expands @poteto's "you can only ask for what you can imagine" idea into a 57-term glossary of UX, motion, error-tolerance and systems vocabulary (optimistic UI, Doherty threshold, poka-yoke, idempotency, backpressure) that can be used to prompt AI agents and critique products with precision.
+
+## @kjb_astro - Gaia BH27: new nearest known black hole, orbited by a white dwarf merger product
+> I'm returning to Twitter to tell you that we have a new nearest known black hole to Earth, for the 2nd time this week!
+>
+> It is 400+ light years away, but at this rate, they'll be uncomfortably close in no time.
+> https://arxiv.org/abs/2612.05617
+
+- **Tweet:** https://x.com/kjb_astro/status/2128691693478416700
+- **Link:** https://arxiv.org/abs/2612.05617
+- **Filed:** [gaia-bh27-white-dwarf-merger-nearest-black-hole.md](./knowledge/articles/gaia-bh27-white-dwarf-merger-nearest-black-hole.md)
+- **What:** Kareem El-Badry announces Gaia BH27, an 8.9 solar-mass black hole 129 pc away (the nearest known) paired with a magnetic white dwarf that is likely a WD+WD merger product on a 16.3-year orbit, the second nearest-black-hole record this week.
+
+## @lucataco - Cloudflare Radar post-quantum safety checker for websites
+> Is your site post-quantum safe?
+>
+> @cloudflare Radar has a free checker
+>
+> scroll down & test yours today:
+> https://radar.cloudflare.com/post-quantum
+
+- **Tweet:** https://x.com/lucataco/status/2128681189150249135
+- **Link:** https://radar.cloudflare.com/post-quantum
+- **What:** Luis Catacora points to Cloudflare Radar's free post-quantum page, which includes a tool to test whether a given website supports post-quantum-safe key exchange; the page itself was behind a Cloudflare challenge so details come only from the tweet.
+
+## @noah_z_zhang - software-craft-glossary: 435-term agent skill of named software concepts
+> THE ONLY SKILL that you need to complete change how you build software
+> https://t.co/RqRS7zCTf0
+>
+> Software-craft-glossary contains all important skills, but all in 1.
+>
+> some are listed by @poteto and explained by @vineerpasam (thanks a lot!)
+>
+> *Quoting @poteto:* learn new words. you can only ask for what you can imagine • coyote time • hitstop • impact frame • perceived latency • optimistic UI • graceful degradation • progressive disclosure • information scent • liveness • deadlock freedom • linearizability • vacuously true
+
+- **Tweet:** https://x.com/noah_z_zhang/status/2128679297741095391
+- **Quoted:** https://x.com/poteto/status/2128224903812006072
+- **Link:** https://github.com/Learnmore-smart/software-craft-glossary
+- **Filed:** [software-craft-glossary.md](./knowledge/tools/software-craft-glossary.md)
+- **What:** Noah packages poteto's list of precise vocabulary (coyote time, hitstop, optimistic UI, linearizability) into a single installable agent skill with 435 named concepts, on the premise that giving an AI the right words lets you ask for behaviors you could not otherwise specify.
+
+## @mernit - Beam: rent an H200 GPU for under $1
+> PSA: you can rent an H200 for less than $1 on https://t.co/O2YAndL2uq
+
+- **Tweet:** https://x.com/mernit/status/2128665016585064466
+- **Link:** https://www.beam.cloud/
+- **Filed:** [beam-cloud-compute-for-agents.md](./knowledge/articles/beam-cloud-compute-for-agents.md)
+- **What:** Eli Mernit flags that Beam (sandboxes, VMs and GPUs for agents, sub-second launch, pay only while code runs) offers H200 GPU rental for under $1, a cheap on-demand option for model and agent workloads; price claim comes from the tweet and is unverified.
+
+## @dexhorthy - Factory's migrate-post-quantum agent skill for auditing and migrating crypto
+> for those of you sick of the vague posting about post-quantum-crypto, here's something a lot more concrete - awesome work from @EnoReyes and the factory research/cyber teams
+>
+> *Quoting @factory:* Today we're releasing migrate-post-quantum, an open-source agent skill to help developers audit & migrate cryptography to post-quantum standards. We're also committing up to $1M in Factory credits to help critical OSS projects modernize.
+
+- **Tweet:** https://x.com/dexhorthy/status/2128633711973544393
+- **Quoted:** https://x.com/factory/status/2128618549803638971
+- **Link:** https://factory.com/news/migrate-post-quantum
+- **Filed:** [factory-migrate-post-quantum-cryptography.md](./knowledge/articles/factory-migrate-post-quantum-cryptography.md)
+- **What:** Dex endorses Factory's release of migrate-post-quantum, an open-source agent skill that audits codebases for classical cryptography and migrates them to post-quantum standards, backed by up to $1M in credits for critical OSS projects; offered as a concrete antidote to vague post-quantum hype.
+
+## @ClaudeDevs - Anthropic Terraform Provider Public Beta for Managed Agents
+> The Anthropic Terraform provider is now in public beta.
+>
+> Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.
+>
+> Set `anthropics/anthropic` as a provider to try it. https://t.co/pQi0HmVyb4
+
+- **Tweet:** https://x.com/ClaudeDevs/status/2128621163396088106
+- **What:** Anthropic announces a Terraform provider (`anthropics/anthropic`) in public beta that lets teams define Claude Managed Agents, workspaces and members as infrastructure-as-code, version them in git and review changes through terraform plan.
+
+## @thekitze - [Media] Joking Move from Next.js to "Laravel Rust"
+> aight bro i'm moving everything to @laravel rust 💀 rip next https://t.co/2e9RzqC69J
+
+- **Tweet:** https://x.com/thekitze/status/2128595640032919979
+- **What:** THIN: @thekitze joking that he is moving everything to a "Laravel Rust" stack and burying Next.js; the only link is a self-reference to the tweet, so the actual announcement or media being reacted to is not visible.
+
+## @poteto - Unstructured Text in a Codebase Is a Liability for Agents
+> increasingly feel like most if not all of the unstructured text you have in your codebase is a liability
+>
+> if you're being disciplined about it you should run evals. you may be surprised to see that it can hurt model performance
+>
+> much better to make it obvious in code so no text is needed
+
+- **Tweet:** https://x.com/poteto/status/2128593148456898836
+- **What:** Argues that prose such as docs, comments and instruction files in a repo can degrade coding-model performance, recommends validating with evals, and prefers making intent self-evident in the code itself so no explanatory text is needed.
+
+## @feral_eyes - Personal Chef vs Uber Eats Cost Breakeven Math
+> btw if you order around 4 Uber Eats meals a week, you can afford to hire a culinary school student as a personal chef, get 3-4x more meals, and customize them to your taste and nutritional preferences.
+>
+> said another way, if you're ordering ~16 meals a month, you'll break even on spend and get ~50 home cooked meals out of it
+
+- **Tweet:** https://x.com/feral_eyes/status/2128586868673462588
+- **What:** Cost-comparison argument that roughly 16 delivery meals a month costs about the same as hiring a culinary school student as a personal chef, who would supply around 50 customized home-cooked meals, a lifestyle-economics tip rather than a tech topic.
+
+## @IgorZIJ - Pull Requests as Batching "Inventory" That Agents Make Obsolete
+> correct take
+>
+> PRs were only needed because it wasn't feasible for humans to review changes in smaller chunks with higher frequency, it had to be batched
+>
+> but batching in itself is a terrible anti-pattern, it's analogous to "inventory" in lean / toyota.
+>
+> same problem as why shipping continuously is better than "big releases" - the risk of a change grows exponentially with its size. PRs are the same but on a smaller scale
+>
+> now that review capacity is unlimited, there's no reason whatsoever to batch changes into PRs and create this "inventory of unreleased code"
+>
+> *Quoting @lukerramsden:* Pull requests are a 20th-century artifact. When engineers ship 20 changes a day with agents, PRs are a waste of space. Read 'Extreme Programming'! Was written in like, 1999!
+
+- **Tweet:** https://x.com/IgorZIJ/status/2128583741345824931
+- **Quoted:** https://x.com/lukerramsden/status/2128550835126669409
+- **What:** Igor endorses Luke Ramsden's claim that PRs are obsolete in an agent-driven workflow, adding a lean-manufacturing argument that PRs are batched "inventory" whose risk grows with size and that unlimited AI review capacity removes the reason to batch changes at all.
+
+## @dani_avila7 - Claude Code harness-audit Command for Auditing Agent Harnesses
+> New harness-audit command in Claude Code
+>
+> Run:
+> /claude-api harness-audit
+>
+> It audits your agent harness to:
+>
+> - Identify code designed for older models
+> - Review loop limits, subagents, and context management
+> - Detect unnecessary workarounds and injected reminders
+> - Identify parameters that need recalibration
+> - Propose fixes as code diffs
+> - Generate a verification plan
+>
+> The entire audit is read only, it doesn't execute or modify your project code
+
+- **Tweet:** https://x.com/dani_avila7/status/2128567822985146737
+- **What:** Announces a read-only /claude-api harness-audit command in Claude Code that reviews an agent harness for scaffolding built for older models, such as loop limits, subagent use, context management, workarounds and injected reminders. It proposes recalibrations as code diffs plus a verification plan.
+
+## @yonasbe - Ramp's CI Playbook: 14 GitHub Actions Techniques Cutting Frontend CI from 6m30s to 50s
+> Ramp's CI playbook (for GitHub Actions):
+>
+> @pontusab cut frontend CI on Ramp's Glass from 6m30s to 50s and reports 200+ hours of waiting saved every week. You can do the same with your agent.
+>
+> We turned his 20+ posts and @tryramp's blog posts into 14 techniques with the exact GitHub Actions changes, starting with swapping the type checker, test runner, linter and formatter.
+>
+> Prompt attached. Hand the image or this page to your agent: https://t.co/XHoXMkA1sJ
+
+- **Tweet:** https://x.com/yonasbe/status/2128553806791327860
+- **Link:** https://starsling.dev/ci-playbooks/ramp
+- **What:** StarSling's playbook distills 20+ posts from @pontusab and Ramp's blog into 14 GitHub Actions techniques, which took Ramp Glass frontend CI from 6m30s to 50s (200+ waiting hours saved weekly); it starts by swapping the type checker, test runner, linter and formatter, and is packaged as a prompt to hand to a coding agent.
+
+## @businessbarista - Distractless: AI Focus Skill with Calendar Blocking and Eisenhower Prioritization
+> Introducing distractless, an AI skill that gets you locked the f*ck in. 
+>
+> I have raging ADHD, so I needed to build a system that helps me remove distractions, prioritize competing work, make big ambiguous projects less abstract, and block my calendar thoughtfully. 
+>
+> Distractless has become my solution. 
+>
+> Some features: 
+> 📅 Reads your calendar and fits focus blocks around your meetings (nothing gets added without your OK)
+> 🎯 Uses the Eisenhower Matrix to prioritize important & urgent work 
+> 🔒 Block setup that creates a time-based focus session with distracting apps/sites (like Slack, X, Messages, etc) blocked
+> ⏱️ Kickoff when a block starts, check-in when it ends, then it replans the rest of the day
+> 🤝 Urgent but not important work gets routed to a relevant agent or teammate
+>
+> Download it here: https://t.co/TbIo5kPZz9
+
+- **Tweet:** https://x.com/businessbarista/status/2128553222637801876
+- **Link:** https://www.tenex.co/skills/distractless
+- **What:** Alex Lieberman releases Distractless, an agent skill (for Claude Code and Cursor, distributed by Tenex as a zip with two Mac scripts) that reads your calendar, sorts work via the Eisenhower Matrix, proposes focus blocks only after approval, blocks chosen apps and sites, and replans the day after each block.
+
+## @levelsio - How to Check Whether SSH Uses Post-Quantum Key Exchange (mlkem768x25519)
+> You can check if your SSH connection is ✅ post-quantum
+>
+> ssh -v -p <port> user@<server> exit 2>&1 | grep 'kex: algorithm'
+>
+> If you see "mlkem768x25519-sha256" you're good
+>
+> Meaning:
+>
+> ML-KEM (post-quantum method)
+> 768 (size of ML-KEM)
+> x25519 (classic method)
+> sha256 (hash function that mixes them)
+>
+> If not ask your clanker to make it post-quantum safe!
+>
+> *Quoting @levelsio:* My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58
+
+- **Tweet:** https://x.com/levelsio/status/2128543707595153603
+- **Quoted:** https://x.com/levelsio/status/2128542436276437407
+- **What:** A copy-paste check for post-quantum SSH: run ssh -v and grep the kex algorithm line for mlkem768x25519-sha256, a hybrid of ML-KEM-768 and classic X25519 mixed via SHA-256. It builds on his quoted note that his servers are now PQ-safe, and suggests asking an AI agent to fix servers that fail the check.
+
+## @levelsio - Servers Now Post-Quantum Safe After Tailscale Adds PQ Crypto
+> My servers are now ✅ post-quantum safe https://t.co/F8aHOhyI58
+>
+> *Quoting @levelsio:* Tailscale just added post-quantum cryptography to stay safe! https://t.co/3tRkoglkAf
+
+- **Tweet:** https://x.com/levelsio/status/2128542436276437407
+- **Quoted:** https://x.com/levelsio/status/2128485778917650939
+- **What:** Levelsio announces his servers have been moved to post-quantum-safe cryptography, following up on his own earlier note that Tailscale shipped post-quantum crypto support; a practical signal that PQ key exchange is now a routine hardening step for indie operators.
+
+## @vineerpasam - [Media] Curated Prompt Vocabulary to Turn AI Slop into Production Code
+> I have been collecting the words that turn AI slop into production code https://t.co/QPORggfLqG
+
+- **Tweet:** https://x.com/vineerpasam/status/2128536866387636702
+- **Link:** https://twitter.com/vineerpasam/status/2128536866387636702
+- **What:** THIN: @vineerpasam (Vineer) sharing a collected list of prompt words or terms said to push AI coding output from sloppy to production-quality; the attached image or media was not captured, so the actual vocabulary is unknown.
+
+## @fedesimio - Bending Spoons Cut AI Coding Spend 90% With a Model-Routing Harness
+> Bending Spoons: AI coding spend is down 90%.
+>
+> In the meantime, we increased PRs per SWE more than 4x.
+>
+> Our SWE team is 400+ people.
+>
+> Inference costs per pull request rose 7x in the first half of 2026, then fell over 90% in about two months.
+>
+> From our Q3 report:
+> «During Q3, we continued improving our proprietary AI harness. It automatically selects the appropriate AI model for each task, balancing effectiveness and cost.»
+>
+> «Available models include a range of self-hosted, open-weight models, which we use for most tasks. For the most complex or highest-stakes tasks—and to supervise less advanced models—we use more expensive, closed-weight models.»
+>
+> «Our model-agnostic harness keeps us independent of any single third-party vendor.»
+
+- **Tweet:** https://x.com/fedesimio/status/2128535157896622356
+- **What:** Case study from Bending Spoons (400+ engineers) where a proprietary model-agnostic harness routes most tasks to self-hosted open-weight models and reserves expensive closed models for hard or high-stakes work and for supervising weaker ones. Inference cost per PR spiked 7x in H1 2026 then fell over 90% while PRs per engineer rose more than 4x, a concrete data point for cost-aware model routing.
+
+## @hlibtrazanov - [Media] Reaction to an Unnamed AI Video Tool for Launch Videos
+> Ok, I tested this and... WOW!!
+>
+> You know what that means for launch videos?? https://t.co/0UzKA24ne6
+
+- **Tweet:** https://x.com/hlibtrazanov/status/2128517062616027237
+- **Link:** https://twitter.com/hlibtrazanov/status/2128517062616027237
+- **What:** THIN: @hlibtrazanov (Hlib Trazanov) reacting enthusiastically after testing an unnamed tool and suggesting it changes how product launch videos get made; the tweet's media or quoted content was not captured, so the specific tool is unknown.
+
+## @emilkowalski - Polish Workflow on AI for UI for Mobile, Layout Shift and Animation
+> Shipped a new great workflow to polish your app.
+>
+> Some users value a good mobile experience, others are happy when there's no layout shift on the page, and some appreciate great animations.
+>
+> This workflow satisfies all of those people.
+
+- **Tweet:** https://x.com/emilkowalski/status/2128512313087201314
+- **Link:** https://aiforui.dev/polish
+- **What:** Emil Kowalski announces a new "Polish Your Product" workflow on his AI for UI course site (aiforui.dev/polish) that guides an agent through a polish pass covering mobile experience, layout shift and animation quality. The fetched page was only a Next.js shell with an enrollment banner, so the actual steps are not captured and it was not filed.
+
+## @ConnorShowler - Browser Games as an SEO Backlink Play (11 Indie Game Platforms)
+> Building games might be the easiest way to earn powerful Do-Follow backlinks I've come across in awhile and no one's talking about it..
+>
+> I launched my first B2C browser game less than a month ago and the site is already ranking #3 for "free {genre} game" with pure onpage SEO
+>
+> Most game creators have no idea SEO exists
+>
+> Many indie gaming sites will let you list your game on their platform for free and link back to your website from your game page or a developer profile page with a dofollow link
+>
+> +90% of the game pages and creator profiles I checked on these platforms dont link out to a website..
+>
+> With Claude/Codex its easier than ever to build your own game
+>
+> Here are the top opportunities I found for gaming platforms that give backlinks (Kongregate, itch.io, Poki, CrazyGames, Game Jolt, GX.games, Mayavoo, GOG, Newgrounds, Patch.gg, Spawnd)
+
+- **Tweet:** https://x.com/ConnorShowler/status/2128506932482740285
+- **Link:** https://www.kongregate.com/en (plus itch.io, poki.com, crazygames.com, gamejolt.com, gx.games, mayavoo.com, gog.com, newgrounds.com, patch.gg, spawnd.gg)
+- **What:** SEO tactic of building a small browser game with Claude/Codex and listing it on indie game portals that give dofollow backlinks from game or developer profile pages, since most creators leave the website field empty. Connor reports ranking #3 for "free {genre} game" within a month and lists 11 platforms (Kongregate, itch.io, Poki, CrazyGames, Game Jolt, GX.games, Mayavoo, GOG, Newgrounds, Patch.gg, Spawnd) as backlink targets; links are site homepages, so not filed.
+
+## @__tux - Square Diffie-Hellman Research Suggesting secp256k1 Near 2^102.4 Bits
+> idk what to do about this but after some discussion with friends and colleagues, i believe i may have recreated this result.
+>
+> i dont know how to ethically handle this either, but im just going to publish it because the information environment is so bad and people deserve some speculative clarity due to the impact it has.
+>
+> i can no longer feasibly confirm the results independently.
+>
+> please be respectful with me for doing this, it's a bit nerve wracking.
+>
+> secp256k1 may actually be 2^102.4bits
+>
+> https://t.co/h9UZG6ywaw
+
+- **Tweet:** https://x.com/__tux/status/2128497348288315824
+- **Link:** https://github.com/tuxxy/sqdh-list-research
+- **Filed:** [sqdh-list-research.md](./knowledge/tools/sqdh-list-research.md)
+- **What:** @__tux publishes unverified research with Lean proofs claiming a Square Diffie-Hellman attack with q^(2/5) work, implying secp256k1 may offer only about 2^102.4 bits; the repo itself says several cost proofs remain open and the result is conditional.
+
+## @thekitze - Post-Quantum Crypto Audit Prompt for Scanning All Code Projects
+> ok i pasted this prompt in my code directory, it ran very long and now i finally got the results...
+>
+> the only concllusion now is to burn all of my computers devices and routers. gg.
+>
+> Read-only. Go through all of my code projects on disk. Map every place this project relies on RSA, ECC or Diffie-Hellman: code, config, dependencies, key and cert files. Give each one a row: file:line, what it protects, post-quantum replacement (ML-KEM or ML-DSA), and 'swap now' or 'wait for library'. Put long-lived secrets first, since anything recorded today can be decrypted later. Flag SHA-1 and MD5 separately as old cleanup, and AES-128 as a move to AES-256. Last, list what lives outside the repo: CDN TLS, KMS, auth provider
+
+- **Tweet:** https://x.com/thekitze/status/2128444637178417580
+- **What:** Kitze jokingly reports running a read-only agent prompt that audits every local project for RSA/ECC/Diffie-Hellman use, mapping each to ML-KEM/ML-DSA replacements with swap-now or wait priority, plus SHA-1/MD5/AES-128 cleanup; it is a reusable post-quantum readiness audit template.
+
+## @zkMarek - /refactor-tests Skill Cuts Real Project Test Suite Wall Time 57%
+> /refactor-tests skill in action 🔥🔥🔥
+>
+> Independent results for a real life project -57% tests wall time.
+> Operation still in progress.
+>
+> *Quoting @kr4chinin:* So, time for before/after. One week in: 16 of 45 tickets done, all in our 4 Node services. Same commands, baseline commit vs today: tests 8,740 → 9,705 (+11%); suite wall time 465 → 202 s (−57%); suite CPU 783 → 593 s (−24%); DB round-trip tests in our biggest service: 1.1 s → 151 ms each
+
+- **Tweet:** https://x.com/zkMarek/status/2128439057424212006
+- **Quoted:** https://x.com/kr4chinin/status/2128437010352275790
+- **What:** zkMarek promotes the /refactor-tests agent skill, citing @kr4chinin's independent before/after on four Node services: 16 of 45 tickets in, test count up 11% while wall time fell 57% (465s to 202s), CPU fell 24%, and DB round-trip tests dropped from 1.1s to 151ms.
+
+## @vineerpasam - [Media] Share of "12 Words That Change How You Build Software" List by @poteto
+> 12 words that change how you build software
+>
+> list by @poteto
+
+- **Tweet:** https://x.com/vineerpasam/status/2128435023389081741
+- **What:** THIN: @vineerpasam sharing a list of 12 software-building words credited to @poteto — the tweet is image-only with no text or link, so the actual words are not recoverable.
+
+## @bibryam - The Bitter Lesson Ate Your AI Factory: Workflows Die to the Next Model
+> The Bitter Lesson Ate Your AI Factory
+> https://t.co/gRnJbLjh8g
+
+- **Tweet:** https://x.com/bibryam/status/2128404873100374372
+- **Link:** https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
+- **Filed:** [bitter-lesson-ate-your-ai-factory.md](./knowledge/articles/bitter-lesson-ate-your-ai-factory.md)
+- **What:** Stanislav Zmiev's essay arguing that prompt, harness, spec-driven and "software factory" workflows are made obsolete by each new model, citing Dan Luu's and Kun Chen's benchmarks where bare agents beat skills and TDD instructions.
+
+## @giyu_codes - Agent-Native Companies Win If Incumbents Can't Remove Access Bureaucracy
+> Companies reach out asking me to fix their AI transformation strategy and I quite literally tell them:
+>
+> "if you don't give me access to all that I need within one week then you aren't serious about AI transformation."
+>
+> If you're stuck in a 2 week IT access blocker you're ngmi
+>
+> *Quoting @ajkemps:* Seems to me the next few years will boil down to whether old companies can dismantle their pre-agent bureaucracies faster than agent-native companies can take their customers
+
+- **Tweet:** https://x.com/giyu_codes/status/2128394897686249582
+- **Quoted:** https://x.com/ajkemps/status/2128197700608790626
+- **What:** Backs Alex Kemper's thesis that incumbents must dismantle pre-agent bureaucracy faster than agent-native firms poach customers, with a consultant's litmus test: if a company cannot grant the access an AI transformation needs within a week (e.g. a two-week IT blocker), it is not serious.
+
+## @Jccorzot - Agent Loop CI: Affected-Tests-Only Before Merge, Full Gate After
+> This is how I save 10x costs in CI:
+>
+> Before: Push -> full gate check -> merge -> full gate check
+>
+> Now: An agent loop. Push -> Tests for affected code only -> Merge -> full gate check
+>
+> If any bug found, the loop restarts in a nee branch
+>
+> *Quoting @poteto:* @ajambrosino PRs are so last month, i merge straight to main now
+
+- **Tweet:** https://x.com/Jccorzot/status/2128368634984534525
+- **Quoted:** https://x.com/poteto/status/2127683668122710276
+- **What:** Responds to Lauren's joke about merging straight to main with a practical CI pattern: run only affected-code tests pre-merge, defer the full gate to post-merge, and let an agent loop reopen a fresh branch when the full gate finds a bug, claiming roughly 10x CI cost savings versus gating twice.
+
+---
+
 # Wednesday, December 2, 2026
+
+## @infinterenders - 29 Advanced CS Theory Terms as a Vocabulary List for Prompting Agents
+> if you work in state machines, formal methods, compilers or programming language theory, none of these words are new to you. to everyone else, each one is a whole research area.
+>
+> ->formal methods: coinductive reasoning, rely-guarantee reasoning, logical relations, proof-carrying code, counterexample-guided abstraction refinement
+> ->automata: Büchi automata, parity games, modal mu-calculus, Myhill-Nerode equivalence, stuttering simulation
+> ->compilers: sea-of-nodes IR, equality saturation, translation validation, partial redundancy elimination, defunctionalization
+> ->language theory: full abstraction, normalization by evaluation, algebraic effects, Reynolds abstraction theorem, game semantics
+> ->abstract interpretation: Galois connections, widening operators, octagon domains, size-change termination
+> ->concurrency: linearizability, hazard pointers, dynamic partial-order reduction, quorum intersection, FLP impossibility
+>
+> The way you prompt agents reflects the way you think. It's also a reflection of your standards. People assume this stuff is useless or unnecessary, but it's bare minimum in computing.
+>
+> *Quoting @poteto:* learn new words. you can only ask for what you can imagine. coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true
+
+- **Tweet:** https://x.com/infinterenders/status/2128332546509615317
+- **Quoted:** https://x.com/poteto/status/2128224903812006072
+- **What:** Extends Lauren's "you can only ask for what you can imagine" vocabulary list (game feel, UX, and correctness terms) with 29 formal-methods, automata, compiler, PL-theory and concurrency concepts, arguing precise technical vocabulary lets you steer coding agents toward higher standards and that prompt quality mirrors the author's depth of thinking.
+
+## @NotTuxedoSam - Agentic Search Over Raw Event Logs Beats Engineered Agent Memory (Bitter Lesson)
+> as i've been saying 🙂
+>
+> it's a secret superpower, in so many ways you don't even realize
+>
+> *Quoting @arjunkmrm:* I wrote about the bitter lesson for agent memory. We show that an agent running SQL queries on its own event logs achieves SOTA on all major memory benchmarks, and scales with model intelligence. We also found that dreaming doesn't add meaningful gains over raw logs as models get more capable. Current memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time.
+
+- **Tweet:** https://x.com/NotTuxedoSam/status/2128326906252787968
+- **Quoted:** https://x.com/arjunkmrm/status/2128150195246661867
+- **Link:** https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- **Filed:** [bitter-lesson-for-agent-memory.md](./knowledge/articles/bitter-lesson-for-agent-memory.md)
+- **What:** Sam endorses (with a vague "secret superpower" remark) Arjun Kumar's Hatchery essay arguing that an agent running SQL over its own immutable event log hits SOTA on memory benchmarks, scales with model capability, and gains nothing from "dreaming" consolidation, because compression is deferred to query time instead of lossy up-front.
+
+## @minhnguyen - Borrowing Management Frameworks (CIA ACH, Toyota Way, Commander's Intent) for Agent Design
+> big fan of using existing frameworks from other fields!
+> 1. Analysis of Competing Hypotheses from the CIA - Good for maximising diversity and claim robustness for deep research agents
+> 2. Toyota Way from manufacturing- Lots of parts to borrow for defining production lifecycles: kaizen, how to pace and resolve bottlenecks
+> 3. Point And Call and Crew Resource Management are good for highly autonomous runs coupled with observability. Essentially the agents are allowed to apply first mid-flight, then document (w/ filepaths!) The Two Way Door is also a good heuristic which kinda just means prioritise clearing reversible changes.
+> 4. Commander's Intent from Warfighting - generally a useful way for long horizon autonomous agents to grok the spirit of a human prompt to completion. OODA loops are kinda relevant but in practice agents are less bottlenecked by speed and more by context/permissions.
+> 5. Formal, Empirical and Normative categories from philosophy - a bit experimental, but this is essentially a way to get the agent to break down what failure mode it is experiencing. For example, identifying a problem as a formal problem helps it focus on code and verification issues, empirical problems are solved via experimental observations. It helps models be much more specific w problem solving beyond just winging "think of the next idea".
+>
+> *Quoting @shi_weiyan:* We found that human management science can multiply the performance of AI agents too. Example: simple changes to how agents are organized more than doubled a GPT-6.1 Sol swarm's solve rate on frontier math problems. 35% → 78%. Introducing Agent Management Science
+
+- **Tweet:** https://x.com/minhnguyen/status/2128306494575870349
+- **Quoted:** https://x.com/shi_weiyan/status/2128217977581355515
+- **What:** Builds on Weiyan Shi's "Agent Management Science" result (reorganizing a swarm lifted frontier-math solve rate from 35% to 78%) with a concrete list of human frameworks to port into agent design: ACH for research diversity, Toyota Way for pipeline pacing, Point-and-Call/Two-Way-Door for autonomous runs, Commander's Intent for long-horizon prompts, and formal/empirical/normative failure triage.
 
 ## @SemiAnalysis_ - Claude Ultra and Google AI Ultra Worth Over $10,000/Month at API Prices
 > Claude Ultra and Google AI Ultra are worth more than $10,000 a month at API prices.
