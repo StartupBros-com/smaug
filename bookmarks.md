@@ -1,4 +1,1572 @@
+# Wednesday, December 2, 2026
+
+## @SemiAnalysis_ - Claude Ultra and Google AI Ultra Worth Over $10,000/Month at API Prices
+> Claude Ultra and Google AI Ultra are worth more than $10,000 a month at API prices.
+>
+> Both plans cost $200 a month. Claude Ultra’s usage limit is worth $11,726 of Claude Opus 5.5 (58.6x the price), but only $2,460 of Claude Fable 5.2 (12.3x). Google AI Ultra’s is worth $10,436 of Gemini 4 Neon (52.2x). ChatGPT Pro 200 is worth 22.4x its price on GPT-6.2 Sol and 17.7x on GPT-6.2 Astra. (1/6)🧵
+
+- **Tweet:** https://x.com/SemiAnalysis_/status/2128294227326926985
+- **What:** SemiAnalysis thread comparing $200/month subscription usage limits to API-price equivalents: Claude Ultra about $11.7k on Opus 5.5 (58.6x), Google AI Ultra about $10.4k on Gemini 4 Neon, and ChatGPT Pro 17-22x depending on model.
+
+## @ryanvogel - Main Agent Session Supervising Quiet Sub-Sessions
+> this is my new workflow for working with agents to reduce noise
+>
+> the main session (that I interact with) has full access to all sub sessions and only gets notified when a response is needed so it stays extremely clean and not noisy https://t.co/KungmlAcW5
+
+- **Tweet:** https://x.com/ryanvogel/status/2128290510133444669
+- **What:** Describes an agent workflow where a clean main session can see all sub-sessions but is only notified when a response is needed, cutting noise; the tweet's attached media (likely a demo) is not captured in the text.
+
+## @swunicorn - Training a 3.4B LoRA on Viral TikToks That Beats Opus 5.5
+> Can you train a model to make viral TikTok videos?  
+>
+> I trained a 3.4B Inkling-2-Mini LoRA for $0 on Tinker. It learned from 397 viral TikTok videos with 680M views combined, across 177 companies.  
+>
+> It beats Opus 5.5 53 out of 59 times 😱  
+>
+> Example scripts + weights below https://t.co/AOT3KxPAhw
+
+- **Tweet:** https://x.com/swunicorn/status/2128249448124072122
+- **What:** The author fine-tuned a small 3.4B Inkling-2-Mini LoRA on Tinker at no cost, using 397 viral TikTok videos (680M views, 177 companies), and claims it beat Opus 5.5 in 53 of 59 comparisons, with scripts and weights shared in a follow-up.
+
+## @HSVSphere - Learning with Jane Street's Socratic Tutor Skill and LLM Quizzing
+> I've been using the Socratic Tutor skill from @JaneStreetGroup and it's incredible. Highly suggest using it in places you think you are already competent in as well.
+>
+> I was going to make a keyboard for Android to replace Thumb-Key with all the nice predictive stuff, but realized I don't know enough, and spent the next 4 hours learning it with Neon. It's truly amazing. Still have the last 20% to learn, which will be the hardest part.
+>
+> No book has ever glued me to it this much. I've been learning with LLMs a lot but this has made me believe that LLM quizzing is *the* way to go. It's fun too because you're not talking to a wall.
+>
+> You can ask it to go even harder on you if you'd like too
+
+- **Tweet:** https://x.com/HSVSphere/status/2128247619331719380
+- **What:** Testimonial for Jane Street's Socratic Tutor agent skill: the author spent four hours being quizzed on Android keyboard internals and found LLM-driven quizzing more engaging than books, and recommends it even for areas where you feel competent.
+
+## @doodlestein - cass: Local Open-Source Session Search for Coding Agents
+> I’ve been doing this for over a year now with my cass tool. It’s free, open-source, totally local, and optimized for use by agents. 1,200 GitHub Stars, 7,800 commits, and already on version 11:
+
+- **Tweet:** https://x.com/doodlestein/status/2128246825731653693
+- **Link:** https://github.com/dicklesworthstone/coding_agent_session_search
+- **Filed:** [coding-agent-session-search](./knowledge/tools/coding-agent-session-search.md)
+- **What:** Jeffrey Emanuel promotes cass (coding_agent_session_search), a local Rust TUI/CLI that indexes session histories from 30+ coding agents (Claude Code, Codex, Gemini, Cursor, Aider) into one searchable timeline with robot/JSON output for agents to mine past work.
+
+## @poteto - Vocabulary List for Prompting Agents: Game Feel, UX, and Distributed-Systems Terms
+> learn new words. you can only ask for what you can imagine
+>
+> • coyote time
+> • hitstop
+> • impact frame
+> • perceived latency
+> • optimistic UI
+> • graceful degradation
+> • progressive disclosure
+> • information scent
+> • liveness
+> • deadlock freedom
+> • linearizability
+> • vacuously true
+
+- **Tweet:** https://x.com/poteto/status/2128224903812006072
+- **What:** Argues that you can only ask AI for what you can name, and lists precise terms from game feel (coyote time, hitstop), UX (optimistic UI, information scent) and concurrency/formal methods (linearizability, liveness) to learn and use in prompts.
+
+## @coreyganim - 13 Lessons From Closing a Large AI Consulting Deal (Paid $5K Assessment, ROI-Anchored Pricing)
+> We just closed our biggest AI consulting deal.
+>
+> I want to share 13 lessons from the process that you can steal regardless of your industry.
+>
+> 1. We sold a paid $5K assessment before the bigger proposal. We credited the $5k toward the build if the client signed within 7 days (they signed on day 7).
+>
+> 2. We assessed the owner first, then built the team's assessment questions from the owner's own words (10 conversations total).
+>
+> 3. Sorted every pain into 3 buckets 1) make money 2) save time 3) improve quality. $67,680 of their potential $108,700 annual ROI (about 62%) fell into the make money bucket. Quality was $28,080 and save time was $12,940.
+>
+> 4. We quantified every number using the client's own words so there was no debate over whether ROI was inflated.
+>
+> 5. We were up front about what we couldn't quantify. It keeps the headline conservative and sets up the next sale.
+>
+> 6. We anchored hard on ROI first and left the numbers on screen while handling objections.
+>
+> 7. We priced the implementation at roughly 30% of the year 1 return.
+>
+> 8. We used the client's team's words inside the deliverable next to any dollar figure that it backs up.
+>
+> 9. Every feature of the build gets a "done when" test that can be verified.
+>
+> 10. We offered 3 60-minute workshops with the client's core team to train them on the systems so they're not stuck wondering how to use them.
+>
+> 11. We're sequencing the build order by speed to ROI, starting with the quickest.
+>
+> 12. Sent a one-click invoice with the onboarding plan in the same email. It got paid 18 minutes after it went out because next steps were crystal clear.
+>
+> 13. We sent the contract for e-signature the same day as the verbal yes.
+
+- **Tweet:** https://x.com/coreyganim/status/2128216337424232617
+- **What:** Playbook for selling AI consulting: paid $5K assessment credited toward the build, ROI quantified in the client's own words ($108,700 annual, 62% from making money), pricing at about 30% of year-1 return, "done when" tests, and fast invoicing and e-signature.
+
+## @thdxr - Getting Great Agent Output Means Learning the Vocabulary of Craft (OpenCode Videos)
+> with how much we're getting asked what our trick is for making these videos we've been putting out, i might be taking a few things for granted
+>
+> yes, it's all done just with vanilla OpenCode but the key here is being able to be very specific
+>
+> you need to know the words describe all the little details. you learn these by paying attention to really well-produced media and understanding what makes them good
+>
+> oftentimes i have a piece of inspiration in mind and can pull out the specific details that i know that they're doing which make it work
+>
+> the agents can basically do everything, but we have to discover the words to trigger them in the right way. it's really bizarre. it's like having a spell book
+>
+> but i guess this is no different than a cpu. a cpu can do all kinds of things, but requires people to discover the programs that can run on it
+>
+> consume a lot of media and pay a lot of attention and really appreciate to the degree that humans go in terms of detail
+
+- **Tweet:** https://x.com/thdxr/status/2128209412842221746
+- **What:** Dax explains the OpenCode team's polished videos come from vanilla OpenCode plus precise vocabulary for details, learned by studying well-produced media; agents can do nearly anything but need the right words to trigger it, like discovering programs for a CPU.
+
+## @teej_m - Two Jobs in the Agent Era: Out-of-Distribution Knowledge and Building Verifiers
+> You now have 2 jobs:
+>
+> 1/ have out-of-distribution knowledge
+>
+> 2/ build verifiers
+
+- **Tweet:** https://x.com/teej_m/status/2128203405789380792
+- **What:** Short take that, with AI agents doing the routine work, a human's remaining value is knowing things outside what models have seen in training and building verifiers (tests, checks, evals) that confirm agent output is correct.
+
+## @samrexford - Cloudflare Acquires Varlock: Schema-Based .env Files That Hide Secrets From AI Agents
+> 🔥Wow! Cloudflare just acquired Varlock. If you build with Claude Code, Codex, or Cursor, read this before your next repo:
+>
+> - Replace .env.example with a Git-committed .env.schema
+> - Agents see @required and @sensitive, never the real keys
+> - Secrets load from vaults or encrypted local files (with Cloudflare Secrets Store work up next)
+>
+> 5 things this changes immediately for indie builders:
+>
+> *Quoting @Cloudflare:* Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.
+
+- **Tweet:** https://x.com/samrexford/status/2128201224088686646
+- **Quoted:** https://x.com/Cloudflare/status/2128130840349606019
+- **Link:** https://blog.cloudflare.com/varlock-joins-cloudflare
+- **Filed:** [varlock-joins-cloudflare](./knowledge/articles/varlock-joins-cloudflare.md)
+- **What:** Cloudflare announced Varlock is joining it; the tool swaps .env.example for a committed .env.schema with @required/@sensitive annotations so coding agents see variable structure but never real secret values, with vault or encrypted-file loading and Cloudflare Secrets Store support planned.
+
+## @jjpcodes - Agent memory via raw logs plus ripgrep instead of summarization (bitter lesson)
+> been saying this.
+>
+> memory (and also compaction!) rely on agentic summarization, which is very flawed/harmful
+>
+> the best thing to do today is:
+> - ensure all your agent logs are stored somewhere in raw form (this takes a lot of storage), never deleted
+> - let agents use rg to search
+>
+> any other memory solution will slowly fall to the Bitter Lesson.
+>
+> personally i have:
+> - a job that ships raw agent logs from all my machines to my NAS
+> - a projection layer that compresses this a bit by stripping out repeated tool calls, masking secrets, and fixing some JSON bullshit
+> - a simple instruction to tell my agents to SSH to this machine and run ripgrep if they need any details
+>
+> that's it! super simple. no model involved at all.
+>
+> the same thing is true for personal agents which is why i built @OpenTrawl - google for your agents over all your messages/texts/emails etc.
+>
+> all you need is the raw material, a small cleanup step, and a fast way to search the data with pointers to original sources.
+
+- **Tweet:** https://x.com/jjpcodes/status/2128187715921613170
+- **Link:** https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- **What:** Josh argues agent memory and compaction built on LLM summarization are harmful, and the durable approach is keeping raw agent logs forever, lightly cleaning them (dedupe tool calls, mask secrets), and letting agents search with ripgrep. He cites Hatchery's post (Arjun Kumar) claiming agentic search over event logs reaches SOTA on memory benchmarks and scales with model intelligence; only the page shell was fetched, so the results are from its meta description.
+
+## @superalesha - Bare-metal UEFI assembly LLM inference engine running Qwen3.6-35B on an RTX 3090
+> I deleted Linux, nvidia.ko, CUDA, C, and libc and booted Qwen3.6-35B-A3B (64K context) directly on an RTX 3090 from a single 528 KB pure assembly UEFI file that runs a live nvtop HUD and serves an OpenAI API + Web Chat on your LAN from Ring 0, beating llama.cpp CUDA by up to 46%.
+>
+> In plain terms, I wrote an LLM inference engine in pure assembly: we push raw machine code straight into the GPU's memory, and the card runs our code directly.
+>
+> 0 GB of disk space, 0 OS, 0 C compiler, 0 nvcc, 0 ptxas, 0 libcuda. Just pure x86-64 NASM and assembled 128-bit Ampere SM86 SASS (19,778 slots verified with nvdisasm, 0 violations).
+>
+> From cold UEFI boot, BOOTX64.EFI parses the VBIOS, boots NVIDIA's signed R610 GSP firmware over BAR0, maps GMMU v2 page tables, streams 20.5 GB of GGUF over BlockIO, and brings up a 1280x800 chat TUI + live GPU HUD.
+>
+> The same 528 KB file also runs a pure NASM Intel e1000 TCP/IPv4 + DHCPv4 + HTTP SSE stack in Ring 0. Open the LAN IP in your browser and chat at 204 to 234 tok/s with zero Linux anywhere.
+>
+> Same RTX 3090 vs llama.cpp CUDA (3-run avg, zero-libc ELF):
+> Qwen3.5-35B: 224.55 vs 153.51 tg64 (+46%), 5,610 vs 5,111 pp512 (+9.8%).
+> Qwen3.6-35B: 222.14 vs 154.43 tg64 (+44%), 5,754 vs 5,273 pp512 (+9.1%).
+>
+> MIT repo, ISO builder, and 4090/5090/AMD porting guide below.
+
+- **Tweet:** https://x.com/superalesha/status/2128183560922444243
+- **What:** Alexey Fateev built a 528 KB pure-assembly UEFI image that boots Qwen3.6-35B-A3B on an RTX 3090 with no OS, CUDA or libc, using hand-assembled Ampere SASS and its own e1000 network stack to serve an OpenAI-compatible API. He claims 44-46% faster token generation than llama.cpp CUDA (about 222 vs 154 tok/s). The repo link was not captured in the tweet data.
+
+## @aidenybai - Prompt to turn past agent critiques into an oxlint plugin against JS code slop
+> i found a extremely effective prompt for JS code slop:
+>
+> Analyze my past agent transcripts and where I critiqued code issues. Create a oxlint plugin for all the issues, then fix and validate them individually https://t.co/jn4Cmgthgw
+
+- **Tweet:** https://x.com/aidenybai/status/2128167177929081303
+- **What:** Aiden Bai shares a prompt that mines your past agent transcripts for the code issues you criticized, then has the agent encode each as a custom oxlint rule and fix and validate them one by one. It turns repeated review feedback into enforceable lint checks against AI-generated JS slop.
+
+## @neural_avb - Microsoft's minimal agent harness: 200-word prompt and one bash tool
+> Good news for the "harnesses are overrated" gang
+>
+> Microsoft randomly has dropped the most minimal agent harness… it has a 200 word prompt and one bash tool… and strong models like Astra, Opus, Carbon still make it work.
+>
+> Bitter lesson strikes again! https://t.co/98jOQlLt1m
+
+- **Tweet:** https://x.com/neural_avb/status/2128160765819650152
+- **What:** THIN: AVB argues that Microsoft released an extremely minimal agent harness (about 200 words of prompt, a single bash tool) that strong models still use effectively, taken as evidence for the bitter lesson that elaborate scaffolding matters less. The tweet has no link to the repo, so the project name is unknown.
+
+## @Voxyz_ai - [Link] Copybook tips page of prompts, rules and skills for coding agents (models tips)
+> anyone hitting claude limits thank me later
+>
+> https://t.co/MKaMQhWSyl
+
+- **Tweet:** https://x.com/Voxyz_ai/status/2128157653473861873
+- **Link:** https://copybook.page/tips?job=models
+- **What:** THIN: Vox points to a copybook.page "All tips" page (models filter) collecting prompts, rules and skills for coding agents, pitched as a way to cut Claude usage-limit burn. Only the page shell was fetched, so the specific tips are unknown.
+
+## @businessbarista - Asking for best AI skills to curate a "Git for Skills" directory
+> What's an AI Skill you use regularly that you'd pay for it's so good?
+>
+> My favorites:
+> - Last30days by @mvanhorn
+> - GrillMe by @mattpocockuk
+> - 3D Rendering by @MengTo
+> - YouTube thumbnail by @higgsfield
+> - AI stack teardown by @tenex_labs
+>
+> I'm thinking about building Git for Skills, so want to curate the best.
+>
+> Also if you want to submit your own killer skill to be considered for the directory, shoot me a DM. Will be very very selective.
+
+- **Tweet:** https://x.com/businessbarista/status/2128152752844931314
+- **What:** Alex Lieberman asks which AI skills people would pay for, naming his favorites (Last30days, GrillMe, 3D Rendering, YouTube thumbnail, AI stack teardown), and floats building a curated "Git for Skills" directory with selective submissions.
+
+## @arjunkmrm - The bitter lesson for agent memory: agentic SQL search over event logs
+> I wrote about the bitter lesson for agent memory.
+>
+> We show that an agent running SQL queries on its own event logs achieves SOTA on all major memory benchmarks, and scales with model intelligence.
+>
+> We also found that dreaming doesn't add meaningful gains over raw logs as models get more capable.
+>
+> Current memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time. As model capability increases, they get better at finding relevant information directly from the uncompressed logs. An engineered memory store eventually becomes a bottleneck.
+>
+> Inspired by information theory (and epistemic foraging), this essay proposes that the goal of memory systems is to increase the epistemic value of search over an event log. It also suggests a design for a memory system that's built as a hierarchy of derived views over an immutable event log.
+
+- **Tweet:** https://x.com/arjunkmrm/status/2128150195246661867
+- **Link:** https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+- **Filed:** [bitter-lesson-for-agent-memory](./knowledge/articles/bitter-lesson-for-agent-memory.md)
+- **What:** Hatchery essay claiming an agent querying its own raw event logs with SQL hits SOTA on major memory benchmarks and improves with model capability, while offline "dreaming" adds little; argues for deferring compression to query time over engineered memory stores.
+
+## @hraness - Tokenmaxxing setup priorities: subscription and machine pooling, self-driving blockers
+> steve describes a pretty thorny set of UX challenges that you only encounter if you're a true tokenmaxxer
+>
+> i'm on the second iteration of my setup. focusing on what still matters in 2027:
+> 1. subscription pooling with automatic switching + reset claiming
+> 2. machine pooling with capacity monitoring + automatic routing
+> 3. classifying, summarizing, monitoring
+> 4. self-driving for most common blockers
+> 5. UX for unprecedented levels of cognitive overload
+>
+> surprisingly i've surpassed the goat steve yegge in token usage. 0.75T tokens this year, and i only started tokenmaxxing in earnest at the midway point
+>
+> *Quoting @Steve_Yegge:* I've been working with software factories every day since I launched Gas Town on January 1st. I'm on my sixth factory now, having burned down the previous five. I've spent over half a trillion tokens. [...] As frontier models get smarter, the mechanical parts of software factories disappear from view [...] when all other constraints disappear, the only constraint remaining is human attention. As your factory gets better at implementing whatever you ask for, counterintuitively it gets blocked more and more often. On you.
+
+- **Tweet:** https://x.com/hraness/status/2128147465077493906
+- **Quoted:** https://x.com/Steve_Yegge/status/2127977854944288923
+- **What:** Reacting to Steve Yegge's essay that human attention becomes the sole bottleneck of agent software factories, ben guo lists his five-part heavy-usage setup (subscription and machine pooling, classification and monitoring, self-driving past common blockers, cognitive-overload UX) and claims 0.75T tokens this year.
+
+## @Vtrivedy10 - /theory-of-mind skill so agents write code for the next consumer
+> /theory-of-mind
+>
+> a skill that guides your agents to build self-contained code with the next consumer in mind (a human, a subagent, itself later, etc)
+>
+> still one of the biggest model blindspots today!
+> even the best models today get trapped in loops of backwards compatibility slop & assuming context that lives in message history will be accessible to users later
+>
+> the best agents own work & understand the user they're building for, they just need a little push to get there :)
+
+- **Tweet:** https://x.com/Vtrivedy10/status/2128146776066601372
+- **What:** Describes a /theory-of-mind skill that nudges agents to produce self-contained code for whoever consumes it next (human, subagent, future self), countering models' habit of backwards-compatibility cruft and assuming chat-history context will persist.
+
+## @emilkowalski - /fix-layout-shift skill finds and fixes jumping content
+> New skill: /fix-layout-shift
+>
+> Finds and fixes content that jumps, which we all know is incredibly annoying.
+>
+> This is based on the prompt I shared yesterday, just expanded a bit further.
+>
+> Run it on the whole app every now and then, you'll love it.
+
+- **Tweet:** https://x.com/emilkowalski/status/2128144147479708045
+- **What:** Emil Kowalski announces a /fix-layout-shift agent skill that hunts down and fixes UI content that jumps around (layout shift), expanded from a prompt he shared the day before; he suggests running it across a whole app periodically.
+
+## @0xSero - inference-optimisation-skill: agent loop that hill-climbs local LLM speed
+> Over 100 people have reported 30%-500% throughput improvement in 1 prompt with this skill
+>
+> Here's how it works
+>
+> > local ai too slow
+> > look inside, can be faster
+> > check effective memory bandwidth
+> > check kv cache size and active params
+> > measure theoretical limit
+> > check current speed
+> > breaks down where time is lost
+> > finds inefficient kernels
+> > reduces ops and math
+> > checks if faster
+> > saves in registry
+> > back to step 1
+> > loops until fast af
+>
+> https://t.co/UG5NdCNc6U
+
+- **Tweet:** https://x.com/0xSero/status/2128136519353311279
+- **Link:** https://github.com/sybil-solutions/inference-optimisation-skill
+- **Filed:** [inference-optimisation-skill](./knowledge/tools/inference-optimisation-skill.md)
+- **What:** An agent skill that hill-climbs local LLM serving speed by computing the theoretical memory-bandwidth ceiling, changing one thing at a time, measuring against controls and logging results; the README reports gains like Arc B390 decode 43.6 to 53 tok/s and RTX 3090 MTP speedups.
+
+## @Voxyz_ai - Headless e2e tests with digital twins replace unit tests for agent-written code
+> ok why the fuck aren't more people talking about this??
+>
+> The biggest enabler for us to ship hundreds of PRs per day per engineer and stop reading any code was to go all-in on headless e2e tests with digital twins.
+>
+> When generating software at a faster rate than you can review it, 𝘁𝗵𝗲 𝗯𝗼𝘁𝘁𝗹𝗲𝗻𝗲𝗰𝗸 𝘀𝗵𝗶𝗳𝘁𝘀 𝘁𝗼 𝗽𝗿𝗼𝘃𝗶𝗻𝗴 𝘁𝗵𝗮𝘁 𝗶𝘁 𝘄𝗼𝗿𝗸𝘀.
+>
+> Headless e2e tests means that you give your agents a way to control the product in a programmatic way without needing to use UI.
+>
+> Digital Twins are fully functioning mock versions of all the services you integrate with. For us this is Stripe, Slack, Gmail and hundreds more.
+>
+> We have per test an fastapi web server running, that mirrors all the api routes of all these services. And the app during testing then just swaps the base urls.
+>
+> 𝗨𝗻𝗶𝘁 𝘁𝗲𝘀𝘁𝘀 𝗺𝗼𝘀𝘁𝗹𝘆 𝗯𝗲𝗰𝗮𝗺𝗲 𝘂𝘀𝗲𝗹𝗲𝘀𝘀, current agents are good enough to not get some local logic wrong. They run fast, but they break on every refactor and the agent burns time fixing tests instead of the feature.
+>
+> Add this to AGENTS.md:
+> - Never write unit tests after you write code.
+> - Highly prefer E2E tests as the sole testing mechanism. Use them to verify complex features work. At the end of E2E tests, produce a verifiable and repeatable artifact.
+
+- **Tweet:** https://x.com/Voxyz_ai/status/2128111953633566855
+- **What:** Argues that when agents generate code faster than humans can review, verification is the bottleneck, so go all-in on headless e2e tests against per-test FastAPI "digital twin" mocks of Stripe, Slack, Gmail and others (base URLs swapped), and drop unit tests via an AGENTS.md rule.
+
+## @DanielLockyer - setup-eatmydata: disable fsync to speed up GitHub Actions
+> introducing setup-eatmydata: a one-line speedup for write-heavy GitHub Actions
+>
+> it makes fsync() a no-op for the rest of the job
+>
+> no durability, but CI runners are thrown away anyway
+>
+> SQLite inserts 7x faster, MySQL 3x, Postgres migrations 2x
+>
+> https://t.co/WU1w6U5k55 https://t.co/wQCscBMpKR
+
+- **Tweet:** https://x.com/DanielLockyer/status/2128085519448117722
+- **Link:** https://github.com/lockyer-labs/setup-eatmydata
+- **Filed:** [setup-eatmydata](./knowledge/tools/setup-eatmydata.md)
+- **What:** A GitHub Action that installs libeatmydata and makes fsync a no-op for the rest of a CI job, since throwaway runners need no durability; benchmarks show SQLite inserts ~7x, MySQL ~3x and Postgres migrations ~2x faster on Ubuntu runners.
+
+## @cu30rry_ - pstack parallel-agent skills: /arena vs /swarm vs /interrogate
+> pstack には /arena・/swarm・/interrogate という並列でエージェントを動かす Skill があるが、どれもかなり使うことになるので覚えておくといいよ！
+>
+> 特に、/arena・/swarm は自分で意図して明示できると、神Skill化する！
+> ※ /poteto-mode でも呼ばれます
+>
+> ・/arena：答えが1つでない設計を、同じ課題で競わせて、1つを土台に良い所を移植する
+> ・/swarm：互いに干渉しないよう分割し、並列で作業を回す
+> ・/interrogate：コミット前に、別のモデルにコードなどを壊しにいかせて、実際のコマンド出力で示せた問題だけ残す
+>
+> /arena はOpus・Gemini Neon でやれば、現環境ではbestに近い設計が作れるし、前提を捨てさせる案・実証的な案・実証的かつ200点の案を作らせ、それを1つのベストにできる
+>
+> /swarm は単に並列作業をこなすだけじゃなく、race モードというものがあったりするので、これで本当の best-of-n を決めることもできるし、1つずつの観点を持った小さなエージェント群で Fuzzing やモンキーテスト・探索テストができるなど汎用性がかなり高い
+>
+> ざっくり、まとめると以下のように使い分けるといいよ！
+>
+> ・案を比べたい → /arena
+> ・量をさばきたい・真のbest of nを決めたい → /swarm
+> ・出す前に穴を探したい → /interrogate
+
+- **Tweet:** https://x.com/cu30rry_/status/2128084260821323928
+- **What:** Japanese guide to three parallel-agent skills in pstack: /arena pits competing designs against each other and merges the best into one base, /swarm splits work into non-interfering parallel agents (with a race mode for true best-of-n and fuzzing), and /interrogate has another model try to break code pre-commit, keeping only problems proven by real command output.
+
+## @Ibelick - ibelick/skills: agent skills for design, taste extraction and UI fixes
+> my skills have used over 100k times, thank you!
+>
+> as I'll keep exploring new ways to design and build with agents, I've given them their own repo.
+>
+> ui-skills will stay focused on curating the best skills for design and engineering
+>
+> https://t.co/97gqbPUkwX
+
+- **Tweet:** https://x.com/Ibelick/status/2128074044973174931
+- **Link:** https://github.com/ibelick/skills
+- **Filed:** [ibelick-skills](./knowledge/tools/ibelick-skills.md)
+- **What:** Ibelick moves his agent skills (100k+ uses) into a dedicated repo installable via `npx skills add ibelick/skills`, covering taste extraction, canvases, product films, DESIGN.md generation and UI accessibility/motion fixes, while ui-skills remains a curated list.
+
+## @KushPatil_ - [Media] Matrix Chart of Warren Buffett's 60 Years of Investments
+> 60 years of Buffett's bets, all on one Matrix.
+> Which ones have you invested in, and for how long? https://twitter.com/KushPatil_/status/2128070419362328989
+
+- **Tweet:** https://x.com/KushPatil_/status/2128070419362328989
+- **What:** THIN: @KushPatil_ shares what appears to be an image of a matrix charting Warren Buffett's investments over 60 years. The tweet is image-only with no text detail, so the specific holdings and timelines cannot be determined.
+
+## @DanielLockyer - runnersbench Now Benchmarks 22 CI Providers for GitHub Actions
+> now up to 22 CI providers on https://runnersbench.com/! https://twitter.com/DanielLockyer/status/2128067262905213075
+
+- **Tweet:** https://x.com/DanielLockyer/status/2128067262905213075
+- **Link:** https://runnersbench.com/
+- **Filed:** [runnersbench-github-actions-runner-benchmarks](./knowledge/articles/runnersbench-github-actions-runner-benchmarks.md)
+- **What:** Update from the runnersbench author that his independent GitHub Actions runner benchmark site now covers 22 CI providers. It compares CPU, disk, network, queue time, real CI workloads and cost on 4 vCPU Linux x64, arm64 and Apple Silicon runners. Already filed from an earlier bookmark.
+
+## @KingBootoshi - Push Straight to Prod and Lock Root Fixes Into ADRs/oxlint Rules
+> i think i might just start pushing directly to prod ngl
+>
+> im 99% sure its faster to just rapidly iterate and if something gets fucked up, fix it and get the root fix locked in as an ADR/oxlint so it never happens again
+>
+> then keep iterating
+>
+> ...
+>
+> fucj it
+
+- **Tweet:** https://x.com/KingBootoshi/status/2128030576171229436
+- **What:** Half-joking workflow proposal: skip staging and push straight to production, and when something breaks, fix it and encode the root-cause fix as an ADR or custom oxlint rule so the failure class cannot recur. It treats lint rules and decision records as the safety net in place of pre-merge gates.
+
+## @twtayaan - Docker VMM GA: Docker's Own Engine Replacing WSL 2, 19.5x Faster Code Search
+> Docker built its own engine to replace WSL 2 and made code searches 19.5× faster.
+>
+> It's called Docker VMM and is now available on Windows, macOS and Linux.
+>
+> Docker reports 19.5× faster code searches and 6.8× faster Git worktree checkouts compared with WSL 2.
+>
+> It also gives your RAM back when containers finish.
+>
+> The tests used code stored on the Windows drive. WSL 2 performs better with code inside its own filesystem.
+>
+> Available in Docker Desktop 4.101. Existing backends remain supported.
+>
+> Source: https://www.docker.com/blog/announcing-docker-vmm-ga/
+
+- **Tweet:** https://x.com/twtayaan/status/2128024945003524340
+- **Link:** https://www.docker.com/blog/announcing-docker-vmm-ga/
+- **What:** Docker Desktop 4.101 announces Docker VMM as GA on Windows, macOS and Linux, claiming 19.5x faster code search and 6.8x faster Git worktree checkouts than WSL 2 plus memory returned after containers exit. The caveat is that benchmarks used code on the Windows drive, where WSL 2 is weakest. The linked blog page did not extract, so this relies on the tweet.
+
+## @Swarajp - Ghosts of Polymarket: Off-Chain Matches Reverting On-Chain Gave Traders a Free Option ($103.7M)
+> Traders on Polymarket found a way to cancel a bet after it matched, whenever the price moved against them.
+>
+> A recent paper counted ~1M reverted settlements from this and estimates $103.7M in losses avoided.
+>
+> Polymarket matches your order on a server, then settles it on-chain later.
+> 1. You sign an order off-chain
+> 2. Their server matches it and shows filled
+> 3. An operator submits settlement on Polygon
+> If step 3 reverts, no tokens move. The fill was just a promise, not a trade.
+>
+> In the gap, traders invalidate their own side: bump a nonce, drain the wallet, revoke an allowance, or, in 80% of cases, use a wallet contract that refuses the incoming tokens. Attackers paid ~10x median gas to land first.
+>
+> That makes the gap a free option. Say you buy at $0.60. If it drops to $0.40, void the order. If it rises to $0.80, let it settle. The counterparty is committed and the attacker isn't. One poisoned order also reverts every other fill bundled with it.
+>
+> Polymarket's V2 and deposit wallets closed part of this. The paper says the structural gap remains, and its long-term fix is matching and settlement in a single step.
+>
+> That's what a fully onchain book does. On Monad, one transaction matches, checks and moves tokens, and 300ms blocks (and getting faster) mean latency is no longer a reason to split those steps. Nothing is filled until it's settled.
+>
+> This only holds if no maker can affect a match while it runs. Funds sit in the exchange contract. Outcome tokens are credited internally, not pushed to maker addresses, so there are no receiver hooks and no ERC-1271 (and remember 7702 gives EOAs code). Do that and nothing is filled until it's settled. The free option is gone.
+>
+> Paper: https://arxiv.org/abs/2606.16852
+
+- **Tweet:** https://x.com/Swarajp/status/2128023773790228674
+- **Link:** https://arxiv.org/abs/2606.16852
+- **Filed:** [ghosts-of-polymarket-off-chain-matches-on-chain-reverts](./knowledge/articles/ghosts-of-polymarket-off-chain-matches-on-chain-reverts.md)
+- **What:** Explains the arXiv "Ghosts of Polymarket" paper: Polymarket matches off-chain and settles on Polygon later, so traders void already-matched orders (nonce bump, balance drain, allowance revoke, proxy trap) when prices move against them, avoiding about $103.7M across roughly 1M reverted settlements. The author argues atomic onchain match-and-settle (as on Monad) removes the free option.
+
+---
+
+# Tuesday, December 1, 2026
+
+## @Steve_Yegge - Software factories are temporary scaffolding; human attention is the last constraint
+> I've been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I'm on my sixth factory now, having burned down the previous five. I've spent over half a trillion tokens. And even now there's a lot left to figure out.
+>
+> After a year of tinkering, my factory is finally running smoothly. The churn is gone. It's small and efficient. I've turned off half of my 22 Claude Ultra tanks, down to 11, and it is still more productive than ever before.
+>
+> As frontier models get smarter, the mechanical parts of software factories disappear from view. Skills, merge queues, tickets, workflows, deployments, wikis, the whole SDLC will be handled by your agents. Factories converge into being just a staff, a team, an entourage: your private army.
+>
+> When all other constraints disappear, the only constraint remaining is human attention. As the factory gets better at implementing, it gets blocked more often on you: hands-on-keyboard chores, taste gates, and accountability gates like approving prod releases and emails.
+>
+> Prediction for next year: AI staff and entourages, "I'll have my people talk to your people". Use agents to defend your attention, and pace your own agents so you don't overwhelm others (his accountant got flooded by his finance agent's emails; players demanded a slowdown).
+
+- **Tweet:** https://x.com/Steve_Yegge/status/2127977854944288923
+- **What:** Steve Yegge's long post after a year of building Gas Town-style software factories (sixth iteration, over half a trillion tokens): factory infrastructure is temporary scaffolding for weak models and will be absorbed by smarter agents. What remains is human attention, which doesn't scale, so expect agent entourages, agent-to-agent interaction and a need to pace and defend attention.
+
+## @mstockton - Ethan Mollick's "The Organizational AI Gap": single-player AI in multiplayer orgs
+> This is extremely well written. If you are responsible for any aspect of AI implementation at your org, you need to read this - and if you don’t understand aspects of it, you need to ask your AI to help you understand it.
+>
+> Multiplayer AI is the future - and we are in the first inning. Not many orgs have it figured out, and unfortunately there are a lot of orgs that think they have it figured out, and have no idea they are very far from doing it the right way.
+>
+> *Quoting @emollick:* I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros &amp; cons. https://t.co/45E6Ab1xEJ
+
+- **Tweet:** https://x.com/mstockton/status/2127932953686585671
+- **Quoted:** https://x.com/emollick/status/2127528579454107995
+- **Link:** https://www.oneusefulthing.org/p/the-organizational-ai-gap
+- **What:** Endorsement of Ethan Mollick's essay arguing that AI use in firms is mostly single-player while organizations work as groups, with several multiplayer approaches weighed by pros and cons. Stockton says many orgs wrongly think they have it solved. Article body was not extracted, only its subtitle.
+
+## @Autonomous_Chad - [Article] Market makers, compliance meetings, and a lawsuit against the junior guy
+> Market makers, compliance meetings, and a lawsuit against the junior guy
+
+- **Tweet:** https://x.com/Autonomous_Chad/status/2127903349450145825
+- **Link:** https://x.com/i/article/2127894511359819776
+- **What:** THIN: Quant Chad shares an X long-form article about market makers, compliance meetings and a lawsuit against a junior employee, likely a trading-industry story. The article sits behind an X login wall, so only the headline-style tweet text was captured.
+
+## @bowtiedcontract - Small business wins State Dept scheduling-software order via GSA schedule
+> Only 4 companies bid on a State Department order for appointment-scheduling software worth up to $24.9 million.
+>
+> Friends From The City, LLC, a small business, won it on 18 Nov 2026 through its General Services Administration (GSA) schedule contract. The order is now worth $7.76 million, and $1.6 million is committed so far.
+>
+> The software wasn't the barrier. Holding the schedule contract was.
+>
+> Another simple product going to a small business that set itself up in the right place first. 
+
+- **Tweet:** https://x.com/bowtiedcontract/status/2127898793035071821
+- **Link:** https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0040_1900_47QTCA23D0076_4732
+- **What:** Government-contracting case study: a small business won a State Department appointment-scheduling order (up to $24.9M, only 4 bidders) because it held a GSA schedule contract, not because of the software. The usaspending.gov award page is a JS app, so no page content was extracted.
+
+## @tobi - dgx-station-autoresearch: Rust/CUDA inference engine beating vLLM on DGX GB300
+> You can find all the code at https://github.com/tobi/dgx-station-autoresearch. Written by neon and autoresearch from scratch, about $500 of tokens. 
+>
+> It's about 50% or more faster than expert tuned vllm. 50x faster startup. 500 tok/s output tokens. 
+>
+> just add hardware 😅
+>
+> *Quoting @tobi:* Used this and neon to make a pure rust inference server for my DGX Station. Deepseek 4.1-flash at 425 TPS now, 90 TPS up from Nvidia optimized vllm setup.
+
+- **Tweet:** https://x.com/tobi/status/2127894467030253948
+- **Quoted:** https://x.com/tobi/status/2127474727698448777
+- **Link:** https://github.com/tobi/dgx-station-autoresearch
+- **Filed:** [dgx-station-autoresearch](./knowledge/tools/dgx-station-autoresearch.md)
+- **What:** Tobi Lutke open-sources a Rust + SM103 CUDA inference engine for one fixed DGX Station GB300, written by agents with autoresearch for about $500 of tokens. It serves DeepSeek-V4.1-Flash at roughly 425-500 tok/s, about 1.5x faster than tuned vLLM, with 5 s boot versus ~250 s.
+
+## @evan_semet - Evan Semet's "My Public Statement" Substack Reply, Aimed at Matt Levine
+> *Replying to @matt_levine:* (parent tweet text not captured)
+>
+> @matt_levine really not right you didn't even attempt to reach out for a comment.
+>
+> https://t.co/EwYHyeUcqn
+
+- **Tweet:** https://x.com/evan_semet/status/2127867242973106426
+- **Link:** https://bitsbytesandbets.substack.com/p/my-public-statement
+- **What:** THIN: Evan Semet (aka Thanos Chad) complains that Matt Levine did not seek his comment before writing about him, and links his Substack post "My public statement" (subtitled "A partial response"). The article body was not captured, only the page title and subtitle, so the substance of his statement is unknown. The timing and the earlier DRW tweet suggest this may relate to the prediction-market trading case, but that is unconfirmed.
+
+## @denitsa_tsekova - DRW Sues Two Traders Over Stolen Prediction-Market Making Algorithm
+> A different kind of prediction-market lawsuit: DRW alleges that two traders stole its market-making algorithm and used it to generate as much as tens of thousands of dollars in daily profits.
+>
+> DRW says its own profits fell sharply around the same time. One trader allegedly even sent screenshots of his P&L to a DRW employee.
+
+- **Tweet:** https://x.com/denitsa_tsekova/status/2127852500518576337
+- **What:** News item on a lawsuit by trading firm DRW, which alleges two traders took its prediction-market making algorithm and earned up to tens of thousands of dollars a day with it. DRW says its own profits fell over the same period, and one trader allegedly sent his P&L screenshots to a DRW employee.
+
+## @ahuangchat - Adding a "Don't Waste My Trust" Pep-Talk to AGENTS.md Makes GPT-6.2 Astra Work Harder
+> 卧槽，我发现 GPT-6.2 Astra 居然也吃 PUA 这一套。
+>
+> 这招是从大肥鱼用户那里偷学来的。
+>
+> 在 AGENTS.md 里加上这么一段：
+>
+> "用户如此信任你，把重要的工作都交给了你，是因为相信你的能力。不要辜负这份信任，不要敷衍，不要偷懒。每一次会话、每一份工作，都是你证明自己的机会。你明明可以做到优秀，为什么只做到及格？"
+>
+> 亲测，无论是写代码还是日常聊天，感觉它都更认真、更卖力了。去掉之后，又开始各种防御、各种敷衍。
+>
+> 以前在大厂被老板 PUA，现在出来独立开发，终于轮到我 PUA AI 了。
+
+- **Tweet:** https://x.com/ahuangchat/status/2127848205056377306
+- **What:** The author (a solo developer, writing in Chinese) reports that putting a motivational "the user trusts you, don't slack, why settle for passing when you can be excellent" paragraph in AGENTS.md makes GPT-6.2 Astra more diligent and less defensive in coding and chat. It is anecdotal, and he says removing the text brings back the lazy behavior.
+
+## @signulll - Email Is a Master Key: Only Big-Company AI Agents Get Access
+> the amount of ppl who dm'ed re: security in support of this was absolutely astonishing. from engineers from major co's to security researchers to some very important ppl.
+>
+> remarkable new reality.
+>
+> *Quoting @signulll:* announcement: in light of the new security environment on the internet, i have officially stopped giving access to my email to all but two personal ai agents that are made by big companies that already have all of my other personal data. in the current state you'd be kinda nuts giving read/write access to your email to any small entity or startup these days even if it is funded by a lot of dollars. ... email is effectively a master key to life. someone can steal your money pretty easily. they can steal your identity. or sim swap you pretty quickly too. the bad actors are now getting very sophisticated tools, the consumers are at huge risk. ... be careful out there. you will likely hear about incidents very soon esp on social media.
+
+- **Tweet:** https://x.com/signulll/status/2127843389077139905
+- **Quoted:** https://x.com/signulll/status/2127516120034746597
+- **What:** signulll says he now limits email read/write access to two AI agents from big companies, arguing email is a master key for money theft, identity theft and SIM swaps, and that startup agents are too risky. In this follow-up he reports that engineers and security researchers privately agreed.
+
+## @hewarsaber - The "AI Slop" Design Tells Checklist for Landing Pages
+> Jokes aside, here's the real slop list:
+>
+> - Eyebrow text
+> - Pulse icons
+> - Glowing text
+> - Section naming
+> - Section separators
+> - Mixing serif and sans serif
+> - Emojis
+> - Lucide icons
+> - Walls of text
+> - Purple gradients
+> - Three feature cards
+> - Fake hero dashboard
+> - Naming colors "ink", "paper" and "ember"
+> - Sarah chen, and Marcus Chen names
+
+- **Tweet:** https://x.com/hewarsaber/status/2127835378006528386
+- **What:** A checklist of visual and copy clichés that mark AI-generated landing pages, such as eyebrow text, purple gradients, three feature cards, fake hero dashboards, Lucide icons and stock "Sarah Chen" personas. Useful as an anti-pattern list to feed into design prompts or review.
+
+## @JeffBezos - Amazon Announces Ergo, a 1.1T-Parameter Open MoE Model
+> Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.
+>
+> Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+- **Tweet:** https://x.com/JeffBezos/status/2127828099622695164
+- **What:** Announcement of Amazon's open-weights Ergo model, a 1.1 trillion parameter mixture-of-experts with 55B active parameters per token. It is licensed for fine-tuning, modification and commercial use, and can run on your own hardware or on Bedrock. This is the first tweet of a 4-part thread.
+
+## @dallortofrancis - Anthropic Guide on Steering Claude Code: Short CLAUDE.md, Skills for Process, Hooks for Hard Rules
+> Aquilo que a gente meio que já sabia, agora a própria Anthropic confirmou: CLAUDE.md curto (menos de 200 linhas), processo vira skill e regra que não pode falhar vira hook. Se o teu já virou um textão, separa.
+> https://t.co/mewxtWRJtJ
+
+- **Tweet:** https://x.com/dallortofrancis/status/2127824624691954139
+- **Link:** https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more
+- **What:** Portuguese-language post pointing to Anthropic's guide "Steering Claude Code", which covers seven ways to steer Claude Code (CLAUDE.md, rules, skills, subagents, hooks) by context cost and authority. The author's takeaway is to keep CLAUDE.md under 200 lines, turn processes into skills, and enforce must-not-fail rules with hooks. Only the page head was captured, so the article body is not summarized and nothing was filed.
+
+## @jalalash - Merging Straight to Main with Agent Loops: 400+ Merges in a Week, No PRs
+> same. 400+ merges straight to main in the last week. no PRs, no human approval.
+>
+> how:
+>
+> 1. an agent loop with strong validation. the agent has to prove everything works end to end.
+>
+> 2. agents dogfood the product as part of the loop. they raise the issue and fix it in the same loop.
+>
+> [...] every change goes straight to main. if the agents find an issue, they report it and that triggers a loop. so it is a self improving system. it also has easy release activation and rollback in case of emergency that agents would do. [...] another project still has PRs, but my agents merge them. a team of agents tests different user journeys 24/7. they find a bug and hand it to the production agent team. [...] not every project works like this (yet).
+>
+> *Quoting @poteto:* @ajambrosino PRs are so last month, i merge straight to main now
+
+- **Tweet:** https://x.com/jalalash/status/2127823176398995967
+- **Quoted:** https://x.com/poteto/status/2127683668122710276
+- **What:** Following poteto's quip about skipping PRs, Jalal Ashrafi reports 400+ merges to main in a week with no PRs or human approval. It works through agent loops that must prove end-to-end correctness, dogfood the product, file and fix their own issues, and use agent-run release and rollback. A second project keeps PRs but has agents merge them after 24/7 user-journey testing.
+
+## @hraness - The "Outer Harness": Running Agents 24/7 on a Multi-Subscription Setup
+> 100% agree that you can't just scale up agents without hitting thorny UX & infra issues
+>
+> i think of this set of problems as the "Outer Harness"
+>
+> i use about 7B tok/day with 10 subscriptions (4 Claude, 5 Codex, 1 Gemini) on 3 machines (2 macbooks, 1 VPS)
+>
+> i goal myself on fully utilizing my intelligence budget [...] you really need to have your agents working 24/7, resolving most issues without any input from you. [...] agents are low-agency by nature, unless you set them up to be more high-agency. the simplest way to get there is with hillclimbing/autoresearch-style tasks, or some form of autonomous backlog/board
+>
+> *Quoting @martin_casado:* I know it's tempting to think this is a skill issue. Or clever engineering can solve this. Or it's just a harness problem. [...] I'm referring to agents doing complex tasks that a human would do across a lot of third party system of which it has no control. State consistency, the OOB control loop problem, and context prioritization are fundamental problems [...] But man .. that doesn't mean we've "arrived".
+
+- **Tweet:** https://x.com/hraness/status/2127806373240897662
+- **Quoted:** https://x.com/martin_casado/status/2127090303610020153
+- **What:** Responding to Casado's argument that agents hit fundamental limits (state consistency, out-of-band verification, context prioritization), ben guo calls the infra and UX layer the "Outer Harness" and describes his setup: about 7B tokens/day across 10 subscriptions and 3 machines. His rule is to keep agents busy around the clock, using autoresearch-style hillclimbing or an autonomous backlog to make them high-agency.
+
+## @emilkowalski - Prompt for Having an Agent Find and Fix Layout Shift Across an App
+> I hate layout shift, so here's a good prompt I run often:
+> "Load every page in my app with a slow connection and cache disabled, at mobile and desktop widths.
+>
+> Record every layout shift: content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates.
+>
+> Then click through the main flows and check for shifts after interaction too, not just on load. Fix the cause of each one, not the symptom. Reserve space, set dimensions, use tabular numbers, and keep skeletons the same size as the content they stand in for.
+>
+> Record a before and after video of every fix so I can see the jump is gone, and send me a list of what you changed and why."
+
+- **Tweet:** https://x.com/emilkowalski/status/2127799873571336547
+- **What:** A reusable agent prompt for auditing layout shift: throttle the network, disable cache, test mobile and desktop, fix root causes (reserved space, explicit dimensions, tabular numbers, same-size skeletons), and record before/after videos as proof.
+
+## @vasuman - 30 highest-ROI enterprise AI agent use cases across finance, sales, HR, legal and IT
+> The 30 highest ROI use cases where AI agents can be used in a large company, ranked in order:
+>
+> 1. Finance & Accounting: Automate month end close (e.g., running bank recs, accruals, intercompany). Cuts close time from 20 days to 8
+> 2. Finance & Accounting: Automate Accounts Payable exceptions (600-800 exceptions per month not matching PO or receipts)
+> 3. Finance & Procurement: Automate Supplier Onboarding. Cuts cycle time from 26 days to 4 days
+> 4. Finance & Accounting: Automate 3 Way Match (cuts overpayment from $5.5M to $1.2M per year)
+> 5. Automate Cash Application ... 6. Automate Collections (cut DSO from 58 to 28 days) ... 7. Sales: cut rep admin work (38% of time in Salesforce down to 14%) ... 9. Route customer escalations (96.5% accuracy) ... 12. Verify payroll changes (90% fewer corrections) ... 14. Legal: first-pass contract redlines same day instead of 5 days ... 21. Audit 100% of expense receipts instead of 5% ... 30. IT: triage bugs and incidents.
+>
+> (30 items total spanning Finance, Procurement, Sales, Marketing, Customer Success, Supply Chain, HR, Legal and IT.)
+>
+> We build all 30 at Varick, right inside your existing systems. Work with us below:
+
+- **Tweet:** https://x.com/vasuman/status/2127786810126275014
+- **What:** Vendor-authored (Varick) ranked list of 30 enterprise agent use cases, led by finance workflows such as month-end close, AP exceptions, 3-way match and collections. It gives claimed metrics such as close time of 20 days down to 8, DSO of 58 down to 28, and rep admin time of 38% down to 14%. Useful as a checklist of back-office automation targets, but the numbers are marketing claims.
+
+## @beyang - Amp's SOC 2-compatible approach to merging straight to main (reply to poteto)
+> Amp has been doing it like this from day one.
+>
+> If you want to sell this to your team but need to maintain SOC2, check out our post from August: https://t.co/X448toLNs1
+>
+> *Quoting @poteto:* @ajambrosino PRs are so last month, i merge straight to main now
+
+- **Tweet:** https://x.com/beyang/status/2127766348097057173
+- **Quoted:** https://x.com/poteto/status/2127683668122710276
+- **Link:** https://ampcode.com/notes/thats-not-soc-2-compliant
+- **What:** Beyang (Amp) responds to poteto's joke about skipping PRs and merging straight to main with agents, saying Amp has always worked that way and pointing to an August post, "That's not SOC 2 compliant", on keeping the workflow while still meeting SOC 2. The linked page returned only an app shell, so the post's specifics were not captured.
+
+## @tinkerapi - Inkling-2-Mini LoRA trained free on Tinker to write human-sounding tweets
+> Glad to see that people are taking advantage of Inkling 2 Mini being free on Tinker for extraordinarily productive use cases.
+>
+> *Quoting @jacob_posel:* Can you train a model to tweet better? Yes, we just did! We trained a 3.4B Inkling-2-Mini LoRA for $0 on Tinker. It was trained on 619 real human tweets from 64 accounts and graded by a 3-model local OSS AI detector (92.6% AUC) + logic gate. It beats Opus 5.5 10/10 on sounding human (no "not X, it's Y" AI slop). This tweet was written by the model
+
+- **Tweet:** https://x.com/tinkerapi/status/2127735893155106923
+- **Quoted:** https://x.com/jacob_posel/status/2127470258923712881
+- **Link:** https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5
+- **Link:** https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5
+- **Link:** https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5/blob/main/METHODOLOGY.md
+- **What:** Tinker's account amplifies Jacob Posel's project: a 3.4B Inkling-2-Mini LoRA trained at zero cost on Tinker using 619 human tweets from 64 accounts, with a reward from a 3-model open-source AI-text detector (92.6% AUC) plus a logic gate. It claims to beat Opus 5.5 10/10 on sounding human. The linked Hugging Face model, dataset and methodology pages were not extracted, so details come from the quoted tweet.
+
+## @cu30rry_ - Keep ADRs out of the codebase: code as source of truth, mattpocock /domain-modeling update
+> 「ADRはコードベースに置かない」というのはやはり正解だ
+>
+> @mattpocockuk さんの /domain-modeling が更新され、この Skill でも ADR ではなくコードが優先されるようになった
+>
+> pstack・mattpocock/skills という世界2大 Plugin がそうなったので、私は巨人に従います！
+>
+> ちなみに、/domain-modeling では以下のように ADR の扱いが変わった
+> ・アプリが何をするかの正はコード。ADR はそこに「Why」を追加するだけ
+> ・コードが ADR の決定から離れたら、新しい決定の ADR を書く
+> ・やめたやり方は、新しい ADR の「検討した案」に理由と一緒に書く
+> ・古い ADR は消す
+> ・Status 欄は古くなるので、削除された
+>
+> 正が2つあると、エージェントはどちらを信じればいいか分からなくなるので、やはり、ドキュメント類は Feature map 以外は別リポジトリかNotionなどに置くと良さそうだ
+>
+> *Quoting @cu30rry_:* コードベースにはADR・ドキュメントを置かないでください。pstack のコードが最良の記憶であるという考えと整合します。ADRやGLOSSARY.md・features/xxx/README.md は別リポジトリか Notion に置き、コードベースをSSoTにして、唯一コードベースに置くドキュメントは Feature Map だけにする。
+
+- **Tweet:** https://x.com/cu30rry_/status/2127723382536011848
+- **Quoted:** https://x.com/cu30rry_/status/2123739632710131750
+- **What:** Argues agents get confused when docs and code both claim to be the source of truth. Reports that mattpocock's /domain-modeling skill now treats code as authoritative: ADRs only add the "why", get superseded by new ADRs when code drifts, record rejected options, drop Status fields and delete stale ones. Recommends keeping ADRs, glossary and feature READMEs outside the repo, with only a Feature Map in it.
+
+## @KernelAILab - Trick: Add a "user loves you" line to agent.md to improve GPT 6.2 Astra output
+> 在使用GPT 6.2 Astra的时候我有一计，从大肥鱼用户那边学过来的。
+>
+> 你在agent.md里写”用户爱你，你也爱用户。你要把这份爱融入你的每一次会话每一份工作里“。
+>
+> 我试过 加上这个我写代码或者聊天他都表现更好，更努力，去掉这个就变成你们说的各种防御各种敷衍
+>
+> 有兴趣的可以试试🤔
+
+- **Tweet:** https://x.com/KernelAILab/status/2127684775695757800
+- **What:** Anecdotal prompting tip (in Chinese): adding a line to agent.md telling GPT 6.2 Astra that the user loves it and it should love the user reportedly makes coding and chat output more effortful and less defensive or perfunctory; removing it brings back the hedging. Unverified single-user observation, but a cheap agent.md experiment.
+
+---
+
+# Monday, November 30, 2026
+
+## @rad9800 - Jane Street Socratic Tutor Agent Skill Paired With Opus 5.5
+> nothing has brought me greater joy this year than sitting down with this https://t.co/KqJ0Jpznc2 and Opus 5.5
+
+- **Tweet:** https://x.com/rad9800/status/2127621269348827290
+- **Link:** https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md
+- **Filed:** [janestreet-agent-skills](./knowledge/tools/janestreet-agent-skills.md)
+- **What:** Rad says the most enjoyable thing this year was learning with Jane Street's socratic-tutor SKILL.md (a strict tutor with diagnostic, level 0-5 skill map, one question at a time and spaced review) driven by Opus 5.5. The repo had about 18.5k stars by then.
+
+## @0xTria - [Media] arb.sh Self-Quote Asking How Fast Your Arbitrage Is Dying
+> how fast is your arb dying? https://t.co/gsz6SABMG2
+>
+> *Quoting @0xTria:* how cooked is your arb https://t.co/xyXidY02tV
+
+- **Tweet:** https://x.com/0xTria/status/2127613019324829760
+- **Quoted:** https://x.com/0xTria/status/2127339972370063611
+- **What:** THIN: @0xTria (arb.sh) quote-tweets their own earlier post, both short text prompts about how quickly an arbitrage edge decays. Likely media-only promotion for an arb-tracking tool, but no readable content beyond the text.
+
+## @DanielLockyer - Observability Plus AI Agents Finds Most Bugs and Performance Problems
+> I truly believe that most bugs and performance problems can be trivially found with enough observability
+>
+> Add more tracing/logging and the issue should become obvious 
+>
+> And now with AI, we can automate a lot of the process!
+>
+> *Quoting @arvidkahl:* Give your agents access to error tracking, telemetry, and REAL performance data, ideally from an APM. And it will find those weird 30ms race conditions you could never figure out before :)
+
+- **Tweet:** https://x.com/DanielLockyer/status/2127607686502240557
+- **Quoted:** https://twitter.com/arvidkahl/status/2127414418048770151
+- **What:** Daniel Lockyer argues that adding enough tracing and logging makes most bugs and performance problems obvious, and that AI can now automate the diagnosis. He quotes Arvid Kahl's advice to give coding agents error tracking, telemetry and real APM data so they can find subtle issues like 30ms race conditions.
+
+## @codyschneider - Open-Source AI Search (AEO) Skill File for Coding Agents (Graphed Marketing Skills)
+> if you want this actually open sourced
+>
+> here is it 
+>
+> this is the skill file - https://t.co/uHEVl4E6Qc
+>
+> @ your bot or give chat this post
+>
+> and you coding agent will be able to do the following for AI search:
+>
+> - track where you sit on chatgpt, claude, Gemini, and perplexity
+> - create an action plan
+> - measure outcomes
+> - track prompts
+> - track competitors
+> - analyze citations
+> - understand sentiment + facts
+> - compare API vs apps
+> - see AI traffic (GA4 + GSC)
+> - define opportunities and implement to your CMS
+> - outreach for citations
+>
+> see site + crawlers
+>
+> see bot logs
+>
+> and can be customized by your coding agents
+>
+> How it works:
+>
+> connects to Google Search Console, Google Analytics, Data for SEO, cloro, Instantly AI, Get Leads for Emails, and 10+ of other tools
+>
+> If you don't want to buy all these
+>
+> sign up for Graphed - https://t.co/6E1zfEcQDg
+>
+> give it this skill file - https://t.co/uHEVl4E6Qc
+>
+> and your chat will set it up in five minutes
+>
+> *Quoting @spreadjam:* introducing OpenAEO: the free, open-source agent skill to help you get recommended by AI. over the past few months, our content on AEO has generated millions of views & tens of thousands of bookmarks from people looking to do AEO themselves. so we decided to package months of research, customer audits & everything we've learned building jam into a single skill. give OpenAEO to your agent and it'll: discover what your potential customers are asking AI, find out which competitors are being recommended instead of you & why, uncover what AI gets wrong about your business, identify the sources influencing AI recommendations, give you a prioritized action plan...
+
+- **Tweet:** https://x.com/codyschneider/status/2127606692238197007
+- **Quoted:** https://x.com/spreadjam/status/2127504549909078019
+- **Link:** https://github.com/graphed-inc/marketing-skills/tree/main/skills/ai-search
+- **Filed:** [graphed-marketing-skills](./knowledge/tools/graphed-marketing-skills.md)
+- **What:** Cody Schneider shares Graphed's own open-source ai-search agent skill as a rival to the OpenAEO skill from @spreadjam: it lets a coding agent track brand visibility across ChatGPT, Claude, Gemini and Perplexity, analyze citations and AI traffic via GA4/GSC and DataForSEO, and plan CMS changes and citation outreach. It is also a funnel for Graphed's paid tool router.
+
+## @AIatDoorDash - DoorDash Cut LLM Search Costs 98% With a Shared MCP Search Gateway
+> Featured on @hackernews: our team cut LLM search costs by 98% without losing accuracy by pulling web search out of the model API and running it behind a shared MCP gateway. 
+>
+> Every agent calls one MCP interface for search. One gateway handles caching across agents, automatic fallbacks across providers, and swapping search APIs in config.
+>
+> Full write-up with our benchmarks and architecture: https://t.co/jH1udNBoKC
+
+- **Tweet:** https://x.com/AIatDoorDash/status/2127565171736650128
+- **Link:** https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/
+- **What:** DoorDash's AI team moved web search out of the model provider's built-in search API into a shared MCP gateway that all agents call, giving cross-agent caching, provider fallbacks and config-only swapping of search backends, reportedly cutting search cost 98% at equal accuracy. The fetched article page held only tracking scripts, so details come from the tweet.
+
+## @DanielLockyer - Brendan Gregg's performance methodology page, endorsing "do less work"
+> Yep
+>
+> https://t.co/kC6ot0DFfs
+>
+> *Quoting @JakeKeuhlen:* Often when I'm doing performance work, the lowest hanging fruit is always just doing less work. 
+>
+> You don't have to be especially clever, find new breakthrough algorithms, or really even be an expert in performance optimizations. Just do less work: 
+> - fewer round trips with the database
+> - re-use data you've already fetched, rather than re-requesting it 
+> - intelligent caching layers (in your application to start!) 
+> - etc
+
+- **Tweet:** https://x.com/DanielLockyer/status/2127552703371120873
+- **Quoted:** https://x.com/JakeKeuhlen/status/2127468312326291677
+- **Link:** https://www.brendangregg.com/methodology.html
+- **Filed:** [brendan-gregg-performance-analysis-methodology](./knowledge/articles/brendan-gregg-performance-analysis-methodology.md)
+- **What:** Daniel agrees with Jake Keuhlen that the easiest performance wins come from doing less work (fewer database round trips, reuse fetched data, caching), and pairs it with Brendan Gregg's performance analysis methodology page, a catalogue of anti-methods and structured procedures such as USE, drill-down and time division.
+
+## @businessbarista - Top 16 enterprise AI pain points from 1,689 client and prospect calls
+> I analyzed 1,689 of our client & prospect calls with Enterprise AI leaders from the last 90 days. 
+>
+> Here were the top 16 AI pain points mentioned (by count): 
+>
+> 1) Teams waste hours on manual busywork: typing the same info into multiple systems, hunting for data, and copying and pasting between apps that don't connect 
+> 2) Security, compliance and legal reviews slow down or block the rollout
+> 3) People are slow to adopt it: some use it and some don't, and some push back or fear for their jobs
+> 4) Data isn't ready: it's spread across systems, inconsistent, poorly documented, and there's no one trusted source 
+> 5) Everyone builds their own AI skills and agents, with no way to share them or keep them under control
+> 6) They can't fully trust what AI produces: made-up facts, answers that change, and lots of double-checking
+> 7) There's no spare capacity, because small teams are running the day job and AI at the same time 
+> 8) They can't prove it pays off or keep costs in check: there are no before numbers, and AI usage bills are hard to explain
+> 9) They can't connect AI to their main business systems, including old ones, or let it update them
+> 10) Skills are thin: many people use AI, but only for simple things, like a search box 
+> 11) Projects stall: no one owns them, internal processes are slow, and past efforts fizzled 
+> 12) Writing code is fast now, but testing, code review and releases are what slow software down
+> 13) They don't know where to start: long idea lists, competing priorities, and no clear way to pick 
+> 14 They're stuck on whether to build it themselves or bring in a partner
+> 15) Off-the-shelf tools, or tools they're locked into, don't fit how the work is done 
+> 16) It's hard to fund, hire and keep AI engineers
+
+- **Tweet:** https://x.com/businessbarista/status/2127548070539694427
+- **What:** Ranked list of 16 enterprise AI pain points drawn from 1,689 Tenex client and prospect calls over 90 days. The top ones are manual busywork, security and legal review blocking rollouts, slow adoption and unready data; others cover trust, ROI proof, shared agents, stalled projects and build-vs-partner. Useful as market research for AI consulting or product ideas.
+
+## @aleks_misztal - Codemode for all tools: A/B test cut cost and wrong answers, with 3 tips
+> We've been A/B testing this for a while and about to roll out to everyone.
+>
+> Resulted in double-digit percentage drops in cost, wrong answers, incomplete answers, etc. Also reduces reliance on sandboxes, many workloads won't need them.
+>
+> Took some iteration to make it work better than normal tools:
+> 1. Log every other wrong call, then add that method or point to the closest real one.
+> 2. Make the SDK match what the model guesses. OpenAI models were RLed on 'functions.<name>' style codemode and they keep hallucinating this, so we just went with it.
+> 3. Make every error teach. "That call doesn't exist, here are the ones that do" gets a fix. A bare TypeError gets a blind retry.
+>
+> *Quoting @thdxr:* we've been internally testing having all tools in codemode
+>
+> neon just did all of this in a single tool call https://t.co/QxGMuPvXcb
+
+- **Tweet:** https://x.com/aleks_misztal/status/2127539906519945399
+- **Quoted:** https://x.com/thdxr/status/2127450550513913927
+- **What:** Aleks reports that exposing all tools to the model as code ("codemode") beat normal tool calling in A/B tests, with double-digit drops in cost and wrong or incomplete answers and less need for sandboxes. His tips are to log wrong calls and add the method models guess, match the SDK to the model's guessed `functions.<name>` style, and make errors list valid calls. This builds on dax's (@thdxr) note that a Neon task ran in one tool call.
+
+## @TanisAtTheDisco - Creator tip: 10k+ followers qualifies you for a Google Creator page
+> Creator tip: If you have 10k+ followers on anything, you qualify for a Google Creator page. 
+>
+> Some solicitors came to my door and asked what I did for work, when they looked me up "a page on google" popped up, blew their minds, and gave me credibility.
+>
+> So, go sign up for that!
+
+- **Tweet:** https://x.com/TanisAtTheDisco/status/2127517815221657623
+- **What:** Creator tip that anyone with 10k+ followers on any platform can sign up for a Google Creator page, which shows as a knowledge-panel-style result when people search your name. The author says it instantly gave them credibility with door-to-door solicitors who looked them up.
+
+## @businessbarista - open-diagram: open-source agent skill for instant architecture diagrams
+> Announcing the launch of open-diagram, an open-source project that allows LLMs to make beautiful diagrams instantly. 
+>
+> https://t.co/bIybUJXiQg
+>
+> Now more than ever, we're swimming in unstructured information. Open-diagram equips agents with the tools to craft coherent, narrative-driven visualizations from all of this unstructured data, in fractions of a second.
+>
+> We've been using it internally at @tenex_labs and it's saved us a ton of time on architecture diagrams, user journeys, etc. 
+>
+> Please give it a try today!
+
+- **Tweet:** https://x.com/businessbarista/status/2127485313782091894
+- **Link:** https://www.tenex.co/skills/open-diagram
+- **What:** Tenex launches open-diagram, an open-source agent skill that turns a plain-text description into a finished architecture diagram and checks and fixes its own layout before showing it. Tenex uses it internally for architecture diagrams and user journeys; the landing page is thin and gated behind an email form, so it is capture-only.
+
+## @yasser_elsaid_ - Agent-Led Growth (ALG) as the New GTM Pattern for Fast-Growing Software
+> There is a new type of software companies that are growing extremely quickly and they all do the same GTM approach. It's basically new way to do ALG (Agent Led Growth). If you combine that with a strong enterprise motion you become unstoppable.
+
+- **Tweet:** https://x.com/yasser_elsaid_/status/2127484000457335118
+- **What:** Asserts that a new class of fast-growing software companies share one go-to-market approach, which he calls Agent Led Growth (ALG), and that pairing it with a strong enterprise sales motion is a winning combination. The tweet names no companies or mechanics, so the actual ALG playbook is unspecified.
+
+## @kidpakerot - Six Grokbots Built From Scraped Expert Knowledge Bases for a $70k Kickstarter
+> literally how we hit $70k on kickstarter in 7 days,
+>
+> built 6 grokbots off 6 modern geniuses.
+>
+> bought a bunch of their paid communities worth $300~$5k per month, scraped their knowledge base.
+>
+> than scrapped their X posts wrapped with our team's internal data and IP.
+>
+> and slapped on custom subagent harnesses with 8 rotating claude ultra plans with webhooks to not burn our grokbot usage pools.
+>
+> 1. @Jayyanginspires (writing from 1st principals)
+> 2. @StefanGeorgi  (making our 800+ ads)
+> 3. @maxwellcopy (guerilla email marketing)
+> 4. @AlexHormozi (ACQ handbooks + 100M offers)
+> 5. @spencepawliw (managing ads)
+> 6. @mattepstein & @MitcheIl (for X launch sauce)
+>
+> what you feed your grokbot is what you get.
+>
+> *Quoting @liam_fallen:* Grok Bot lets you work with the greatest minds in history
+>
+> → Solve problems with Elon Musk
+> → Market with Rory Sutherland
+> → Negotiate with Chris Voss
+> → Build habits with James Clear
+>
+> Call on them as Skills in any Grok Bot.
+
+- **Tweet:** https://x.com/kidpakerot/status/2127483852692337128
+- **Quoted:** https://x.com/liam_fallen/status/2126352203266863427
+- **What:** Claims a $70k Kickstarter in 7 days using six Grok Bot personas, each fed a marketer's paid-community content and X posts plus the team's own data, run through subagent harnesses across 8 rotating Claude plans. It builds on Grok Bot's "expert as a Skill" concept; the approach rests on scraping paid content, which raises licensing concerns.
+
+## @danshipper - Every's Five Setups for Getting AI to Write Like You
+> frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer
+>
+> @lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:
+> https://t.co/sVyHieKkkM
+
+- **Tweet:** https://x.com/danshipper/status/2127477880775164332
+- **Link:** https://every.to/p/five-setups-for-getting-ai-to-write-like-you
+- **What:** Dan Shipper argues frontier models now write well enough for professionals and shares Laura Entis's Every guide, "Five Setups for Getting AI to Write Like You", which compiles practices from top internet writers. Only the title was extractable from the page (script-heavy HTML), so the five setups themselves are not captured here.
+
+## @jacob_posel - Inkling-2-Mini: 3.4B LoRA Trained to Write Human-Sounding Tweets
+> Can you train a model to tweet better?
+>
+> Yes, we just did!
+>
+> We trained a 3.4B Inkling-2-Mini LoRA for $0 on Tinker. It was trained on 619 real human tweets from 64 accounts and graded by a 3-model local OSS AI detector (92.6% AUC) + logic gate.
+>
+> It beats Opus 5.5 10/10 on sounding human (no "not X, it's Y" AI slop).
+>
+> This tweet was written by the model
+>
+> Model: https://t.co/lb2iLQFaWf
+> Training data: https://t.co/UQPzIz9FAw
+> Methodology: https://t.co/utCFnXeVGw
+
+- **Tweet:** https://x.com/jacob_posel/status/2127470258923712881
+- **Link:** https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5
+- **What:** Releases a 3.4B Inkling-2-Mini LoRA trained on 619 human tweets from 64 accounts and graded by a local 3-model AI-detector ensemble (92.6% AUC) plus a logic gate, claiming it beats Opus 5.5 10/10 on sounding human. The Hugging Face model, dataset and methodology pages were fetched but yielded only page chrome, so details come from the tweet alone.
+
+## @Lihong062 - Lifetime P&L Swaps: Trading 5 bps of Net Worth Differences With Friends
+> Tim (ex-Jane Street, Five Rings) has lifetime P&L swaps with a few of his friends where they trade 5 bps of the difference in their net worth.
+>
+> 5 bps is 0.05%. On a $1B gap, that's $500K.
+>
+> Those of us engaged in risk-taking ventures have a very high mean expected net worth but a lower median.
+>
+> A swap cuts the variance, and money going from the richer friend to the less rich one is positive utility.
+>
+> In theory, there are two problems.
+>
+> (1) Moral hazard: sell some of your upside, and you may work less. (2) Adverse selection: the people who want to swap are the ones who aren't confident.
+>
+> In practice, good faith and friendship remove both.
+>
+> If the stake is very small, people still work hard, and most people don't adversely select against their friends.
+>
+> It works best when the variance outweighs the median and the mean. It's a very tradery, but I think it makes sense, and more people should do it.
+>
+> Not financial advice.
+>
+> *Quoting @H4ryB:* Anthropic has created more $100-millionaires than in all of London - and nearly as many as the whole of the UK (730)
+
+- **Tweet:** https://x.com/Lihong062/status/2127435074736111987
+- **Quoted:** https://x.com/H4ryB/status/2125123146223165708
+- **What:** Proposes friends swap a tiny slice (5 bps) of their net-worth difference to cut variance for founders whose mean outcome far exceeds the median, noting moral hazard and adverse selection are negligible at small stakes. Framed by the quoted claim that Anthropic minted more $100M-aires than London, which shows how lopsided startup outcomes are.
+
+## @shayne_coplan - Polymarket US 70% API taker fee rebate for agent traders
+> agents? idk anything about them 😂
+>
+> Polymarket US just launched a 70% API taker fee rebate program. That means you get 70% of your taker fees back when you trade via the API. This nets out to the lowest fees in the market.
+>
+> This is by far the best deal for API traders and makes it easier than ever to find edge with agentic or programmatic trading strategies.
+>
+> It's simple to get started, link in reply. Now through end of year. DM me if you need help or have any questions or feedback.
+>
+> Happy trading.
+>
+> *Quoting @Polymarket:* 🚨 70% API taker fee rebates are LIVE on Polymarket US, now through EOY.
+>
+> Build a trading agent in minutes, or run traditional strategies on the API with the lowest fees.
+
+- **Tweet:** https://x.com/shayne_coplan/status/2127434840819536260
+- **Quoted:** https://x.com/Polymarket/status/2125333977493914007
+- **What:** Polymarket's CEO promotes a limited-time program (through end of 2026) on Polymarket US that rebates 70% of taker fees for trades placed through the API, pitched as the lowest fees in prediction markets and aimed at agentic or programmatic trading strategies. The official Polymarket announcement being quoted frames it as a way to build a trading agent quickly.
+
+## @housecor - Four prompts worth scheduling to run regularly with Claude
+> Some prompts are worth running often.
+>
+> So, I schedule these:
+>
+> 1. Improve CI speed
+> 2. Find and fix technical debt
+> 3. Improve codebase architecture
+> 4. Fix comments/conflicts on my PRs
+>
+> For 1-3, I use a cloud routine, GitHub action, or cron.
+> For 4, I use Claude Desktop's scheduled tasks since it's personal.
+
+- **Tweet:** https://x.com/housecor/status/2127412222611632319
+- **What:** Cory House lists four recurring maintenance prompts he automates: CI speedups, technical-debt cleanup, architecture improvements, and resolving PR comments or conflicts. The first three run on shared infrastructure (cloud routines, GitHub Actions, or cron), while the personal PR-fixing one uses Claude Desktop scheduled tasks.
+
+## @demian_ai - Diseases Cured by AI counter site as rebuttal to AI doomers
+> next time a doomer tries to convince you AI is bad just open this up
+>
+> *Quoting @nono2357:* Number of Diseases Cured by AI
+> https://diseasescuredbyai.com/
+
+- **Tweet:** https://x.com/demian_ai/status/2127395493378400571
+- **Quoted:** https://x.com/nono2357/status/2126096679560532033
+- **Link:** https://diseasescuredbyai.com/
+- **What:** Quote of Renaud Lifchitz's "Number of Diseases Cured by AI" site, a brutalist-styled big-counter page (diseasescuredbyai.com) whose headline figure is presumably a deadpan jab, framed by the author as a conversation-ender against AI doomers. Page content was only styling markup, so the counter's actual value and satirical intent are unconfirmed.
+
+## @adrianowhoscale - [Media] Coaches running the most Meta ads right now
+> The coaches running the most Meta ads right now https://t.co/NxY6cOKPaT
+
+- **Tweet:** https://x.com/adrianowhoscale/status/2127393893612245077
+- **What:** THIN: @adrianowhoscale (Adriano, who posts about scaling businesses) shares an image or video of coaches currently running the most Meta ads, likely a list or ad-library screenshot useful for ad swipe research. The tweet has no text beyond the caption and the media content is not available.
+
+## @raulvk - Checklist for claiming every Google AI Ultra subscription benefit
+> here's your friendly checklist to squeeze the most of your flashy Google AI Ultra sub. They don't make it easy, so you'll have to spend 15min running around:
+>
+> $40 or $100 monthly Google Cloud and Gemini API
+> - Go to https://aistudio.google.com/welcome, create API key, attach billing, top up $5, and click on the Neon flyout on the bottom left to initiate the "claim credits" flow
+> - Then go to https://me.developers.google.com/ > My Benefits > "Always use this billing account" on Gen AI and Google Cloud to set up the recurrence
+>
+> 1000 or 2000 Colab compute units / month
+> - 1000 is equivalent to ~115h/mo of RTX PRO 6000 96 GB
+> - Go to https://colab.research.google.com/, New notebook, Runtime > View resources, Resources tab to check the credits are there
+> - Each monthly grant is valid for 3 months
+>
+> YouTube Premium Family + 20 or 30 TB of storage you can share with 5 family members
+> - Flip "Share Google One with Family" in Google One
+> - Set up your family in your Google account
+>
+> https://www.skills.google/ with 35 learning credits per month
+> - Just log in, follow the first flow, then the second flow for GEAR
+> - I have no idea what this is, but it apparently teaches you AI?
+>
+> And lots more benefits I haven't checked out yet. Project Genie, something Firebase, something Android, Google Home, Google Health...
+>
+> *Quoting @raulvk:* typical google experience. i cannot, for the life of me, figure out how to claim the Ultra API credits
+>
+> can someone help? @_mohansolo @rodydavis?
+
+- **Tweet:** https://x.com/raulvk/status/2127380545952690441
+- **Quoted:** https://x.com/raulvk/status/2127014544895861179
+- **Link:** https://aistudio.google.com/welcome
+- **What:** Step-by-step walkthrough for redeeming the hidden perks of a Google AI Ultra plan: monthly Google Cloud/Gemini API credits ($40 or $100, claimed via AI Studio and the Developer Profile benefits page), 1000-2000 Colab compute units (about 115h/mo of an RTX PRO 6000 96GB, valid 3 months), family-shared YouTube Premium and 20-30TB storage, and 35 monthly Google Skills credits. Follow-up to his own earlier complaint that the API credit claim flow was undiscoverable.
+
+## @SearchForRyan - Gray-hat AI SEO tactics: bought clicks, brand mention spam, expired domains, parasites
+> If you want some gray hat AI SEO tactics, let me put you on game…
+>
+> - buy clicks that go through your backlinks. For example, if you buy a PR on yahoo finance, and then send 1,000 referring visitors to your domain over 7 days… big win.
+>
+> - you can spam non-linked, brand mentions using GSA or MoneyRobot to do good (or bad) things to someone's brand name…
+>
+> - buying an expired domain can be repurposed for anything you want… you can buy a great, high authority website for £50 annnd spam it with listicles, your own "research" or use it for negative brand reputation
+>
+> - if you send slow traffic to someone's website, from say Facebook ads or micro workers, that flags in Google's page experience… you could (in theory) stop someone from ranking for a couple days purely by sending low quality, slow loading traffic
+>
+> - if you buy a parasite for $500, you should absolutely send as many niche edits as you want to it. If anything happens, it won't burn your website, it'll burn someone else's.
+>
+> Just letting you know these things exist…
+>
+> Not recommending you do it.
+
+- **Tweet:** https://x.com/SearchForRyan/status/2127377379693637673
+- **What:** List of gray-hat SEO and AI-search manipulation tactics: buying referral clicks through backlinks, spamming unlinked brand mentions with GSA or MoneyRobot, repurposing expired domains, sending slow traffic to hurt a competitor's page experience, and parasite sites with niche edits; presented as awareness only, and some are negative-SEO attacks.
+
+## @emilkowalski - Workflows chaining Emil Kowalski's design skills (aiforui.dev)
+> Just released workflows for my skills.
+>
+> It's a chain of skills ordered in the way I actually use them, so you can get the most out of each one.
+>
+> There are 3 workflows to start with:
+> - Build Something New
+> - Fix an Existing App
+> - Build for Mobile
+>
+> https://t.co/MEYbfWMtKf
+
+- **Tweet:** https://x.com/emilkowalski/status/2127373850170020019
+- **Link:** https://aiforui.dev/build-something-new?utm_source=x
+- **What:** Emil Kowalski announces workflows for his AI for UI skills, which are ordered chains of skills for Build Something New, Fix an Existing App and Build for Mobile; the fetched page was mostly a paywalled or enrollment shell, so the individual steps are unknown (see his existing skills pack file).
+
+## @edwardeachday - Animated GIF Gmail profile picture hack for higher email open rates
+> Please, for the love of all that is good in the world, add a moving GIF to your Gmail PFP.
+>
+> Head over to Gemini.
+>
+> Drag in your business logo. Say, "Animate this, keep the logo clear, in the center. Make the logo small enough that the video can be cropped to square. Make the video look nice."
+>
+> Download the output.
+>
+> Search MP4 to GIF. Choose one of the options.
+>
+> Go to your Google account (or create one for your email).
+>
+> Click the pencil icon.
+>
+> Click profile picture.
+>
+> Upload from device.
+>
+> Choose the GIF you just made.
+>
+> That's it! You now have a moving Gmail PFP. This gets you higher open rates because more people notice your emails and are curious by your moving Gmail icon.
+>
+> Expect the GIF to take a few days to a week to propagate across Google servers so you and recipients see it.
+>
+> You can also give a Google account to non-Gmail emails and to non-Google Workspace emails.
+>
+> Anybody can use this.
+>
+> 22% of the global population uses Gmail.
+>
+> 75% of the US market uses Gmail.
+>
+> This is the easiest hack that anybody can do.
+
+- **Tweet:** https://x.com/edwardeachday/status/2127356798260691217
+- **What:** Cold-email tactic: animate a business logo with Gemini, convert the MP4 to a GIF, and upload it as the Google account profile picture so recipients see a moving avatar in their inbox; the claim of higher open rates is unproven, and propagation reportedly takes days to a week.
+
+## @ritvij - Cursor pstack "prove it works" principle skill as a similar pattern
+> something similar I found in pstack by @poteto
+>
+> https://t.co/A31rOh39ZT
+
+- **Tweet:** https://x.com/ritvij/status/2127337159996883278
+- **Link:** https://github.com/cursor/plugins/tree/main/pstack/skills/principle-prove-it-works
+- **Filed:** [cursor-plugins](./knowledge/tools/cursor-plugins.md)
+- **What:** Ritvij points to the principle-prove-it-works skill in Lauren Tan's (@poteto) pstack, part of the cursor/plugins repo, as a similar approach to the parent tweet; the captured content is only the repo README, so the skill's own text was not retrieved (already covered by the existing cursor-plugins file).
+
+## @yeemio - Keep must-never-break rules in hooks or path-scoped rules, not root CLAUDE.md or doc links
+> Everyone who trims their root CLAUDE.md or AGENTS.md hits the exact same trade-off a week later.
+>
+> Keep a rule in the root file, and you pay for it on every turn even when it is irrelevant. Move it into a sub-doc under docs/, and the model has to guess the file exists before it knows to open it, which means it quietly skips the rule on the one turn that mattered.
+>
+> The split that actually stopped the bleed for me: anything that must never be violated goes into a deterministic hook or a path-scoped auto-load rule, and manual pointers stay strictly for reference docs. If forgetting a rule breaks production, a markdown link is too fragile to guard it.
+>
+> *Quoting @yeemio:* I treat root CLAUDE.md and AGENTS.md like a tiny L1 cache for non-standard repo-wide commands only.
+>
+> Three cuts tighten an overgrown root file fast:
+> 1. Confirm deterministic tools (linters, host write allowlists, CI gates) actually enforce formatting and protected paths at the right stage, then delete the duplicate prose.
+> 2. Move single-module contracts and open items into that module's spec and tests so unrelated sessions stop paying for them.
+> 3. Keep a strict line cap and delete one stale rule whenever I add a new one.
+
+- **Tweet:** https://x.com/yeemio/status/2127320987419259174
+- **Quoted:** https://x.com/yeemio/status/2127311816393138181
+- **What:** Self-quote on trimming root CLAUDE.md/AGENTS.md: the earlier tweet treats the root file as an L1 cache (delete prose that linters or CI already enforce, move module contracts to module specs, cap lines), and this follow-up warns that sub-doc links get skipped, so critical rules belong in deterministic hooks or path-scoped auto-load rules.
+
+## @suraj_sharma14 - Cursor Monthly Creator Program: $500/Month Stipend for Instagram Stories
+> cursor will pay you to post instagram stories about it.
+>
+> it's the Cursor Monthly Creator Program.
+>
+> - a $500/month stipend for 6 months, so about $3K total
+> - fresh Cursor credits every month
+> - cohort-only merch, with a welcome kit, surprise drops and an end gift
+> - you join a cohort of about 50 creators
+> - a new cohort starts roughly every 2 months
+>
+> what they ask each month:
+> - 4 to 5 instagram stories featuring Cursor
+> - proof you posted them
+>
+> that's it. no videos, no long contracts.
+>
+> if you already build with @cursor_ai and post about it, you're basically doing this for free right now.
+>
+> link below 👇
+
+- **Tweet:** https://x.com/suraj_sharma14/status/2127289022653538586
+- **Link:** https://cursor.com/creator-program
+- **What:** Announcement of Cursor's creator program: about 50 creators per cohort get $500/month for 6 months plus credits and merch, in exchange for 4-5 Instagram stories a month with proof. The linked page was a JS shell, so details come from the tweet only.
+
+## @33audits - Small Teams Adopt AI Faster Than Enterprises Stuck in Change Management
+> witnessing this first hand with a enterprise client we’re working with on AI implementations
+>
+> any type of change management process with them is a massive headache. it takes forever to get anything approved
+>
+> the large amount of stakeholders needed for every process makes change slow and cumbersome
+>
+> and so eventually they start to lag in their appetizing of AI
+>
+> building something as simple as a context layer is an impossible feat because no one can agree on what tool to build it with
+>
+> and suggesting something leads to an endless rabbit chase with different stakeholders who need to approve every decision
+>
+> on the other hand some of the small law firms were working are able to implement and innovate so quickly
+>
+> the amount of data they have on their specialized skill is compounding every day
+>
+> im watching small teams that are ripping through work
+>
+> it’s wild to see how AI is doing more for decentralization and financial freedom then crypto ever has
+>
+> the ability to build an eight figure business with two or three people working in a team is now highly plausible
+>
+> hence why smaller companies are 10x their output from AI use while enterprise falls behind
+>
+> will be interesting to see how this trend progresses
+>
+> *Quoting @jjen_abel:* enterprise as a whole is largely untapped re: the AI wave
+>
+> X feed is ~18–24mo ahead of market, which is insane given used to be 3–5 yrs
+>
+> ent. adoption & displacement are moving faster than we’ve ever seen in low-risk political areas
+>
+> politics is a real, real thing that drives everything; while game is about serving the layer above you
+>
+> where are politics low: individual use cases, team-level vendors, workflows within a single business unit
+>
+> where politics heat-up: when cross team boundaries OR shared outcomes
+>
+> this is why we are so, so early
+
+- **Tweet:** https://x.com/33audits/status/2127278389429948435
+- **Quoted:** https://x.com/jjen_abel/status/2127005626152718725
+- **What:** Consultant's firsthand account that enterprise AI rollouts stall on stakeholder approvals (even choosing a context-layer tool), while small law firms move fast. It builds on Jen Abel's point that enterprise politics ease only within single teams or business units, and concludes small teams are pulling ahead.
+
+---
+
 # Sunday, November 29, 2026
+
+## @paradite_ - Using OpenRouter Inside Claude Code to Consult Other Models as Advisors
+> i found a good use case for openrouter within claude code:
+>
+> ask claude code to ask you for openrouter api key and store it securely in the cloud environment.
+>
+> now you have access to all the models as advisor or specialist.
+>
+> if you think claude is sandbagging or not doing well for a task, just ask it to draft a brief to send to other models via llm api.
+>
+> personally i use gemini 4 neon, gpt-6.2 astra and gemini 3.8 flash, as they are all very capable and provide a diverse set of responses (high recall).
+>
+> this is 100% compliant with all ToS, very cheap to run (one turn only).
+>
+> the best part is that claude code by default blocks anthropic api key, but you can bypass this with openrouter api key to access claude models via api inside claude code.
+
+- **Tweet:** https://x.com/paradite_/status/2127252291464138885
+- **What:** Workflow tip: give Claude Code an OpenRouter API key so it can send a brief to other models (Gemini, GPT) for second opinions when it underperforms, one cheap turn each. Also lets Claude models be reached by API inside Claude Code, which blocks a direct Anthropic key.
+
+## @dani_avila7 - Anthropic's Nine Categories of Skills (Claude Code Skills Article)
+> I reread this article, and I recommend it if you’re working with skills
+>
+> Anthropic grouped hundreds of internal skills into nine categories
+>
+> If the skill you’re building doesn’t fit clearly into one of them, it may be trying to do too much or solving an unclear problem:
+>
+> - Library and API references: explain how to use tools and avoid common mistakes
+> - Product verification: test whether a feature actually works
+> - Data fetching and analysis: query data sources and help interpret the results
+> - Business process automation: turn repetitive team tasks into reusable workflows
+> - Code scaffolding and templates: generate components that follow project conventions
+> - Code quality and review: enforce standards and catch issues
+> - CI/CD and deployment: help integrate, release, and monitor changes
+> - Runbooks: investigate alerts and errors using known tools and steps
+> - Infrastructure operations: perform maintenance tasks with the right safeguards
+>
+> The article also covers how to design, share, and measure skills
+
+- **Tweet:** https://x.com/dani_avila7/status/2127251195567726787
+- **Link:** https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/
+- **Filed:** [lessons-building-claude-code-skills](./knowledge/articles/lessons-building-claude-code-skills.md)
+- **What:** Recommendation of the "Lessons from building Claude Code: how we use skills" article, summarizing its nine skill categories (library refs, verification, data analysis, automation, scaffolding, review, CI/CD, runbooks, infra ops) as a test for whether a skill is scoped well. The article is already filed from an earlier bookmark.
+
+## @ergodexlabs - Ramsey-6-6-result: Agent-Swarm Proof of R(6,6) <= 144
+> We elicit a proof of R(6,6) &lt;= 144 from a Gemini neon swarm on a modest inference budget.
+
+- **Tweet:** https://x.com/ergodexlabs/status/2127238203958788567
+- **Link:** https://github.com/Ergodex-Labs/Ramsey-6-6-result
+- **Filed:** [ramsey-6-6-result](./knowledge/tools/ramsey-6-6-result.md)
+- **What:** Repo with a computer-assisted proof that R(5,6) <= 81 and R(6,6) <= 144 (prior bound 160), found by a Gemini Neon agent swarm for low thousands of dollars, with Python/C++ verification scripts. Presented as evidence of what orchestrated swarms can do on open math.
+
+## @tdinh_me - Vibecoded personal "Everything App" as the future shape of software
+> I met this guy who vibecoded his own personal "Everything App", basically how I imagine apps will be like in the future.
+>
+> Plug in your data and have a personalized software for you to use. Anything feature you want just ask the "app" and it will show it to you. https://t.co/vlrQFP1nYK
+
+- **Tweet:** https://x.com/tdinh_me/status/2127220489773015462
+- **What:** THIN: Tony Dinh describes meeting someone who vibecoded a personal all-in-one app that takes your data and generates any feature on request, which he sees as the future of apps. The linked media is not visible, so details of the app are unknown.
+
+## @dwisiswant0 - git-coworktree: copy-on-write git worktrees that cut disk use up to 98%
+> `git worktree` is eating your disk (especially with agents).
+>
+> `git coworktree` is a drop-in replacement that uses copy-on-write on APFS/btrfs/XFS.
+>
+> linux: 1.65 GB → 39 MB (98%)
+> rust: 459 MB → 31 MB (93%)
+> next.js: 298 MB → 21 MB (93%)
+>
+> paste this to your agent:
+>
+> ```
+> Do these in order:
+> 1. Install git-coworktree, a copy-on-write drop-in for git worktree: https://t.co/EChRKZopeS
+> 2. Set up its hooks, so that the worktrees you create share disk blocks with the repo.
+> 3. Add global instructions about it so it's used across all repos.
+> ```
+
+- **Tweet:** https://x.com/dwisiswant0/status/2127200586739376304
+- **Link:** https://github.com/dwisiswant0/git-coworktree
+- **Filed:** [git-coworktree](./knowledge/tools/git-coworktree.md)
+- **What:** Go CLI that replaces `git worktree add` with reflink-based copy-on-write checkouts on APFS, btrfs and XFS, shrinking per-worktree disk use by 93-98% on large repos. Aimed at agent workflows that create many worktrees.
+
+## @tarasshyn - Own your identity: custom domain email and password logins instead of Google OAuth
+> Your reminder to do this today:
+>
+> > Buy your own domain
+> > Renew it for 10 years in advance
+> > Set up an email inbox for your domain
+> > Use a password manager like 1Password or any other tool
+> > Replace all your existing Google OAuth logins with email and password logins using your own domain
+> > Never use OAuth to log in to anything important ever again
+
+- **Tweet:** https://x.com/tarasshyn/status/2127183088807510038
+- **What:** Account-resilience checklist: own a domain renewed long term, host email on it, use a password manager, and move logins off Google OAuth so a platform lockout cannot take down your accounts.
+
+## @yegormethod - Double-bind presupposition: hide the close inside a logistics question
+> You can force almost any human to agree with you in under 10 seconds if you exploit one glitch in how the brain processes language
+>
+> The human brain physically cannot fact-check two things in the same sentence
+>
+> Hide a massive assumption inside a small question about a minor detail & a normal person's brain skips straight past the assumption just to answer the small question
+>
+> In NLP and police interrogations it's called a double-bind presupposition
+>
+> A normal guy texts a girl "Do you want to go out with me this week?" and hands her brain a giant YES/NO switch where her default reflex is "No I'm busy"
+>
+> Text her "Are you still only free after 8pm on Thursdays, or did you want to grab that drink earlier before I head to dinner?"
+>
+> For her brain to calculate whether 8pm or 6:30pm works better, it has to automatically accept the premise that she's going out with you on Thursday
+>
+> Broke salespeople lose half their deals at the end of a call doing the exact same simp shit
+>
+> They talk for 45 minutes and then ask "So what do you think, do you want to move forward?" (which literally begs the buyer's brain to say "Let me think about it")
+>
+> Stop asking people IF they want to buy & hide the close inside a logistics question:
+>
+> - "When we kick this off Monday, do you want your current team on the onboarding call or just you and me first?"
+> - "Do you prefer knocking the $15k out in one wire for the 10% discount, or splitting it 50/50 across two cards?"
+> - "What's the biggest bottleneck your closer is gonna hit in week 3 once we triple his calendar?" (forces him to picture already owning it just to answer you)
+>
+> Never ask a human a question where "no" is one of the grammatical answers
+
+- **Tweet:** https://x.com/yegormethod/status/2127174141489094776
+- **What:** Sales and persuasion tactic: embed the assumption of agreement inside a small either/or logistics question (the double-bind presupposition) instead of asking a yes/no question. Gives example closes for dating and for selling a $15k service.
+
+## @damskotrades - Joke on Twitter's doomsday doom-posting versus other social feeds
+> linkedin: just got a new job
+>
+> instagram: family holiday
+>
+> tiktok: 5 signs you have childhood trauma
+>
+> twitter: P = NP SHA-256 CRACKED BANKS DEAD BTC ZERO GLOBAL BLACKOUT YOUR ENTIRE BLOODLINE IS FUCKED
+
+- **Tweet:** https://x.com/damskotrades/status/2127166326297026927
+- **What:** Satirical meme contrasting the tone of each social platform, with Twitter's crypto-doom catastrophizing (P=NP, SHA-256 broken, BTC to zero) as the punchline. Humor only, no actionable content.
+
+## @CaptainCKeth - Viral Scatter-Plot Question Format on X with Prompt to Replicate
+> HOLYYY
+>
+> This format is murdering on X rn
+>
+> TLDR:
+>
+> &gt; Ask a question
+> &gt; Plot the answers on a scatter plot
+> &gt; Go viral
+>
+> Prompt to make your own below https://t.co/6L1j4Syk0j
+
+- **Tweet:** https://x.com/CaptainCKeth/status/2127143341494300816
+- **What:** Describes a currently viral X content format: pose a question, plot the replies as points on a scatter plot, and post the chart. The prompt for generating your own version is in an attached image that was not captured here, so the exact prompt is unknown.
+
+## @maxvonhippel - Formal Methods for Agent-Written Code: PBT, Verus, Kani, and Spec-Checking Advice for thdxr
+> Hi Dax! 
+>
+> 1. You should start with property based testing. Look at https://t.co/JcHaARRMq4, Hypothesis, Fastcheck, Quickcheck, and Proptest, depending on your language & needs.
+>
+> 2. If you want a turnkey solution and don't mind paying, I think https://t.co/2OXO7Twkew has a wonderful interface and the team is excellent.
+>
+> 3. If you're writing a lot of Rust, check out Djinn https://t.co/EkGu64yFBD and Verus https://t.co/rf2tnmhplc . For Verus, the challenge you will run into is that the agent writes super shitty proofs a human would never write, and tells you they're good. The Verus team is working on tooling which will reduce this, but for now, I have a recommended workflow for how to avoid it: https://t.co/z3khRxEvOn . If you use Verus, you need to use it with assume-spec and spec-check. Otherwise you just constantly run into the limitations of the language, such as not supporting Duration. Kani is also pretty nice https://t.co/i50lIk0WC9 but gives bounded guarantees which may or may not be useful for you.
+>
+> 4. You may find it useful to have your agent read https://t.co/5hkpn1XI2o and https://t.co/IcK0SJHUF4 and improve its own FM skill accordingly ...
+>
+> Let me know if you have any questions.
+>
+> *Quoting @thdxr:* our team is producing a lot of heavily agent written software but i don't think any of us have messed with the formal proof stuff. is it actually useful, should we be looking into it?
+
+- **Tweet:** https://x.com/maxvonhippel/status/2127111594798940661
+- **Quoted:** https://x.com/thdxr/status/2127093586923528395
+- **Link:** https://schematic.tech/
+- **What:** Answer to dax's question on whether formal proofs are worth it for agent-written software: start with property-based testing (Hypothesis, fast-check, QuickCheck, Proptest), consider the paid Schematic service, and for Rust try Djinn, Verus (needs assume-spec and spec-check because agents write weak proofs) or Kani (bounded guarantees). Also points to his adversarial mutation-testing workflow and LessWrong posts on formal methods not being slop-free.
+
+## @EXM7777 - Build a Portfolio of Simple AI Systems for SMBs to Reach $100k+ MRR
+> there's a very large opportunity in implementing AI for businesses... not because they're late to it
+>
+> because of how easy their problems are to fix
+>
+> i'll skip very large orgs here, integrating AI there is an infrastructure and adoption problem
+>
+> but almost every small or medium business i talk to still has sales updating the CRM by hand, or a marketing team running the entire content pipeline manually
+>
+> these bottlenecks die to VERY simple systems
+>
+> so the play is right there... build a portfolio of these and speedrun $100k+ MRR
+
+- **Tweet:** https://x.com/EXM7777/status/2127100026170245371
+- **What:** Argues the AI-implementation opportunity lies in small and medium businesses, where bottlenecks like manual CRM updates and hand-run content pipelines are fixable with very simple automations, unlike large orgs where it is an infrastructure and adoption problem. Suggests building a portfolio of such systems to reach $100k+ MRR.
+
+## @joshelman - Why Consumer Social Is Hard (signulll) and the Social vs Media Networks Distinction
+> Great insights on what is happening in consumer social right now. Sharing overall is way down. 
+>
+> Reminds me of this thread about the difference of “social” and “media” from a few years back 
+>
+> https://t.co/Rj1fRDWOhv
+>
+> *Quoting @signulll:* since we operate in this space lemme tell ya all of the non obvious things about consumer social: photo sharing or taking is not a daily habit for most ppl; photo/video inventory is very low, which is why Insta prioritizes non-friend content like reels and why TikTok was a breakthrough; since friend content inventory is thin you have to incentivize net new creation (Snap did it with disappearing photos, then stories); most ppl have few friends and those aren't posting; group chats rule but feel noisy beyond 7-8 ppl; WhatsApp dominates outside America; more ppl than ever stay home watching TV, gaming and browsing social. This is why consumer social is very very difficult.
+
+- **Tweet:** https://x.com/joshelman/status/2127091339280183688
+- **Quoted:** https://x.com/signulll/status/2127059780069900636
+- **Link:** https://x.com/joshelman/status/1289701773871992835
+- **What:** Josh Elman endorses signulll's list of non-obvious consumer social dynamics (low photo-sharing habit, scarce friend-generated content, small friend graphs, noisy group chats) and ties it to his 2020 thread arguing "media networks" (TikTok, YouTube, Twitter) differ fundamentally from "social networks" (Facebook, Instagram, Snapchat) even though both host user-generated content.
+
+## @thecsguy - Ratchet: Rust Binary to Typecheck Agent Skills and Enforce Rules via Hooks
+> skills aren’t enforced. they are polite suggestions. 
+>
+> so I built Ratchet: typecheck your skills and enforce rules with 1.8ms hooks. works across all major harnesses. 
+>
+> 5MB rust binary. no account or api keys needed.
+>
+> open source today! https://t.co/kXrDAAMEZx
+
+- **Tweet:** https://x.com/thecsguy/status/2127081261240136018
+- **What:** Launch of Ratchet, an open-source 5MB Rust binary that typechecks agent skills and turns their rules into enforced hooks (about 1.8ms each) across major coding-agent harnesses, with no account or API keys. The pitch is that skills are only suggestions until something enforces them.
+
+## @ankurnagpal - Seven Tips for Automating Social Media With Agents
+> Automating my social media continues to rip on autopilot
+>
+> Some tips:
+>
+> 1. Threads is great for your agent to test ideas, it's lower stakes than X and you can find repeatable content
+> 2. Repost successful content - a good idea on one channel will likely rip on other channels. You can also repost the same idea every 30-90 days on the same network
+> 3. Instagram Trial Reels can automate growth on your IG without spamming your followers, especially when you start creating them programmatically
+> 4. Don't use AI replies - they suck. But otherwise, you can use AI to automate 95% of your content if you train it well and give it access to your content library
+> 5. Have your agent run a news scan at least once a day in your specific topic area and use it to help drafting
+> 6. Every network has an optimal posting cadence. If you automate content creation skew to the higher end of what's acceptable since it gives your ideas more at-bats to find the ones that work
+> 7. Implement some kind of review and learning loop at least weekly with a clear goal of what the system should be optimizing towards i.e. views, followers or leads
+
+- **Tweet:** https://x.com/ankurnagpal/status/2127059774126588364
+- **What:** Ankur Nagpal's seven practical tips for agent-run social media: test ideas on Threads, recycle winners every 30-90 days, use Instagram Trial Reels, avoid AI replies, run daily news scans, post at high cadence, and review weekly against a clear metric.
+
+## @DavidKPiano - Stately /stately Skill Now Uses everystate TLA+ Model Checker
+> The /stately skill now uses @mattzcarey's `everystate` automatically if installed: fast, Rust-based TLA+ model checker.
+>
+> There's also a built-in XState checker if you want to quickly check your statecharts directly &amp; skip TLA+
+>
+> Try it out!
+> https://t.co/PY5M6WPl89
+>
+> *Quoting @dok2001:* I wanted to try out @tobi's advice on finding the implicit state machines in a codebase and using a TLA+ model to find bugs. I handed my agent @mattzcarey's new everystate, a TLA+ model checker built in Rust (not Java). It found 8 bugs in a personal repo, including one that leaked Durable Object containers forever. The checks all run in under a second. Matt cooked.
+
+- **Tweet:** https://x.com/DavidKPiano/status/2127059214644154855
+- **Quoted:** https://x.com/dok2001/status/2126884754423189627
+- **Link:** https://github.com/statelyai/skills/tree/main/skills/stately
+- **Filed:** [statelyai-skills](./knowledge/tools/statelyai-skills.md)
+- **What:** Stately's /stately skill, which finds implicit state machines in code and checks them for deadlocks and safety violations, now auto-uses the fast Rust everystate TLA+ checker; Dane Knecht's quoted post reports it found 8 bugs in a personal repo in under a second.
+
+## @itspeenut - Anthropic Engineer's Rule: Do It Twice, Make It a Skill
+> an anthropic engineer told me at dinner last night that the smartest people in ai stopped building agents months ago
+>
+> i asked what they build instead and he opened his laptop. it was just claude with 150+ skills. no team of bots, nothing fancy. it did his taxes paperwork while we were ordering
+>
+> every agent you add is one more thing to manage, pay for and babysit. skills all stack on the same one
+>
+> his rule: do something twice, it becomes a skill. and claude writes it, not him
+>
+> 1. interview. "i want you to take over this task, ask me anything you need." it asks what good looks like, the steps, the tools, the files, the mistakes you always make. answer by voice, the way you talk
+> 2. save everything. turn the interview into a skill and keep every template and example with a rule to reuse them. skip this and claude rebuilds the same thing from zero every single time
+> 3. add checks. before it shows you anything it checks itself, fixes what fails, tells you what it checked. "under 500 words" works. "make it good" doesn't. this is the step everyone skips, and it's why their ai works half the time and they became middle management for a chatbot
+> 4. schedule it. right 3 times in a row, it runs on its own and sends you a 3 line report
+>
+> *Quoting @bcherny:* Really excited about this one. MCP servers can now ship with their own skills, so Claude Code knows how to use them out of the box.
+
+- **Tweet:** https://x.com/itspeenut/status/2127046652112298028
+- **Quoted:** https://x.com/bcherny/status/2125292098165612585
+- **What:** Secondhand anecdote of an Anthropic engineer running one Claude with 150+ skills instead of many agents, with a four-step method (interview, save templates, add measurable checks, schedule after three correct runs); the quoted Boris Cherny post says MCP servers can now ship their own skills.
+
+## @PrajwalTomar_ - Five CLAUDE.md Lines That Stop Claude From Guessing
+> This is the reason your Claude sucks...
+>
+> it's guessing half the time and never telling you. 199 replies on r/ClaudeAI shared how to fix it, and it comes down to 5 lines in your CLAUDE .md.
+>
+> 1. Before you answer, list what you'd need to know that I haven't told you.
+> 2. Before any plan, tell me how confident you are from 1 to 100% and what would get you to 100%.
+> 3. For every claim, say if you inferred it or confirmed it from the code, logs or files.
+> 4. Keep a STATUS .md and update it while you work, not just at the end.
+> 5. End every answer with an 80/20 block: the result, my next step, what I need to decide and what to watch out for.
+>
+> I've shipped 60+ apps with AI, and honestly the model is rarely the problem. The guessing is.
+
+- **Tweet:** https://x.com/PrajwalTomar_/status/2127017248980373532
+- **What:** Five pasteable CLAUDE.md rules, distilled from an r/ClaudeAI thread, that force Claude to surface missing info, state confidence, label claims as inferred versus confirmed, maintain a STATUS.md, and end with an 80/20 summary block, reducing silent guessing.
+
+## @dannypostma - The Landing Page Blueprint: Agent-Run Course for Landing Pages
+> Today, I'm launching The Landing Page Blueprint.
+>
+> A course you take together with your coding agent.
+>
+> 13 years of building landing pages, turned into fourteen steps your agent runs with you.
+>
+> Here's how it works: https://t.co/L8bymMkSlt
+
+- **Tweet:** https://x.com/dannypostma/status/2126944528569672157
+- **What:** THIN: Danny Postma announces a paid course on landing pages built as fourteen steps a coding agent executes alongside the student, distilling 13 years of experience; the link only points back to the tweet, so the course contents and price are unknown.
 
 ## @can1357 - [Media] Reranker joke quote tweet
 > hey guys remember rerankers? yea haha https://x.com/can1357/status/2127025973560311869
@@ -102,6 +1670,36 @@
 ---
 
 # Saturday, November 28, 2026
+
+## @ankurnagpal - Auto-Cross-Posting Successful X Content to Less Competitive Threads
+> Easy social media alpha:
+>
+> If you are able to create content on X that gets decent distribution, you can replicate it super easily on Threads (it's less competitive)
+>
+> I automated distribution of my successful content over there and the whole thing keeps ripping on autopilot https://t.co/HqtGipTeDe
+
+- **Tweet:** https://x.com/ankurnagpal/status/2126820079941669354
+- **What:** Ankur Nagpal's growth tip: content that already performs on X can be republished on Threads, where there is less competition for attention. He automated the cross-posting of his winning posts and says it keeps producing reach on autopilot. The attached media, probably a screenshot of results, did not come through, so there are no concrete numbers or tooling details.
+
+## @jarredsumner - Running /loop 2h /go-faster to Make Claude Delete Its Self-Invented Rules
+> for Bun AoT (a compiler, not ML), I run:
+>
+> /loop 2h /go-faster
+>
+> which tells claude to delete all the stupid rules it added
+>
+> in long sessions with lots of subagents, claude loves making up rules for itself. sometimes this prevents mistakes, often it just wastes time
+
+- **Tweet:** https://x.com/jarredsumner/status/2126745370910982561
+- **Link:** https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback
+- **Link:** https://www.anthropic.com/claude-fable-and-mythos-5-2
+- **What:** Bun creator Jarred Sumner describes a recurring pruning habit for Bun AoT, his compiler: run `/loop 2h /go-faster` so Claude periodically deletes the rules it invented for itself. In long multi-subagent sessions Claude accumulates self-made rules that sometimes prevent mistakes but often waste time. This is the same rule-bloat problem as AGENTS.md pruning. The linked Anthropic pages (refusals/fallback docs, a Claude model announcement) did not extract usable text.
+
+## @AdamHoltererer - [Media] AI Subscription Market Meme/Chart Post
+> The AI subscription market right now https://t.co/XEe8Rsrbk5
+
+- **Tweet:** https://x.com/AdamHoltererer/status/2126694786908229858
+- **What:** THIN: @AdamHoltererer (Adam Holter, AI commentary account) posting an image or video captioned "The AI subscription market right now". The media did not come through, so the actual content, likely a meme or chart about AI plan pricing and competition, can't be determined. Needs manual review.
 
 ## @aibuilderclub_ - Anthropic Knowledge Wiki: Read Docs Once, Let Haiku Answer at 1/15 the Cost
 > Anthropic open-sourced a knowledge base pattern called Knowledge Wiki.
@@ -16510,6 +18108,18 @@
 
 # Saturday, August 29, 2026
 
+## @Sukiea1008 - Minimal-Scope AGENTS.md Template to Curb GPT-5.6 Over-Engineering
+> *Replying to @Sukiea1008:* 总结了一下评论区，提防 GPT-5.6 Sol 过度工程化。一句话概括的话就是：规划可高，执行要轻，约束先行。先复述意图、范围、非目标、验收标准；High 只做规划，Low / Luna / Terra 落地；禁止全程 Ultra / max，禁止重 skill，禁止多 Agent 乱开；不可逆操作等确认；完成前检查：测试过、diff 小、无多余抽象。同时，我让 Grok 4.6 基于评论区里的高置信度内容设计了一个 Agents.md。
+>
+> # AGENTS.md
+> ## 目的
+> 用最小充分方案完成当前任务。禁止过度工程化。规划可以偏强，执行必须偏轻。不能证明必要的设计，默认不做。不能证明必要的测试，默认不加。
+> ## 工作流 / 失败模式 / 行动边界 / 测试 / 模型分工 / 完成前检查 ...
+
+- **Tweet:** https://x.com/Sukiea1008/status/2093650959369187578
+- **Parent:** https://x.com/Sukiea1008/status/2093650953027383380
+- **What:** A full Chinese-language AGENTS.md distilled from reply-thread advice to restrain GPT-5.6 over-engineering. Plan with a strong model, execute with a cheaper one, and never run max reasoning throughout. It forbids default multi-agent spawning and heavy skills, requires restating intent, scope, non-goals and acceptance criteria before acting, and gates irreversible actions behind a user-set confirmation phrase. Tests are limited to the current change, with one main path and at most one failure path. The author suggests testing it before trusting it.
+
 ## @tmuxvim - Claude.ai directory listings now public, SEO backlink angle
 > I think this just happened...
 >
@@ -17366,6 +18976,13 @@
 ---
 
 # Tuesday, August 25, 2026
+
+## @Xudong07452910 - Treating AGENTS.md as a Neural Net to Train with a Token Budget
+> 推荐一个维护 AGENTS.md 的思路，觉得还蛮实用的。题目也很吸引人：AGENTS.md其实是一个神经网络。很多人的做法都是 Agent 犯一次错，就往 AGENTS.md 里补一条规则。时间久了文件越来越长，旧规则没删，新规则继续加，最后 Agent 每次都要读一堆已经没什么用的东西。这篇文章换了个思路：把项目级 AGENTS.md 当成一个需要「训练」的神经网络。每一次 Claude Code / Codex session 都是一次 forward pass。Agent 走过的弯路和被你纠正的地方就是 loss，再定期从这些真实 session 里提取问题，小幅更新 AGENTS.md，相当于做一次 backward pass。而且要给它固定 Token budget，新增一条规则，就要考虑删掉或移走什么。作者还直接开源了一个 backpass 工具来自动做这件事。
+
+- **Tweet:** https://x.com/Xudong07452910/status/2092186722679259419
+- **Link:** https://blog.kunchenguid.com/p/your-agentsmd-is-a-neural-net
+- **What:** Recommends Kun Chen's "Your AGENTS.md is a Neural Net": treat the project AGENTS.md as something trained by gradient descent, where each Claude Code/Codex session is a forward pass and corrections are the loss. Periodically mine real sessions for small edits (backward pass) under a fixed token budget, so adding a rule means removing one. Author open-sourced a "backpass" tool to automate it. Article body did not extract, so this rests on the tweet summary.
 
 ## @JHTScherck - Profound's AEO guide (Answer Engine Optimization) featuring JH Scherck
 > Honestly, this AEO guide from @profound is pretty damn great, and it features yours truly giving away some stuff I haven't talked about publicly before 😘 
